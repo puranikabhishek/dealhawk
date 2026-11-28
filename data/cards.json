@@ -1,18 +1,4 @@
 {
- "002dce8dbb8fd079": {
-  "buy": "https://www.amazon.com/dp/B0HJ21KR37",
-  "codes": [
-   "GJXKSORV"
-  ],
-  "mid": 1455,
-  "photo": true,
-  "price": 7.98,
-  "pub": 1795748258,
-  "store": "Amazon",
-  "thread": "https://slickdeals.net/f/20410845-gihen-garbage-disposal-tablets-7-98-after-coupon?utm_source=rss&utm_content=&utm_medium=RSS2",
-  "title": "Gihen Garbage Disposal Tablets - $7.98 After coupon",
-  "ts": 1795748422.0180047
- },
  "02d518bce9ef0810": {
   "buy": "https://www.amazon.com/gp/product/B0BS1RT9S2/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&th=1",
   "chat": "1112932715",
@@ -205,6 +191,20 @@
   "watch": "Echo Show 11",
   "wish": "echo show 11"
  },
+ "28abdf1a507c141d": {
+  "buy": "https://www.lenovo.com/us/en/p/accessories-and-software/game-consoles/gaming-consoles_gaming-console-accessories/78810010?clickid=US6ybDXI4xyZW5JTydU8vzmxUkrRz5Woz2OFTw0&irgwc=1&afsrc=1&PID=10534&acid=ww:affiliate:bv0as6&cid=us:affiliate:cxsaam",
+  "codes": [
+   "TEAMGREEN"
+  ],
+  "mid": 1664,
+  "photo": true,
+  "price": 43.0,
+  "pub": 1795876553,
+  "store": "Lenovo",
+  "thread": "https://www.dealnews.com/Microsoft-Xbox-Wireless-Controller-for-43-free-shipping/22443499.html?iref=rss",
+  "title": "Microsoft Xbox Wireless Controller for $43 + free shipping",
+  "ts": 1795878031.5678785
+ },
  "291791bc94e4efe6": {
   "buy": "https://www.bluettipower.com/products/elite-100-mini-portable-power-station?source=aw&utm_source=Awin&utm_medium=affiliate&sv1=affiliate&sv_campaign_id=142995&sscid=59271_1795789854_5774962293773ef8d3eb26330891d44c&awc=59271_1795789854_5774962293773ef8d3eb26330891d44c",
   "codes": [
@@ -259,20 +259,6 @@
   "thread": "https://www.dealnews.com/eBay-Black-Friday-Promo-Code-Extra-20-off-free-shipping/22443211.html?iref=rss-c142",
   "title": "eBay Black Friday Promo Code: Extra 20% off + free shipping",
   "ts": 1795872618.8766296
- },
- "2c5b874713acb158": {
-  "buy": "https://www.amazon.com/dp/B0FH4ZKHV8",
-  "codes": [
-   "1TRJBBMQ"
-  ],
-  "mid": 1456,
-  "photo": true,
-  "price": 24.99,
-  "pub": 1795747898,
-  "store": "Amazon",
-  "thread": "https://slickdeals.net/f/20410806-pawtners-heating-sourdough-starter-kit-24-99-after-coupon?utm_source=rss&utm_content=&utm_medium=RSS2",
-  "title": "Pawtners Heating Sourdough Starter Kit - $24.99 after coupon",
-  "ts": 1795748422.0180047
  },
  "2f210f39c24ffa7f": {
   "buy": "https://www.amazon.com/dp/B09B2SBHQK?creative=9325&camp=1789&tag=dealnewscom&th=1&ascsubtag=2m6d653h9l31ui1a004rulTqM00HbkMe",
@@ -384,6 +370,19 @@
   "ts": 1795761021.6569326,
   "watch": "Sennheiser Momentum 4",
   "wish": "headphones"
+ },
+ "38cb18a74ef4bd1a": {
+  "buy": "https://www.amazon.com/dp/B09B2SBHQK?lv=shuf&ascsubtag=9w6d65e9gp81v7vmn5d4HDyhySwFztr0&th=1&tag=dealnewscom&creative=9325&camp=1789&channelId=1&plpRedirect=mhFallback",
+  "mid": 1665,
+  "photo": true,
+  "price": 55.0,
+  "pub": 1795875801,
+  "store": "Amazon",
+  "thread": "https://www.dealnews.com/products/Amazon/3-rd-Gen-Amazon-Echo-Show-5-2023/444760.html?iref=rss-c142",
+  "title": "3rd-Gen. Amazon Echo Show 5 (2023) for $55 + free shipping w/ Prime",
+  "ts": 1795878031.5678785,
+  "watch": "Echo Show 5",
+  "wish": "echo show 5"
  },
  "39c78aaef95acf28": {
   "buy": "https://www.amazon.com/dp/B0GXGCQ1KF?creative=9325&camp=1789&tag=dealnewscom&th=1&ascsubtag=f26d5qt4l8p14bvliyx10Z63H6PuOBgx",
@@ -1118,19 +1117,6 @@
   "watch": null,
   "wish": "air fryer"
  },
- "b2363a91095464a0": {
-  "buy": "https://www.target.com/p/cuisinart-1800w-air-fryer-toaster-oven-stainless-steel-finish/-/A-92969684?clkid=be08df39Nea0e11f1b7a1fb5980341e1e&cpng=PTID1&TCID=AFL-be08df39Nea0e11f1b7a1fb5980341e1e-10534&afsrc=1&lnm=79373&afid=dealnews&ref=tgt_adv_xasd0002",
-  "mid": 1457,
-  "photo": true,
-  "price": 100.0,
-  "pub": 1795745659,
-  "store": "Target",
-  "thread": "https://www.dealnews.com/products/Cuisinart/Cuisinart-7-in-1-Air-Fryer-Toaster-Oven/496570.html?iref=rss-c196",
-  "title": "Cuisinart 7-in-1 Air Fryer Toaster Oven for $100 + free shipping",
-  "ts": 1795748422.0180047,
-  "watch": null,
-  "wish": "air fryer"
- },
  "b2b1f06a4610dbc0": {
   "buy": "https://www.amazon.com/dp/B0GXGCQ1KF",
   "chat": "1112932715",
@@ -1239,6 +1225,19 @@
   "thread": "https://www.dealnews.com/Vip-Outlet-Black-Friday-Deals-at-eBay-Up-to-70-off-Extra-8-off-shipping-varies/22438237.html?iref=rss-c142",
   "title": "Vip Outlet Black Friday Deals at eBay: Up to 70% off + Extra 8% off + shipping varies",
   "ts": 1795813222.358229
+ },
+ "c056b8584c1b57f9": {
+  "buy": "https://slickdeals.net/click?sdtid=20427309&sdfid=9&lno=1&trd=https%20www%20walmart%20com%20ip%2025%20QT%207&pv=&au=&u3=M00MuXiMTkUGPWHPu7W_UJ5Xik0gdIITrIIdRhlM0qSUNLp-v9Y1LtiE1Mpf-3md3tubxeExZjn7_vDS5-ErOJUiWVSI4RDpWZfAsYSqc9lSNUP-PHWEm8cZbtTUyV9FiPKHvJcn5gFNzDORWlIYr7YESP1WZ137MJ3l8olc7xSMf7XqAB4EGSs62UgrgRqckdHPORM2vqpiIKmwAKaioYSRuiKoJiNouWsPMmkX1DyQo1XdlAU",
+  "mid": 1666,
+  "photo": true,
+  "price": 69.99,
+  "pub": 1795873688,
+  "store": "Walmart",
+  "thread": "https://slickdeals.net/f/20427309-25-qt-french-door-air-fryer-toaster-oven-combo-bake-broil-roast-19-cooking-functions-and-digital-controls-ntc-precise-temp-control-1700w-heating-69-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "title": "25 QT French Door Air Fryer Toaster Oven Combo, Bake, Broil, Roast, 19 Cooking Functions and Digital Controls, NTC Precise Temp Control, 1700W Heating $69.99",
+  "ts": 1795878031.5678785,
+  "watch": null,
+  "wish": "air fryer"
  },
  "c1148ca91713d977": {
   "buy": "https://www.kohls.com/catalog/rugs-home-decor.jsp?CN=Category%3ARugs+Department%3AHome+Decor+Assortment%3AKohls+Black+Friday&BST=4469774&icid=hpmf-offer-po-home-rugs-vlhd26-519413&clickId=VC90OxXOgxyZW9UTt1R9AxuDUkrU6s1Mg1xiVw0&irgwc=1&afsrc=1&utm_campaign=362118&utm_source=52269&cid=affiliate-_-52269&utm_content=ONLINE_TRACKING_LINK&utm_medium=affiliate",
