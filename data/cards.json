@@ -1182,21 +1182,6 @@
   "watch": null,
   "wish": "ergonomic chair"
  },
- "9b721b674e9143d2": {
-  "buy": "https://slickdeals.net/click?sdfib=1&lno=36&trd=Amazon&pv=&au=&u3=MuaYhNZvxODHv15BJ54wwipn_XI7m7Iw2YqLB8mIVD7m8X1J2SH1PzfdxZAnHWodBI-HpwuKTMs-ERQA2VBVrdi0y_eFlljSYeLWsx2gyBaOG-A",
-  "chat": "1112932715",
-  "mid": 1465,
-  "photo": true,
-  "price": 179.95,
-  "pub": 1795764207,
-  "steal": "under your $200 steal price",
-  "store": "Amazon",
-  "thread": "https://slickdeals.net/f/20412774-179-95-sennheiser-momentum-4-wireless-headphones-anc-60-hr-battery-black-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2",
-  "title": "$179.95 | Sennheiser MOMENTUM 4 Wireless Headphones, ANC, 60 Hr Battery, Black at Amazon",
-  "ts": 1795764620.66656,
-  "watch": "Sennheiser Momentum 4",
-  "wish": "headphones"
- },
  "9d13da87337bc3d5": {
   "buy": "https://slickdeals.net/click?sdtid=20414034&sdfid=9&sdfib=1&lno=2&trd=Amazon&pv=&au=&u3=MnUfgm7k16OVo9gVGi_fkJYUd-dxtBSBHznVl8iXrxT1FDpBopHncarE8WBs16lQf0N5ZkvsPy2z07XK-8sUotpvxp1Uclvw3-MknMQYkyQ2YWU8nuJ_j0wDtlKA-XIy3-pcav5F68tBvadi_iX7f1v4e6qm6nkAHSKEQEMYD3sRYAIwRdLNut8",
   "mid": 1485,
@@ -1237,6 +1222,19 @@
   "thread": "https://slickdeals.net/f/20406714-kiwibit-smart-bird-feeder-w-4k-camera-ai-bird-identification-60-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
   "title": "Kiwibit Smart Bird Feeder w/ 4K Camera & AI Bird Identification $60 + Free S&H",
   "ts": 1795811421.0092697
+ },
+ "a3e990d2a958bdab": {
+  "buy": "https://slickdeals.net/click?trd=Get+Deal+at+Lenovo&sdtid=20429106&tid=20429106&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=31628ad2eb6211f1b99dda1bdaeaef77&au=9c42ec29a3f9497c9ddcd2e7c881c32f&action_source=Deal+Details+-+Sticky+Bar+CTA",
+  "mid": 1702,
+  "photo": false,
+  "price": 675.99,
+  "pub": 1795889799,
+  "store": "",
+  "thread": "https://slickdeals.net/f/20429106-lenovo-yoga-tab-plus-gen-2-tablet-13-4k-144hz-touch-snapdragon-8-elite-12gb-lpddr5-256gb-ufs-4-w-keyboard-stylus-675-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "title": "Lenovo Yoga Tab Plus Gen. 2 Tablet: 13\" 4K 144Hz Touch, Snapdragon 8 Elite, 12GB LPDDR5, 256GB UFS 4 W/ KEYBOARD & STYLUS  $675.99",
+  "ts": 1795894218.832234,
+  "watch": null,
+  "wish": "keyboard"
  },
  "a60b05e248370a47": {
   "buy": "https://tools.woot.com/plus/drip-drop-faucet-shop-with-moen-brondell-delta?cjdata=MXxOfDB8WXww&utm_medium=affiliate&utm_campaign=CJ&cjevent=e84824d5eb4411f180f505c50a1eba9b&utm_source=dealnews.com&utm_term=e84824d5eb4411f180f505c50a1eba9b",
@@ -1702,6 +1700,7 @@
  },
  "dca883bafcaed7b0": {
   "buy": "https://www.ebay.com/itm/137142870816",
+  "dead": true,
   "mid": 1689,
   "photo": true,
   "price": 34.04,
