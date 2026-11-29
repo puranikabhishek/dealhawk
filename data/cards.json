@@ -551,6 +551,19 @@
   "watch": null,
   "wish": "patio furniture"
  },
+ "76f5ab33fa77af0f": {
+  "buy": "https://www.amazon.com/stores/page/B9080EF0-03A6-4569-9399-823C9D4D56F2?creative=9325&camp=1789&tag=dealnewscom&ascsubtag=ou6d6o5eeyi2ky5jx3omBbmyahHnVOZL",
+  "mid": 1799,
+  "photo": true,
+  "price": 25.0,
+  "pub": 1795989842,
+  "store": "Amazon",
+  "thread": "https://www.dealnews.com/Logitech-G-Gaming-Mice-Mats-Cyber-Monday-Deals-at-Amazon-for-From-25-free-shipping-w-Prime/22447558.html?iref=rss",
+  "title": "Logitech G Gaming Mice & Mats Cyber Monday Deals at Amazon for From $25 + free shipping w/ Prime",
+  "ts": 1795991420.3179016,
+  "watch": null,
+  "wish": "mice"
+ },
  "77901899ba11b825": {
   "buy": "https://www.amazon.com/dp/B0F151GFYR?creative=9325&camp=1789&tag=dealnewscom&lv=shuf&channelId=1&plpRedirect=mhFallback&th=1&ascsubtag=ji6d6kvhd4h2fa1a10tf7Vsn6qCxrvcb",
   "codes": [
@@ -592,6 +605,20 @@
   "thread": "https://slickdeals.net/f/20435838-free-walgreens-8x10-photo-print-w-same-day-pickup-ends-december-2?utm_source=rss&utm_content=&utm_medium=RSS2",
   "title": "FREE Walgreens 8x10 Photo Print w/same day pickup - Ends December 2",
   "ts": 1795980620.858696
+ },
+ "7f50e98dab9195b9": {
+  "buy": "https://slickdeals.net/click?lno=19&trd=https%20www%20walgreens%20c%20wbr%20om%20sto&pv=&au=&u3=M1YMbfSvnDpBq1kes400iVh3BwxA1VDPg7NtQeV76OXOGu4OsC4668_ZnK7RpQwUY1eGb0oKJxaiElIfiK1Bqa95AM5cNUvaCa0BMqW4310RYYia1T5HF-DlJorbJEmJg9X0bbCZqNIB0ak1Q82ohGdIkEvdIXtB8UarUP53xqqFHpcIWWme16Q",
+  "codes": [
+   "CYBER20"
+  ],
+  "mid": 1798,
+  "photo": false,
+  "price": 17.37,
+  "pub": 1795990740,
+  "store": "",
+  "thread": "https://slickdeals.net/f/20436960-walgreens-pick-up-17-37-ac-s-for-two-old-spice-holiday-gift-sets-w-4-full-size-items-get-10-ibotta-app-rebate?utm_source=rss&utm_content=&utm_medium=RSS2",
+  "title": "Walgreens Pick Up: $17.37 ac's for TWO Old Spice Holiday Gift Sets  w/4 full size items, get $10 IBOTTA app Rebate",
+  "ts": 1795991420.3179016
  },
  "81264e91376ef124": {
   "buy": "https://www.ebay.com/itm/137783361206?mkevt=1&toolid=10001&campid=5336250274&siteid=0&mkrid=711-53200-19255-0&mkcid=1&customid=i76d67h62g41y35n0ok11BtdqwpYgUkb",
@@ -854,6 +881,7 @@
   "codes": [
    "BFGEND70"
   ],
+  "dead": true,
   "mid": 1778,
   "photo": true,
   "price": 89.7,
