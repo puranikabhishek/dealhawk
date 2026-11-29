@@ -148,6 +148,20 @@
   "watch": "Echo Show 5",
   "wish": "echo show 5"
  },
+ "3017196294b5b37f": {
+  "buy": "https://www.amazon.com/dp/B0F151GFYR?creative=9325&camp=1789&tag=dealnewscom&lv=shuf&channelId=1&plpRedirect=mhFallback&th=1&ascsubtag=556d6kkr2er2f41a16xgx2H4WckXdB7s",
+  "codes": [
+   "RINGSENSOR10"
+  ],
+  "mid": 1761,
+  "photo": true,
+  "price": 150.0,
+  "pub": 1795968629,
+  "store": "Amazon",
+  "thread": "https://www.dealnews.com/products/Ring/Ring-Wired-Doorbell-Pro-3-rd-Gen-4-K/514586.html?iref=rss",
+  "title": "Ring Wired Doorbell Pro 3rd Gen 4K for $150 + free shipping",
+  "ts": 1795969820.5889862
+ },
  "3216df755bd9672e": {
   "buy": "https://electronics.woot.com/offers/new-dji-mini-5-pro-fly-more-combo-with-dji-rc-2z-6?cjdata=MXxOfDB8WXww&utm_medium=affiliate&utm_campaign=CJ&cjevent=ce955b8deb5911f1826509850a82b82a&utm_source=dealnews.com&utm_term=ce955b8deb5911f1826509850a82b82a",
   "codes": [
@@ -616,6 +630,20 @@
   "ts": 1795885221.4426293,
   "watch": "Bose QuietComfort headphones",
   "wish": "noise cancelling"
+ },
+ "a6b50804aeb247ee": {
+  "buy": "https://go.shopmy.us/p-113023374",
+  "codes": [
+   "EVERGREEN"
+  ],
+  "mid": 1760,
+  "photo": true,
+  "price": null,
+  "pub": 1795969206,
+  "store": "Shopmy",
+  "thread": "https://hip2save.com/deals/lands-end-cyber-monday/",
+  "title": "Lands\u2019 End Cyber Monday Sale | Up to 85% Off Clothing & Canvas Totes",
+  "ts": 1795969820.5889862
  },
  "ad6c31be1064a0cf": {
   "buy": "https://slickdeals.net/click?sdfib=1&lno=25&trd=Onforu%20Exterior%20Lighting%20Fixture&pv=&au=&u3=MrATX0MkXAKk8g1k5niYexcGRvyaaV5SVF9_7tMONlNKc88rjWjV1LpgUtgBhtNwiGxt1tMMj3qlftOikqQGPx0",
