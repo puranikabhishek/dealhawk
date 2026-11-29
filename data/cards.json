@@ -406,6 +406,7 @@
   "codes": [
    "CELEBRATE"
   ],
+  "dead": true,
   "mid": 1699,
   "photo": true,
   "price": null,
@@ -461,6 +462,7 @@
   "codes": [
    "CELEBRATE"
   ],
+  "dead": true,
   "mid": 1692,
   "photo": true,
   "price": null,
@@ -498,21 +500,6 @@
   "title": "Vip Outlet Black Friday Deals at eBay: Up to 70% off + Extra 8% off + shipping varies",
   "ts": 1795811421.0092697
  },
- "524172d67d7ba293": {
-  "buy": "https://www.underarmour.com/en-us/c/outlet/sneakers/?sv1=affiliate&sv_campaign_id=142995&awc=15431_1795798855_6f4f26421c3db2aa5ac39524d8c3ec10&cid=AF_AWIN_US_142995",
-  "codes": [
-   "BLACKFRIDAY",
-   "EXTRA15"
-  ],
-  "mid": 1548,
-  "photo": true,
-  "price": null,
-  "pub": 1795797164,
-  "store": "Under Armour",
-  "thread": "https://www.dealnews.com/Under-Armour-Outlet-Black-Friday-Sneaker-Deals-Stacking-extra-30-to-50-off-extra-15-off-free-shipping/22437752.html?iref=rss",
-  "title": "Under Armour Outlet Black Friday Sneaker Deals: Stacking extra 30% to 50% off + extra 15% off + free shipping",
-  "ts": 1795798823.770197
- },
  "5303fc92e716ba42": {
   "buy": "https://www.amazon.com/dp/B0H7Z164PJ?creative=9325&camp=1789&tag=dealnewscom&smid=ATVPDKIKX0DER&th=1&ascsubtag=3m6d5x24mi91jmzlw880QBeIsVFcDDkV",
   "chat": "1112932715",
@@ -540,19 +527,6 @@
   "ts": 1795829419.296398,
   "watch": null,
   "wish": "ergonomic office chair"
- },
- "596d04f740e51247": {
-  "buy": "https://www.amazon.com/dp/B0DC93K4NW?creative=9325&camp=1789&tag=dealnewscom&th=1&ascsubtag=r66d5sapz7419h5qdtlbp2BuTLpn6rGf",
-  "mid": 1550,
-  "photo": true,
-  "price": 100.0,
-  "pub": 1795797194,
-  "store": "Amazon",
-  "thread": "https://www.dealnews.com/Amazon-Echo-Show-8-8-7-Smart-Display-w-Alexa-for-100-free-shipping/22437753.html?iref=rss",
-  "title": "Amazon Echo Show 8 8.7\" Smart Display w/ Alexa+ for $100 + free shipping",
-  "ts": 1795798823.770197,
-  "watch": "Echo Show 8",
-  "wish": "echo show 8"
  },
  "5ad11e71c0694e1b": {
   "buy": "https://electronics.woot.com/offers/new-sennheiser-momentum-4-wireless-anc-headphones-0?cjdata=MXxOfDB8WXww&utm_medium=affiliate&utm_campaign=CJ&cjevent=99ae3023eb6a11f1830005520a1eba24&utm_source=dealnews.com&utm_term=99ae3023eb6a11f1830005520a1eba24",
@@ -1219,20 +1193,6 @@
   "ts": 1795885221.4426293,
   "watch": null,
   "wish": "keyboard"
- },
- "dcda3633cf75e398": {
-  "buy": "https://slickdeals.net/click?lno=2&trd=https%20www%20acehardware%20wbr%20com&pv=&au=&u3=MusyQX7SkFnXGZAteya0qFWBeFJ5aZiXfq3y1ZDQgY_URK9o9yrNFHwXoFHkHLVC31iEU0NtmoU",
-  "codes": [
-   "BF26"
-  ],
-  "mid": 1549,
-  "photo": false,
-  "price": 30.0,
-  "pub": 1795798680,
-  "store": "https www acehardware wbr com",
-  "thread": "https://slickdeals.net/f/20418549-ace-hardware-coupon-any-one-regular-priced-item-under-30-50-off-more-valid-11-27-only?utm_source=rss&utm_content=&utm_medium=RSS2",
-  "title": "Ace Hardware Coupon: Any One Regular Priced Item Under $30 50% Off & More (Valid 11/27 Only)",
-  "ts": 1795798823.770197
  },
  "dcfba627f632959c": {
   "buy": "https://www.amazon.com/dp/B0H7Z164PJ?creative=9325&camp=1789&tag=dealnewscom&smid=ATVPDKIKX0DER&th=1&ascsubtag=3y6d5wrh1y71j1eo7h80AeHKN1snc9cE",
