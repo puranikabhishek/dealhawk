@@ -214,20 +214,6 @@
   "watch": null,
   "wish": "ergonomic office chair"
  },
- "2686998894e26a95": {
-  "buy": "https://apps.apple.com/us/app/h2s-best-deals-discounts/id700955937?&at=10layQ%20",
-  "codes": [
-   "CYBER60"
-  ],
-  "mid": 1790,
-  "photo": true,
-  "price": null,
-  "pub": 1795985131,
-  "store": "Apple",
-  "thread": "https://hip2save.com/deals/fanatics-cyber-monday/",
-  "title": "Up to 75% Off Fanatics Cyber Monday Sale (Stock Up on Your Team\u2019s Gear!)",
-  "ts": 1795986023.7291427
- },
  "276b69e8c41fba87": {
   "buy": "https://slickdeals.net/click?sdtid=20444238&sdfid=9&lno=1&trd=Pinmoco%20Official%20via%20Walmart&pv=&au=&u3=Mn3uUkyqy8q5_c1xarMxsR42cP4z2ITaS-wAZh9Ki1EbH4M2Vcf4bxXSsGoXN3oFblNQbZdQWNN5yKdEEx5Xk4hYj1pJUGrz6YX1hRwmX-yFJszfig",
   "mid": 1876,
@@ -351,20 +337,6 @@
   "thread": "https://slickdeals.net/f/20439975-nintendo-switch-2-pro-gaming-controller-international-model-72-free-s-h-w-amazon-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
   "title": "Nintendo Switch 2 Pro Gaming Controller (International Model) $72 + Free S&H w/ Amazon Prime",
   "ts": 1796045430.4259434
- },
- "3699666b9bcaa7cf": {
-  "buy": "https://slickdeals.net/click?lno=32&trd=Walgreens&pv=&au=&u3=MoUugrNl2qxWxve7_OjIfVxw3zbYsQcrPM7yxgiBZGxe3Z24oxlzjxrEZYCzvS_izw5tmahETw",
-  "codes": [
-   "CYBER20"
-  ],
-  "mid": 1791,
-  "photo": true,
-  "price": null,
-  "pub": 1795985000,
-  "store": "Walgreens",
-  "thread": "https://slickdeals.net/f/20436396-walgreens-cyber-week-extra-20-off-sitewide?utm_source=rss&utm_content=&utm_medium=RSS2",
-  "title": "Walgreens Cyber Week - Extra 20% Off Sitewide",
-  "ts": 1795986023.7291427
  },
  "38ae7256919a14f8": {
   "buy": "https://www.lowes.com/pl/Monday-online-only-deals/2820725077796?catalog=4294610451&irclickid=S3mSGuXb4xyZRh6TAm25bVQjUkrRSJS4gyFi380&irgwc=1&afsrc=1&cm_mmc=aff-_-c-_-prd-_-mdv-_-gdy-_-%22Influencer%22-_-385890460197822464-_-52269-_-3P-_-0",
@@ -820,6 +792,7 @@
  },
  "8791a19970141ffa": {
   "buy": "https://www.amazon.com/stores/page/5A92C403-5C35-4B5B-ADBE-88C3A4983C71?creative=9325&camp=1789&tag=dealnewscom&ascsubtag=hx6d71jkwje4p1byahzodYrxe46ooAuu",
+  "dead": true,
   "mid": 1939,
   "photo": true,
   "price": 70.0,
