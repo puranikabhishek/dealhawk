@@ -256,20 +256,6 @@
   "watch": null,
   "wish": "air fryer oven"
  },
- "28216d6be136de70": {
-  "buy": "https://www.kohls.com/catalog/kitchen-dining.jsp?CN=Department%3AKitchen+%26+Dining+CouponEligible%3AEligible&BL=y&clickId=QKBwzhXbrxyZTg%3AXnYQerXm6UkrRX6Q8gwxz1U0&irgwc=1&afsrc=1&utm_campaign=362118&utm_source=52269&cid=affiliate-_-52269&utm_content=ONLINE_TRACKING_LINK&utm_medium=affiliate",
-  "codes": [
-   "SHOP40"
-  ],
-  "mid": 1905,
-  "photo": true,
-  "price": null,
-  "pub": 1796056641,
-  "store": "Kohl's",
-  "thread": "https://www.dealnews.com/Kohls-Cyber-Monday-Kitchen-Sale-Up-to-42-off-extra-40-off-10-off-free-shipping-w-25/22450197.html?iref=rss-c196",
-  "title": "Kohl's Cyber Monday Kitchen Sale: Up to 42% off + extra 40% off + 10% off + free shipping w/ $25",
-  "ts": 1796059821.087737
- },
  "28cd994f2b86c1a6": {
   "buy": "https://www.amazon.com/gp/product/B0CSZ7WBYW/ref=ox_sc_act_title_1?ie=UTF8&smid=ATVPDKIKX0DER&redirect=true&s=psc&ASIN=B0CSZ7WBYW&th=1",
   "mid": 2016,
@@ -646,19 +632,6 @@
   "title": "Men's 9\" Athletic Gym Shorts w/ Zipper Pockets, 3-Pack from $17.99 w/ Promo Code + Free Shipping w/ Prime or on $35+",
   "ts": 1796139020.539677
  },
- "815d9683688bd7ec": {
-  "buy": "https://www.amazon.com/gp/product/B0D5BGST5N/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&psc=1",
-  "mid": 1907,
-  "photo": true,
-  "price": 219.99,
-  "pub": 1796058780,
-  "store": "Amazon",
-  "thread": "https://www.amazon.com/gp/product/B0D5BGST5N/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&psc=1",
-  "title": "Google Nest Learning Thermostat (4th Gen) with Temperature Sensor (2nd Gen) $219.99",
-  "ts": 1796059821.087737,
-  "watch": null,
-  "wish": "nest learning thermostat"
- },
  "8791a19970141ffa": {
   "buy": "https://www.amazon.com/stores/page/5A92C403-5C35-4B5B-ADBE-88C3A4983C71?creative=9325&camp=1789&tag=dealnewscom&ascsubtag=hx6d71jkwje4p1byahzodYrxe46ooAuu",
   "dead": true,
@@ -1029,19 +1002,6 @@
   "watch": "Bose QuietComfort headphones",
   "wish": "noise cancelling"
  },
- "ddd78073664a6c10": {
-  "buy": "https://www.kohls.com/product/prd-7401774/cuisinart-stainless-steel-air-fryer-toaster-oven-with-grill.jsp?skuId=68889337&clickId=QKBU7eXbrxyZTg%3AXnYQerXm6UkrRX6Q8gwxz1U0&irgwc=1&afsrc=1&utm_campaign=362118&utm_source=52269&cid=affiliate-_-52269&utm_content=ONLINE_TRACKING_LINK&utm_medium=affiliate",
-  "mid": 1908,
-  "photo": true,
-  "price": 81.0,
-  "pub": 1796056300,
-  "store": "Kohl's",
-  "thread": "https://www.dealnews.com/Cuisinart-Stainless-Steel-Air-Fryer-Toaster-Oven-w-Grill-for-81-free-shipping-w-25/22450173.html?iref=rss-c196",
-  "title": "Cuisinart Stainless Steel Air Fryer Toaster Oven w/ Grill for $81 + free shipping w/ $25",
-  "ts": 1796059821.087737,
-  "watch": null,
-  "wish": "air fryer"
- },
  "df80ce11ac44845f": {
   "buy": "https://aticaman.com/collections/black-friday?utm_source=dealnews&utm_medium=deal&utm_campaign=second-piece-black-friday",
   "codes": [
@@ -1217,19 +1177,5 @@
   "thread": "https://slickdeals.net/f/20456649-striped-golf-quarter-zip-pullover-17-15-48-off-w-promo-code?utm_source=rss&utm_content=&utm_medium=RSS2",
   "title": "Striped Golf Quarter-Zip Pullover \u2013 $17.15 (48% Off w/ Promo Code)",
   "ts": 1796158832.320852
- },
- "fdd572f55355bc3f": {
-  "buy": "https://www.kohls.com/catalog/furniture.jsp?CN=Department%3AFurniture+CouponEligible%3AEligible&BL=y&clickId=QKG1TTXbrxyZUUx0aFShUV7FUkrRX6Q8gwxz1U0&irgwc=1&afsrc=1&utm_campaign=362118&utm_source=52269&cid=affiliate-_-52269&utm_content=ONLINE_TRACKING_LINK&utm_medium=affiliate",
-  "codes": [
-   "SHOP40"
-  ],
-  "mid": 1906,
-  "photo": true,
-  "price": null,
-  "pub": 1796056378,
-  "store": "Kohl's",
-  "thread": "https://www.dealnews.com/Kohls-Cyber-Monday-Furniture-Sale-Up-to-25-off-extra-40-off-10-off-free-shipping-w-25/22450177.html?iref=rss-c196",
-  "title": "Kohl's Cyber Monday Furniture Sale: Up to 25% off + extra 40% off + 10% off + free shipping w/ $25",
-  "ts": 1796059821.087737
  }
 }
