@@ -208,6 +208,7 @@
   "codes": [
    "GFCYBER"
   ],
+  "dead": true,
   "mid": 2061,
   "photo": true,
   "price": null,
@@ -511,19 +512,6 @@
   "title": "Etsy Coupon for Extra Savings 20% Off (Max. $10 Discount)",
   "ts": 1796155225.7783608
  },
- "65cbaaf4efcb2f12": {
-  "buy": "https://www.amazon.com/dp/B0FX7R5C6L?creative=9325&camp=1789&tag=dealnewscom&th=1&ascsubtag=r06d70y9va33s5qckz0skOGZyNazrIX7",
-  "mid": 1928,
-  "photo": true,
-  "price": 40.0,
-  "pub": 1796067138,
-  "store": "Amazon",
-  "thread": "https://www.dealnews.com/JLab-JBuds-Lux-ANC-Wireless-Over-Ear-Headphones-for-40-free-shipping-w-Prime/22450516.html?iref=rss",
-  "title": "JLab JBuds Lux ANC Wireless Over-Ear Headphones for $40 + free shipping w/ Prime",
-  "ts": 1796068826.5412064,
-  "watch": null,
-  "wish": "headphones"
- },
  "75b106d4dc0866a5": {
   "buy": "https://www.marathonsports.com/shop?utm_source=rakuten&utm_medium=affiliate&utm_keyword=NKa3hZyYoHA-zq5fLuF5DA7BDaPMh8YuKQ&ranMID=49471&ranEAID=NKa3hZyYoHA&ranSiteID=NKa3hZyYoHA-zq5fLuF5DA7BDaPMh8YuKQ",
   "codes": [
@@ -639,6 +627,7 @@
   "codes": [
    "BFCM26"
   ],
+  "dead": true,
   "mid": 2037,
   "photo": true,
   "price": 318.0,
