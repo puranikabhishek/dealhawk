@@ -263,6 +263,19 @@
   "watch": null,
   "wish": "keyboard"
  },
+ "39bbab42ce88569c": {
+  "buy": "https://www.amazon.com/dp/B0FJ2WXDRY?creative=9325&camp=1789&tag=dealnewscom&ref=t_ac&th=1&ascsubtag=eq6d86x7cmeub19tmqexyGAiK6VWHHr1",
+  "mid": 2248,
+  "photo": true,
+  "price": 238.0,
+  "pub": 1796322310,
+  "store": "Amazon",
+  "thread": "https://www.dealnews.com/Sony-In-Zone-H9-II-Wireless-Noise-Cancelling-Gaming-Headset-for-238-free-shipping/22462695.html?iref=rss",
+  "title": "Sony InZone H9 II Wireless Noise Cancelling Gaming Headset for $238 + free shipping",
+  "ts": 1796322620.397166,
+  "watch": null,
+  "wish": "noise cancelling"
+ },
  "3f60a8c065e074ce": {
   "buy": "https://aticaman.com/collections/black-friday?utm_source=dealnews&utm_medium=deal&utm_campaign=second-piece-black-friday",
   "codes": [
@@ -924,6 +937,19 @@
   "title": "HOMLYNS Gift Basket with Heated Blanket - $31.99 after coupon",
   "ts": 1796315421.1042845
  },
+ "9b603c3b6c1f94b4": {
+  "buy": "https://www.amazon.com/dp/B0BT4DP7SC?creative=9325&camp=1789&tag=dealnewscom&th=1&ascsubtag=586d86x7ec6ty19tmqeH2g0aEtcDDvU7",
+  "mid": 2249,
+  "photo": true,
+  "price": 28.0,
+  "pub": 1796320148,
+  "store": "Amazon",
+  "thread": "https://www.dealnews.com/products/Logitech/Logitech-Pebble-Keys-2-Wireless-Keyboard/518081.html?iref=rss-f1682",
+  "title": "Logitech Pebble Keys 2 Wireless Keyboard for $28 + free shipping",
+  "ts": 1796322620.397166,
+  "watch": null,
+  "wish": "wireless keyboard"
+ },
  "9f57e8125272c0dd": {
   "buy": "https://slickdeals.net/click?sdtid=20460375&sdfid=9&sdfib=1&lno=1&trd=https%20www%20amazon%20com%20dp%20B0FY45N1&pv=&au=&u3=MpwhnzJQLT_P2lZbp6ply2EOO5uJJtFiez_fDp50Zl8-UtKo8-r32HvNw4gL-in0zV5PwvqLL9F1iQ6dzRHFVTay3GW6FHk",
   "mid": 2081,
@@ -965,6 +991,20 @@
   "ts": 1796319025.2961454,
   "watch": null,
   "wish": "keyboard"
+ },
+ "a25a88dcca2e4b9d": {
+  "buy": "https://slickdeals.net/click?sdfib=1&lno=2&trd=PVO%20Mini%20WiFi%20Portable%20Projector&pv=&au=&u3=MipZ27jgQrkrok2so6XcsQxyKBg9_sMoUBPw4g8PVNTU3_JxvYmY9OpKjkGaNB0LUtHNk8nMyFA9r1S09aVpmG4",
+  "codes": [
+   "GBZRNBLU"
+  ],
+  "mid": 2247,
+  "photo": true,
+  "price": 39.9,
+  "pub": 1796306344,
+  "store": "Amazon",
+  "thread": "https://slickdeals.net/f/20467428-mini-wifi-portable-projector-w-bluetooth-hdmi-39-90-w-promo-code-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+  "title": "Mini WiFi Portable Projector w/ Bluetooth & HDMI $39.90 w/ Promo Code + Free Shipping w/ Prime or on $35+",
+  "ts": 1796322620.397166
  },
  "a58dee222b786d50": {
   "buy": "https://www.amazon.com/dp/B07KY8G9NM?creative=9325&camp=1789&tag=dealnewscom&ref=t_ac&th=1&ascsubtag=eg6d7qjvevw9m5nm6kltTUs8J50CYBNR",
@@ -1416,6 +1456,20 @@
   "ts": 1796221822.6228163,
   "watch": null,
   "wish": "air fryer"
+ },
+ "d9054af14d56b458": {
+  "buy": "https://www.macys.com/shop/sale/by-category/home?id=24294&cjevent=a4981c3bef4711f181a700e40a82b820&PID=cj_int&cj_af_cid=1599959&cj_af_type_i=516874&clickid=a4981c3bef4711f181a700e40a82b820&m_sc=inf&m_sb=inf&m_pl=MagicLinks&m_si=7785186&flexid=&cjData=MXxOfDB8WXww",
+  "codes": [
+   "FRIEND"
+  ],
+  "mid": 2246,
+  "photo": true,
+  "price": null,
+  "pub": 1796321912,
+  "store": "Macy's",
+  "thread": "https://www.dealnews.com/Macys-Friends-Family-Home-Sale-Up-to-85-off-after-extra-10-to-30-off-free-shipping-w-39/22462693.html?iref=rss",
+  "title": "Macy's Friends & Family Home Sale: Up to 85% off after extra 10% to 30% off + free shipping w/ $39",
+  "ts": 1796322620.397166
  },
  "de24aa2750421fdf": {
   "buy": "https://www.amazon.com/dp/B0HGY4VLTG?lv=shuf&ascsubtag=qb6d7qjvnjq8w5nm6klgf6Lbhl98AbEy&maas=maas_adg_0D2FD596478BDA515EFA76896F053B4F_afap_abs&tag=maas&channelId=404&ref_=aa_maas&plpRedirect=mhFallback",
