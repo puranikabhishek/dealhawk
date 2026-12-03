@@ -139,6 +139,19 @@
   "watch": "Echo Show 11",
   "wish": "echo show 11"
  },
+ "1ec502ea051d8965": {
+  "buy": "https://www.amazon.com/stores/page/FF87164E-20B1-43B0-A94D-FE35B5C4629E?creative=9325&camp=1789&tag=dealnewscom&ascsubtag=4o6d86buik2t4zlwgw4qSIjoRvmOCP8F",
+  "mid": 2235,
+  "photo": true,
+  "price": null,
+  "pub": 1796317258,
+  "store": "Amazon",
+  "thread": "https://www.dealnews.com/Bakers-Signature-Parchment-Paper-Air-Fryer-Liner-Cupcake-Liner-Deals-at-Amazon-Up-to-37-off-free-shipping-w-Prime/22462589.html?iref=rss",
+  "title": "Baker's Signature Parchment Paper, Air Fryer Liner, & Cupcake Liner Deals at Amazon: Up to 37% off + free shipping w/ Prime",
+  "ts": 1796319025.2961454,
+  "watch": null,
+  "wish": "air fryer"
+ },
  "21ae391bade20ea7": {
   "buy": "https://www.amazon.com/dp/B0HCBX9CTF",
   "codes": [
@@ -693,6 +706,20 @@
   "title": "80\" Bird Feeder Pole w/ Squirrel Baffle & 2 Hooks $22.79 w/ Promo Code + Free Shipping w/ Prime or on $35+",
   "ts": 1796221822.6228163
  },
+ "86895263691a920c": {
+  "buy": "https://www.amazon.com/dp/B0GFNBBBJX",
+  "codes": [
+   "ULGT5SKO"
+  ],
+  "mid": 2234,
+  "photo": true,
+  "price": 9.99,
+  "pub": 1796318066,
+  "store": "Amazon",
+  "thread": "https://slickdeals.net/f/20468604-hilife-portable-travel-steamer-9-99-after-coupon?utm_source=rss&utm_content=&utm_medium=RSS2",
+  "title": "HiLIFE Portable travel steamer - $9.99 after coupon",
+  "ts": 1796319025.2961454
+ },
  "8761ee9ed3ab0cfe": {
   "buy": "https://slickdeals.net/click?sdfib=1&lno=17&trd=YiChengStore%20via%20Amazon&pv=&au=&u3=MqJMQ1eIrDgo3VP3sDihDYd1vo9fesh8c_BPWxeRMgeg_Ya84H_d2vuL-9rjt8SLlQ4rEgMpG-5VL0uUjMBY_cM1segr-JujR3ERgY9Actp2J2z2rexX3RWywIJc6vwYZzdz8zL0GEpVFlAB1BxTapjgFKBQQsm9yRM1dAxclpIge1ZbCW7cfB2I",
   "codes": [
@@ -856,6 +883,21 @@
   "thread": "https://www.dealnews.com/Groupon-Cyber-Week-Deals-Up-to-80-off-shipping-varies/22459286.html?iref=rss",
   "title": "Groupon Cyber Week Deals: Up to 80% off + shipping varies",
   "ts": 1796245226.5181947
+ },
+ "a0eb425a27573e14": {
+  "buy": "https://slickdeals.net/click?sdfib=1&lno=21&trd=MyGolfGuru%20via%20Amazon&pv=&au=&u3=MqKSAO3HBvr2ajrVPIBlo57yWEaid3vRv2IgB5KKO9GNL4tDG-S4WUSE0f7wth9lp2fgxpwG_BiBzH_fPxH1WVPWYvPQM3hWkFVTwpbg-1rVxgsgVsdT8JjxaI2GRWc8xMyV4-nL_e0mDeshRXHWUubkGONYM7ZlJ6an0O1ke1wWtuK2QRH6t9ow",
+  "chat": "1112932715",
+  "mid": 2231,
+  "photo": true,
+  "price": 29.99,
+  "pub": 1796317970,
+  "steal": "50% off",
+  "store": "MyGolfGuru via Amazon",
+  "thread": "https://slickdeals.net/f/20468601-vgn-n75-75-wired-mechanical-gaming-keyboard-w-media-knob-rgb-backlighting-29-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2",
+  "title": "VGN N75 75% Wired Mechanical Gaming Keyboard w/ Media Knob & RGB Backlighting $29.99 + Free Shipping w/ Prime or on $35+",
+  "ts": 1796319025.2961454,
+  "watch": null,
+  "wish": "keyboard"
  },
  "a58dee222b786d50": {
   "buy": "https://www.amazon.com/dp/B07KY8G9NM?creative=9325&camp=1789&tag=dealnewscom&ref=t_ac&th=1&ascsubtag=eg6d7qjvevw9m5nm6kltTUs8J50CYBNR",
@@ -1168,6 +1210,20 @@
   "thread": "https://www.dealnews.com/Michael-Kors-Mens-Friends-Family-Deals-at-Macys-Extra-30-off-up-to-66-off-free-shipping-w-39/22459283.html?iref=rss-f1682",
   "title": "Michael Kors Men's Friends & Family Deals at Macy's: Extra 30% off, up to 66% off + free shipping w/ $39",
   "ts": 1796248826.9052358
+ },
+ "cce3f33350f19b06": {
+  "buy": "https://www.amazon.com/dp/B0GGJCGTB3",
+  "codes": [
+   "E3Q6F0RO"
+  ],
+  "mid": 2233,
+  "photo": true,
+  "price": 6.99,
+  "pub": 1796318624,
+  "store": "Amazon",
+  "thread": "https://slickdeals.net/f/20468661-gkbk-women-short-sleeve-sweater-6-99-after-coupon?utm_source=rss&utm_content=&utm_medium=RSS2",
+  "title": "GKBK Women Short Sleeve Sweater - $6.99 After coupon",
+  "ts": 1796319025.2961454
  },
  "cd67cc56cdfc49ac": {
   "buy": "https://slickdeals.net/click?sdtid=20464101&sdfid=9&sdfib=1&lno=1&trd=Logitech%20Keys%20to%20Go%20Bluetooth%20Ke&pv=&au=&u3=Mo8ZKQlrY7YEFiyctyT_Z-lQi4xZXXr2Xckqc7pIDvJQKukDEv6zB3hyFsxWZfzWs743dIq5O9X_aOkzF4qbyCQ",
