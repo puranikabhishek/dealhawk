@@ -54,6 +54,19 @@
   "title": "CheapCaribbean Cyber Deals: $500 off sitewide",
   "ts": 1796389238.6342504
  },
+ "0a11540372aa227b": {
+  "buy": "https://www.amazon.com/gp/product/B0H8D6VSFQ/ref=ox_sc_act_title_1?smid=A3VEMIYUSOUEC6&th=1",
+  "mid": 2390,
+  "photo": true,
+  "price": 28.79,
+  "pub": 1796481900,
+  "store": "Amazon",
+  "thread": "https://www.amazon.com/gp/product/B0H8D6VSFQ/ref=ox_sc_act_title_1?smid=A3VEMIYUSOUEC6&th=1",
+  "title": "Frixalox 3-Typing Angles Wired Ergonomic Split Keyboard with RGB Light $28.79",
+  "ts": 1796482822.3228052,
+  "watch": null,
+  "wish": "keyboard"
+ },
  "0b2a9722ab9e0e46": {
   "buy": "https://slickdeals.net/click?sdfib=1&lno=1&trd=HALHSAP%2010%20Pack%20Solar%20Christmas%20&pv=&au=&u3=MqcJP_yBxsBAKQR4Cs9airQ-OOWkhuTwwxGM2APZ2gN5MJ7A7XT3rJIooWbmp7R9FK__VLlzZ4N2f1iZH8WkKgs",
   "codes": [
@@ -813,21 +826,6 @@
   "thread": "https://www.dealnews.com/Fanatics-Weekend-Sale-Up-to-Extra-60-off-Get-it-before-Xmas/22464875.html?iref=rss",
   "title": "Fanatics Weekend Sale: Up to Extra 60% off + Get it before Xmas",
   "ts": 1796443221.3535879
- },
- "d823e1f437ddead4": {
-  "buy": "https://slickdeals.net/click?trd=Get+Deal+at+Lenovo&sdtid=20471205&tid=20471205&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f0602004ef8e11f189b922c6a7576d50&au=145758d7078544b693abc493eed3ad7e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-  "codes": [
-   "OUTLET20"
-  ],
-  "dead": true,
-  "mid": 2291,
-  "photo": true,
-  "price": 349.49,
-  "pub": 1796350571,
-  "store": "",
-  "thread": "https://slickdeals.net/f/20471205-lenovo-ideacentre-tower-8l-intel-i5-14400-16gb-ddr5-512-gb-ssd-windows-11-desktop-pc-349-49?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-  "title": "Lenovo IdeaCentre Tower 8L - Intel i5-14400, 16GB DDR5, 512 GB SSD, Windows 11, Desktop PC - $349.49",
-  "ts": 1796353223.5970404
  },
  "dd4f0998e2808753": {
   "buy": "https://slickdeals.net/click?sdfib=1&lno=5&trd=Ucanfeel%20Plantar%20Fasciitis%20Insol&pv=&au=&u3=MoRdj0nsYlW_AP_50nIFlL86Sd92MELte6E5ZW2TNuNqfGUmKpsK_OtJRtKhk9KJIEBUngAvdDtZKI75FQAxxAM",
