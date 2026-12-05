@@ -520,20 +520,6 @@
   "title": "U.S. Polo Assn. Cyber Monday Deals: Extra 30% off sitewide + free shipping w/ $50",
   "ts": 1796401821.9923606
  },
- "5c13af3fa83aea71": {
-  "buy": "https://www.amazon.com/dp/B0HGXP99N2",
-  "codes": [
-   "UZ02DIBX"
-  ],
-  "mid": 2223,
-  "photo": true,
-  "price": 5.69,
-  "pub": 1796314738,
-  "store": "Amazon",
-  "thread": "https://slickdeals.net/f/20468256-pink-christmas-wrapping-paper-reversible-17-in-x-33-ft-5-69-50-off-w-promo-code?utm_source=rss&utm_content=&utm_medium=RSS2",
-  "title": "Pink Christmas Wrapping Paper, Reversible (17 in x 33 ft) \u2013 $5.69 (50% Off w/ Promo Code)",
-  "ts": 1796315421.1042845
- },
  "5c8263b1ad56a9a6": {
   "buy": "https://slickdeals.net/click?lno=1&trd=https%20www%20jimmyjohns%20wbr%20com&pv=&au=&u3=MozuaeS7abgOqGxAETOMHDjzmW-xroTmn44hYe_9Kfnhx8rS4PGC4ZY2sZuRwv2cxDDoi-EcZYQ",
   "codes": [
@@ -602,6 +588,20 @@
   "thread": "https://www.dealnews.com/Garrett-Wade-Clearance-Up-to-70-off-free-shipping-w-125/22463029.html?iref=rss-f1682",
   "title": "Garrett Wade Clearance: Up to 70% off + free shipping w/ $125",
   "ts": 1796349625.5851462
+ },
+ "695bfd6690b38f7f": {
+  "buy": "https://slickdeals.net/click?lno=17&trd=GKUtech%20com&pv=&au=&u3=Mwtg4mukUiaNDIF0MDz74-Aasf0X3SgH4kKnxTINbA75aHm8aWxbAVL__x5OuKXWMuDipjMgOF8AdcHi19__eKLD3mIh8hCPiRYv3Vr_hjdG-4vZ7IyYBNpgGH0cYMeNVIB1BSfI2Zpm3nRFKO3XR-7a3yuB0Q",
+  "codes": [
+   "SD50C600"
+  ],
+  "mid": 2377,
+  "photo": true,
+  "price": 75.0,
+  "pub": 1796426992,
+  "store": "GKUtech.com",
+  "thread": "https://slickdeals.net/f/20477601-gku-c600-2-5k-front-1080p-rear-dual-dash-cam-w-4g-lte-wifi-6-cloud-storage-gps-64gb-microsd-card-hardware-kit-75-free-s-h?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+  "title": "GKU C600 2.5K Front + 1080P Rear Dual Dash Cam w/ 4G LTE, WiFi 6, Cloud Storage & GPS + 64GB microSD Card & Hardware Kit $75 + Free S&H",
+  "ts": 1796445021.878408
  },
  "69977c5cd7cd29aa": {
   "buy": "https://slickdeals.net/click?sdfib=1&lno=6&trd=Amazon&pv=&au=&u3=Ml-oRyMrur6ynX1njeGhOlRnt2o1M9Jhtrr7q5lTvUoPzAoYjHhZLmvrKr3ilQqYcQodlCEawxW5ZGoZ5DhGtXwlqCOSKwJiv-_1LV8",
@@ -808,22 +808,9 @@
   "title": "RGB+CCT Smart Floor Lamp for $40 + free shipping",
   "ts": 1796403627.5264356
  },
- "984e89abfe935e67": {
-  "buy": "https://www.amazon.com/dp/B0H6LD7ZL4",
-  "codes": [
-   "E6OIZ09H"
-  ],
-  "mid": 2224,
-  "photo": true,
-  "price": 31.99,
-  "pub": 1796315134,
-  "store": "Amazon",
-  "thread": "https://slickdeals.net/f/20468304-homlyns-gift-basket-with-heated-blanket-31-99-after-coupon?utm_source=rss&utm_content=&utm_medium=RSS2",
-  "title": "HOMLYNS Gift Basket with Heated Blanket - $31.99 after coupon",
-  "ts": 1796315421.1042845
- },
  "9850e2be908d3993": {
   "buy": "https://slickdeals.net/click?lno=29&trd=b%20Woot%20b&pv=&au=&u3=M5p5JJqg8RUAhJBGXgp1o9WDOiMnuuSJJrUNejAyjU5wJhj7LjezgY1mcYyH25rfz5hSWLd2JEv2yA5YsxTApUqrp5d6ylIympMI7byBsKY1ETd0m6o_eEb6H73Xjhg0pbQ7bNsGSkUz",
+  "dead": true,
   "mid": 2356,
   "photo": true,
   "price": 158.0,
