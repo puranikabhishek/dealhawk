@@ -67,6 +67,21 @@
   "watch": null,
   "wish": "keyboard"
  },
+ "1bdf8c70094756ce": {
+  "buy": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20489814&tid=20489814&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2c8ef1b8f1fb11f18a1d2a04fa76856b&au=3409b03a90064906a74eb420dbb3a40d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+  "chat": "1112932715",
+  "mid": 2482,
+  "photo": true,
+  "price": 79.99,
+  "pub": 1796618759,
+  "steal": "75% off",
+  "store": "",
+  "thread": "https://slickdeals.net/f/20489814-usb-c-hub-with-media-player-buttons-hdmi-4k60hz-usb-c-5gbps-usb-a-5gbps-microsd-sd-card-reader-3-5mm-headphone-jack-for-ipad-pro-air-mini-listed-79-99-now-19-99-75-off?utm_source=rss&utm_content=&utm_medium=RSS2",
+  "title": "USB-C Hub with Media Player Buttons, HDMI 4K60Hz, USB-C 5Gbps, USB-A 5Gbps, MicroSD/SD Card Reader, 3.5mm Headphone Jack, For iPad Pro, Air Mini, listed $79.99 now $19.99 75%off",
+  "ts": 1796619630.0510697,
+  "watch": null,
+  "wish": "headphone"
+ },
  "26120b7d2103f7e3": {
   "buy": "https://fanatics.93n6tx.net/c/10534/612742/9663?URL=https%3A%2F%2Fwww.fanatics.com%2F&subId1=la6d9ail0faysdjcklslnvFw3gwGC3qb",
   "codes": [
@@ -143,6 +158,7 @@
   "codes": [
    "FRIENDSANDFAM"
   ],
+  "dead": true,
   "mid": 2473,
   "photo": true,
   "price": 17.0,
@@ -236,21 +252,6 @@
   "title": "157.5' Twinkly Strings 600 RGB LED Mappable String Lights $90 + Free S&H w/ Prime",
   "ts": 1796562024.589796
  },
- "8626d092e958c178": {
-  "buy": "https://clicks.trx-hub.com/xid/hip2save_c4db4_hip2save?q=https%3A%2F%2Fqvc.uikc.net%2Fc%2F12116%2F565130%2F9368%3Fu%3Dhttps%253A%252F%252Fwww.qvc.com%252Fp%252Fring-battery-doorbell-2k-w-glass-break-sensor--ring-assist%252FE332064&p=https%3A%2F%2Fhip2save.com%2Fdeals%2Fring-video-doorbell%2F&event_type=click&devicetype=desktop",
-  "codes": [
-   "HOLIDAY20",
-   "HELLO10"
-  ],
-  "mid": 2402,
-  "photo": true,
-  "price": 29.98,
-  "pub": 1796488920,
-  "store": "Trx-hub",
-  "thread": "https://hip2save.com/deals/ring-video-doorbell/",
-  "title": "Ring 2K Doorbell AND Glass Break Sensor Bundle from $29.98 Shipped (Regularly $99)",
-  "ts": 1796490023.1187372
- },
  "873d0b4f6316b60b": {
   "buy": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20481855&tid=20481855&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=9ef475faf0d111f1a0bf6a167d64e6ff&au=8f2303c79e264dcbb3aaef9766276cf8&action_source=Deal+Details+-+Sticky+Bar+CTA",
   "codes": [
@@ -321,20 +322,6 @@
   "watch": null,
   "wish": "mouse"
  },
- "a2abb43d8d8f8e22": {
-  "buy": "https://www.amazon.com/dp/B0HCV5CVN7",
-  "codes": [
-   "L362020S"
-  ],
-  "mid": 2403,
-  "photo": true,
-  "price": 39.99,
-  "pub": 1796488342,
-  "store": "Amazon",
-  "thread": "https://slickdeals.net/f/20481531-gooloo-f7-jump-starter-with-compressed-air-duster-39-99-after-coupon?utm_source=rss&utm_content=&utm_medium=RSS2",
-  "title": "GOOLOO F7 Jump Starter with Compressed Air Duster - $39.99 after coupon",
-  "ts": 1796490023.1187372
- },
  "a936ef606dd5456c": {
   "buy": "https://slickdeals.net/click?lno=32&trd=https%20www%207%20eleven%20com&pv=&au=&u3=MiVyEAZzRRFquvZp-aDlzPGCLL8ijPOmfl8NNB3GN8S7pcTiOfcxMMGihU-9rOSxqpAtjHBl",
   "codes": [
@@ -369,6 +356,7 @@
    "BEAUTYFRIENDS",
    "FJFRIENDS"
   ],
+  "dead": true,
   "mid": 2472,
   "photo": true,
   "price": null,
