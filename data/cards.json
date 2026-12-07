@@ -1,4 +1,18 @@
 {
+ "0b794b36d7b3766e": {
+  "buy": "https://www.nflshop.com/os-1?irclickid=yW90DESR2xyZRyER36SmR0ifUkrRb2xHyXdo0M0&irgwc=1&afsrc=1&_s=afl_impact&utm_source=Impact&utm_medium=affiliates&SSAID=10534",
+  "codes": [
+   "BLITZ"
+  ],
+  "mid": 2495,
+  "photo": true,
+  "price": null,
+  "pub": 1796649798,
+  "store": "NFL Shop",
+  "thread": "https://www.dealnews.com/NFL-Shop-Coupon-30-off-shipping-varies/22472737.html?iref=rss",
+  "title": "NFL Shop Coupon: 30% off + shipping varies",
+  "ts": 1796650225.6903481
+ },
  "0cb21adb4c44a0f9": {
   "buy": "https://slickdeals.net/click?sdfib=1&lno=12&trd=ITICdecor%2050%20LED%20C7%20Solar%20Christ&pv=&au=&u3=Moagjm2QKDdVcxZJkTfLv2FlP0fEMg4zR7uGrYVd8glXBD5-9HYXtd_r5e-sngrcDiCnFiMko9w3C96ipHTPg0w",
   "codes": [
@@ -26,19 +40,6 @@
   "thread": "https://hip2save.com/deals/ulta-promo/",
   "title": "RUN! This Rare ULTA Promo Code Includes High-End Gift Ideas!",
   "ts": 1796576424.8102853
- },
- "10def21e12f77d37": {
-  "buy": "https://www.ebay.com/itm/137282203917",
-  "mid": 2426,
-  "photo": true,
-  "price": 30.36,
-  "pub": 1796509880,
-  "store": "eBay",
-  "thread": "https://slickdeals.net/f/20482932-pioneer-a50-dual-mode-wireless-headphones-with-hybrid-active-noise-cancellation-30-36?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "title": "Pioneer A50 Dual Mode Wireless Headphones with Hybrid Active Noise Cancellation $30.36",
-  "ts": 1796520618.3945796,
-  "watch": null,
-  "wish": "headphones"
  },
  "18678ca3f9e2b337": {
   "buy": "https://www.amazon.com/dp/B0BT4DP7SC",
@@ -138,6 +139,20 @@
   "thread": "https://www.dealnews.com/Nintendo-Switch-2-Console-for-459-free-shipping-w-Prime/22472644.html?iref=rss",
   "title": "Nintendo Switch 2 Console for $459 + free shipping w/ Prime",
   "ts": 1796648424.7455196
+ },
+ "3c8f19f3799d7710": {
+  "buy": "https://electronics.woot.com/offers/new-nintendo-switch-2-system-0?cjdata=MXxOfDB8WXww&utm_medium=affiliate&utm_campaign=CJ&cjevent=72fba2d5f24211f1834b02e20a82b824&utm_source=dealnews.com&utm_term=72fba2d5f24211f1834b02e20a82b824",
+  "codes": [
+   "MONDAY"
+  ],
+  "mid": 2496,
+  "photo": true,
+  "price": 469.0,
+  "pub": 1796644930,
+  "store": "Woot! An Amazon Company",
+  "thread": "https://www.dealnews.com/Nintendo-Switch-2-Console-for-459-free-shipping-w-Prime/22472644.html?iref=rss-f1682",
+  "title": "Nintendo Switch 2 Console for $459 + free shipping w/ Prime",
+  "ts": 1796650225.6903481
  },
  "6096ce01471d486e": {
   "buy": "https://gap.dodxnr.net/c/10534/821955/10153?subId1=gm6d9ot27ez1gt1d6r5dRlwrigax4iJ1",
@@ -320,20 +335,6 @@
   "watch": null,
   "wish": "keyboard"
  },
- "a936ef606dd5456c": {
-  "buy": "https://slickdeals.net/click?lno=32&trd=https%20www%207%20eleven%20com&pv=&au=&u3=MiVyEAZzRRFquvZp-aDlzPGCLL8ijPOmfl8NNB3GN8S7pcTiOfcxMMGihU-9rOSxqpAtjHBl",
-  "codes": [
-   "FROSTY10"
-  ],
-  "mid": 2425,
-  "photo": true,
-  "price": 20.0,
-  "pub": 1796519345,
-  "store": "",
-  "thread": "https://slickdeals.net/f/20483769-7-eleven-12-5-26-10-off-20-order?utm_source=rss&utm_content=&utm_medium=RSS2",
-  "title": "7-Eleven: 12/5/26, $10 off $20+ order",
-  "ts": 1796520618.3945796
- },
  "aad996347f788e77": {
   "buy": "https://www.amazon.com/dp/B0FY4TRLC8/?creative=9325&camp=1789&tag=dealnewscom&m=A3ELVJYZSPWJC4&ascsubtag=dh6d9ot2g0t1g91d6r5dMoKXlUhvbAoG",
   "codes": [
@@ -431,6 +432,19 @@
   "ts": 1796571022.0389485,
   "watch": null,
   "wish": "mouse"
+ },
+ "ca7b2ab342eca056": {
+  "buy": "https://www.amazon.com/dp/B0DC8ZMR1P?creative=9325&camp=1789&tag=dealnewscom&smid=ATVPDKIKX0DER&th=1&ascsubtag=b86d9p3s9qw1hc11pqn0qeIDGDOaNmev",
+  "mid": 2497,
+  "photo": true,
+  "price": 100.0,
+  "pub": 1796642314,
+  "store": "Amazon",
+  "thread": "https://www.dealnews.com/Amazon-Echo-Show-8-HD-Smart-Display-for-100-free-shipping/22472592.html?iref=rss-c142",
+  "title": "Amazon Echo Show 8 HD Smart Display for $100 + free shipping",
+  "ts": 1796650225.6903481,
+  "watch": "Echo Show 8",
+  "wish": "echo show 8"
  },
  "d00575db5ee9bae4": {
   "buy": "https://slickdeals.net/click?sdfib=1&lno=21&trd=Amazon&pv=&au=&u3=MoaNqQ9_ourbN1HXlyaqlYgENxQtV7NC1xz7i2zHFwFHe3hQEv9j3kKwGHVuAK_CtL6DK9Ff9e-gLHoCmLhg1aTnCagdFo2WEtcYv2dXAb7_iN8",
