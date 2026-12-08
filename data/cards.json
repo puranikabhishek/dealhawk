@@ -272,6 +272,20 @@
   "watch": null,
   "wish": "air fryer"
  },
+ "36b930ab8895e13a": {
+  "buy": "https://www.macys.com/shop/mens/cologne-grooming/cologne?id=30088&cjevent=15eda19bf34211f1832a00df0a82b82a&PID=cj_int&cj_af_cid=1599959&cj_af_type_i=516874&clickid=15eda19bf34211f1832a00df0a82b82a&m_sc=inf&m_sb=inf&m_pl=MagicLinks&m_si=7785186&flexid=&cjData=MXxOfDB8WXww",
+  "codes": [
+   "FRIEND"
+  ],
+  "mid": 2640,
+  "photo": true,
+  "price": 10.95,
+  "pub": 1796758958,
+  "store": "Macy's",
+  "thread": "https://www.dealnews.com/Macys-Friends-Family-Mens-Cologne-Deals-Extra-15-off-free-shipping-w-39/22477771.html?iref=rss",
+  "title": "Macy's Friends & Family Men's Cologne Deals: Extra 15% off + free shipping w/ $39",
+  "ts": 1796760033.308516
+ },
  "3c8f19f3799d7710": {
   "buy": "https://electronics.woot.com/offers/new-nintendo-switch-2-system-0?cjdata=MXxOfDB8WXww&utm_medium=affiliate&utm_campaign=CJ&cjevent=72fba2d5f24211f1834b02e20a82b824&utm_source=dealnews.com&utm_term=72fba2d5f24211f1834b02e20a82b824",
   "codes": [
@@ -288,6 +302,7 @@
  },
  "4061fc730ebb0d90": {
   "buy": "https://slickdeals.net/click?sdtid=20499339&sdfid=9&lno=7&trd=https%20www%20bestbuy%20com%20product%20a%20&pv=&au=&u3=M4RUrkn_PeeTlW4mLrrf_JhvIw2fU0irieWW0DfwgXeS_hYianAhLUvf-fmETVB0fvb08yZpxSaSz37ry1nI8HKhUbJbpwQpPcWQvE_xW9bV4LDIkVoopO8ThHv8o9xX-ces-5vkMXsK9rmewb8DmxOITLMM5NoLiaWpRoXthaHE",
+  "dead": true,
   "mid": 2636,
   "photo": true,
   "price": 59.0,
