@@ -413,6 +413,20 @@
   "watch": null,
   "wish": "keyboard"
  },
+ "77887de93f1d7fbd": {
+  "buy": "https://www.amazon.com/dp/B0FD3JJ14T",
+  "codes": [
+   "61HRA91A"
+  ],
+  "mid": 2597,
+  "photo": true,
+  "price": 9.99,
+  "pub": 1796735661,
+  "store": "Amazon",
+  "thread": "https://slickdeals.net/f/20497329-bostanten-clear-bag-for-stadium-events-9-99-after-coupon?utm_source=rss&utm_content=&utm_medium=RSS2",
+  "title": "BOSTANTEN Clear Bag for Stadium Events - $9.99 after coupon",
+  "ts": 1796736621.4029632
+ },
  "77f9ee9b332490b3": {
   "buy": "https://slickdeals.net/click?sdfib=1&lno=10&trd=b%20BETBO%20Men%20s%20Long%20Sleeves%20Fishi&pv=&au=&u3=MjqMk0B4zEvn664Q433d0pl3Jdvp92z7z4RnIUAfRqdW3mPQDL9w13eouXXHoWxYUgv--HByzXGoNquuF2fXDSc",
   "codes": [
@@ -590,20 +604,6 @@
   "thread": "https://slickdeals.net/f/20493525-polarized-wrap-around-fit-over-night-driving-glasses-6-99-59-off-w-promo-code?utm_source=rss&utm_content=&utm_medium=RSS2",
   "title": "Polarized Wrap-Around Fit-Over Night Driving Glasses \u2013 $6.99 (59% Off w/ Promo Code)",
   "ts": 1796673623.0169654
- },
- "962d0f5a9f545dc9": {
-  "buy": "https://www.woot.com/category/tools",
-  "codes": [
-   "GET10"
-  ],
-  "mid": 2475,
-  "photo": true,
-  "price": 6.0,
-  "pub": 1796605444,
-  "store": "Woot with Code GET10",
-  "thread": "https://slickdeals.net/f/20489055-extra-10-off-home-yard-tools-at-woot-with-code-get10-new-customers-15?utm_source=rss&utm_content=&utm_medium=RSS2",
-  "title": "Extra 10% Off Home & Yard Tools at Woot with Code GET10 (New Customers 15%)",
-  "ts": 1796607022.4593256
  },
  "982c5a544fc8728a": {
   "buy": "https://www.amazon.com/dp/B0CZMWSTLM",
@@ -1087,6 +1087,7 @@
  },
  "f96f72cbbb095ffd": {
   "buy": "https://slickdeals.net/click?sdfib=1&lno=8&trd=https%20www%20amazon%20com%20dp%20B0FR7MYW&pv=&au=&u3=Mt6jYPt0B-H-FreZTYrZdoN08Gpslns2VUDhNGOQbsMA4lGiLfcGoWswMuSMSU-SDc8spkka3zBWwnlUMqjC4IoNu4x36xs",
+  "dead": true,
   "mid": 2593,
   "photo": true,
   "price": 40.99,
