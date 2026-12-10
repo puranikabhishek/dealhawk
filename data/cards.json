@@ -303,19 +303,6 @@
   "title": "Old Navy Let It Sale: 50% to 60% off + extra 10% off + free shipping w/ $50",
   "ts": 1796778026.1782897
  },
- "2794b1db056bf4e1": {
-  "buy": "https://www.amazon.com/dp/B0D4Z9C562?lv=shuf&ascsubtag=bd6da4kzaosfa5ohpmgpPsg28RLwOD3A&th=1&tag=dealnewscom&creative=9325&camp=1789&channelId=1&plpRedirect=mhFallback",
-  "mid": 2613,
-  "photo": true,
-  "price": 167.0,
-  "pub": 1796742147,
-  "store": "Amazon",
-  "thread": "https://www.dealnews.com/products/Bose/Bose-Quiet-Comfort-Wireless-Headphones/496422.html?iref=rss",
-  "title": "Bose QuietComfort Wireless Headphones for $167 + free shipping w/ Prime",
-  "ts": 1796743823.1237466,
-  "watch": "Bose QuietComfort headphones",
-  "wish": "quietcomfort"
- },
  "27db88105a8175af": {
   "buy": "https://www.amazon.com/dp/B0C3HCD34R?creative=9325&camp=1789&tag=dealnewscom&th=1&ascsubtag=gi6da6yrsdl3gelnkbmdgWCJOwkSlUVS",
   "mid": 2637,
@@ -524,19 +511,6 @@
   "ts": 1796778026.1782897,
   "watch": null,
   "wish": "sennheiser"
- },
- "4ebbc85fd0ce20c1": {
-  "buy": "https://slickdeals.net/click?sdfib=1&lno=3&trd=Amazon&pv=&au=&u3=Mg3tOwyClwvxh7RhKSFXMAqrnUqWixuGKBL1XVBHvPEZWA_zydJ9HXDvy9URk-drA8vlXLDGMzJzz6EYm93VwH6WvtQmTyw8q2Z_ykH7oLy-Ed7CuAuaIAUwxCJbicpyFfUR5tjB4aHFUnK_-kWeohNAGJbJ38SdBtL2DhHaHsYar2Onv_fZf1g",
-  "mid": 2614,
-  "photo": true,
-  "price": 27.99,
-  "pub": 1796740325,
-  "store": "Amazon",
-  "thread": "https://slickdeals.net/f/20497812-presonus-hd5-closed-back-over-ear-studio-monitoring-headphones-27-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-  "title": "PreSonus HD5 Closed-Back Over-Ear Studio Monitoring Headphones $27.99 + Free Shipping w/ Prime or on $35+",
-  "ts": 1796743823.1237466,
-  "watch": null,
-  "wish": "headphones"
  },
  "50ebd44b23048ba1": {
   "buy": "https://www.amazon.com/dp/B0G6YYCK48",
@@ -1053,20 +1027,6 @@
   "title": "Samsung Galaxy Tab S12 Ultra 256GB 14.6\" Wi-Fi Tablet w/ S Pen for From $775 w/ trade-in + free shipping",
   "ts": 1796833825.117169
  },
- "c21fc4285ae923bf": {
-  "buy": "https://www.amazon.com/dp/B0B8HVMTZW",
-  "codes": [
-   "UATI7Q0C"
-  ],
-  "mid": 2612,
-  "photo": true,
-  "price": 13.49,
-  "pub": 1796743637,
-  "store": "Amazon",
-  "thread": "https://slickdeals.net/f/20498223-lusy-dm-40pcs-christmas-gift-bags-13-49-after-coupon?utm_source=rss&utm_content=&utm_medium=RSS2",
-  "title": "Lusy DM 40pcs Christmas gift bags - $13.49 after coupon",
-  "ts": 1796743823.1237466
- },
  "c5241b9c21698684": {
   "buy": "https://www.fanatics.com/college/sale-items/o-83+os-78+z-85462637-3068321878?irclickid=0HAwCaSkAxyZTBVzaIy9UWwwUkrR6AW0Mww9RU0&irgwc=1&afsrc=1&_s=afl_impact&utm_source=Impact&utm_medium=affiliates&SSAID=10534",
   "codes": [
@@ -1168,6 +1128,7 @@
   "codes": [
    "JOLLYDEAL"
   ],
+  "dead": true,
   "mid": 2746,
   "photo": true,
   "price": 390.39,
