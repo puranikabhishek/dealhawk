@@ -937,6 +937,7 @@
   "codes": [
    "FLASH"
   ],
+  "dead": true,
   "mid": 2745,
   "photo": true,
   "price": null,
