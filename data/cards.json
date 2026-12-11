@@ -205,6 +205,7 @@
  },
  "377065bc481fccca": {
   "buy": "https://slickdeals.net/click?sdtid=20515404&sdfid=9&lno=1&trd=Walmart&pv=&au=&u3=MnReJcdDLqFUbyOMh7zBT8vo82K9FUjszgxsoZCyo3b_sA3Pc7sVVO_CzN3zfGsn6OHJF9yi9j6Uc7lSYd2SFSxh_SCakMFIevGiQCD3BQQ6tYZy",
+  "dead": true,
   "mid": 2861,
   "photo": true,
   "price": 71.01,
@@ -257,6 +258,19 @@
   "thread": "https://slickdeals.net/f/20515803-30-pack-christmas-rubber-bracelets-party-favors-stocking-stuffers-w-promo-code-4-49-w-prime?utm_source=rss&utm_content=&utm_medium=RSS2",
   "title": "30-Pack Christmas Rubber Bracelets, Party Favors & Stocking Stuffers w/ Promo Code $4.49 w/ Prime",
   "ts": 1797001226.610489
+ },
+ "43db60300cad0d88": {
+  "buy": "https://www.amazon.com/gp/product/B0BT4DP7SC/ref=ox_sc_act_image_1?smid=ATVPDKIKX0DER&th=1",
+  "mid": 2883,
+  "photo": true,
+  "price": 28.49,
+  "pub": 1797011100,
+  "store": "Amazon",
+  "thread": "https://www.amazon.com/gp/product/B0BT4DP7SC/ref=ox_sc_act_image_1?smid=ATVPDKIKX0DER&th=1",
+  "title": "Logitech Pebble Keys 2 K380s Bluetooth Keyboard $28.49",
+  "ts": 1797012029.579772,
+  "watch": null,
+  "wish": "keyboard"
  },
  "46365089d183c8ca": {
   "buy": "https://slickdeals.net/click?lno=27&trd=deal&pv=&au=&u3=M7KVlKt8CVdGAnrWFDWISIH2x-sKy_q9jDvhw1jE2EYGkcOHbhGg8ApQW-DN_HpwXdQ64YwB_bPVZayW4Xy1K-0kJpX1Vl3mHDfb0hL30Qj2TzR0HP7Ak-c1Ams2_k3lLp-cq6USMtvX4m-pAPTi4gGn2sVerIndNF6jhB0",
@@ -657,6 +671,20 @@
   "title": "Woot Market Tool Sale: Up to 71% off + extra 15% off + free shipping w/ Prime",
   "ts": 1796909420.8890874
  },
+ "98d7c2613f698630": {
+  "buy": "https://www.amazon.com/dp/B0FQJCM1ZB",
+  "codes": [
+   "DEALAM124ZB"
+  ],
+  "mid": 2881,
+  "photo": true,
+  "price": 198.99,
+  "pub": 1796927012,
+  "store": "Amazon",
+  "thread": "https://slickdeals.net/f/20511186-longplus-waterproof-12mp-ultra-hd-poe-security-camera-system-8ch-nvr-with-4pcs-ip-cameras-2tb-hdd-included-198-99-ac?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+  "title": "LONGPLUS Waterproof 12MP Ultra HD PoE Security Camera System, 8CH NVR with 4Pcs IP Cameras, 2TB HDD Included $198.99 AC",
+  "ts": 1797012029.579772
+ },
  "98df460fd7130ad0": {
   "buy": "https://slickdeals.net/click?sdtid=20515932&sdfid=9&sdfib=1&lno=1&trd=https%20www%20amazon%20com%20dp%20B0DPNCNJ&pv=&au=&u3=MmRR5bUJ4Tw_RFlgzfGwXxZXw2PcvyYNmoVfTtt3ad9S3MFNBh89H7dyrk2f4TxY6duQgFuw738IGiI08uVOAGC9Aera_OQ",
   "mid": 2871,
@@ -793,6 +821,20 @@
   "ts": 1796934620.9529257,
   "watch": null,
   "wish": "gaming mouse"
+ },
+ "c0ddd8ef142c4a36": {
+  "buy": "https://clicks.trx-hub.com/xid/hip2save_c4db4_hip2save?q=https%3A%2F%2Frenttherunway.pxf.io%2Fc%2F12116%2F3959015%2F54975%3Fu%3Dhttps%253A%252F%252Fwww.renttherunway.com%252Fshop%252Fdesigners%252Flilly_pulitzer%252Fsidonie_stretch_shift%253FavailabilityScope%253Dclearance&p=https%3A%2F%2Fhip2save.com%2Fdeals%2Frent-the-runway-clearance%2F&event_type=click&devicetype=desktop",
+  "codes": [
+   "JINGLE"
+  ],
+  "mid": 2882,
+  "photo": true,
+  "price": 25.0,
+  "pub": 1797007819,
+  "store": "Trx-hub",
+  "thread": "https://hip2save.com/deals/rent-the-runway-clearance/",
+  "title": "Rent the Runway Clearance: Designer Dresses Just $25 or Less (Lilly Pulitzer, Tory Burch & More)",
+  "ts": 1797012029.579772
  },
  "c3ddb0b810e6cb47": {
   "buy": "https://www.creator.anchor.store/a/w8nkVXthaM",
