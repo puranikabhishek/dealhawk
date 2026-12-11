@@ -79,6 +79,20 @@
   "watch": null,
   "wish": "echo show 11"
  },
+ "12b7cf978feb486f": {
+  "buy": "https://www.amazon.com/dp/B09P698LZV",
+  "codes": [
+   "TM1O1S6J"
+  ],
+  "mid": 2900,
+  "photo": true,
+  "price": 9.99,
+  "pub": 1797022348,
+  "store": "Amazon",
+  "thread": "https://slickdeals.net/f/20517843-24-pack-6x6x3-gold-foiled-star-cookie-boxes-9-99-12-99-50-off-w-promo-code?utm_source=rss&utm_content=&utm_medium=RSS2",
+  "title": "24-Pack 6x6x3\" Gold Foiled Star Cookie Boxes \u2013 $9.99\u2013$12.99 (50% Off w/ Promo Code)",
+  "ts": 1797022824.398087
+ },
  "13a2b46d5f808a63": {
   "buy": "https://slickdeals.net/click?lno=9&trd=https%20www%20bestbuy%20com%20product%20l%20&pv=&au=&u3=MyLv4ze0ifqPvjPmEb0vm6LZ_mRWnwCUBkSCaKflcaVkPEoX0VcjPIKntaUTzGcMr2bnWo7-DGqJGqWGF6ey3RWzJh3hqQ27iAjV3lRluwTgH-wY4jgrL_mYj4sWlm4mSXAqcK3zRhsdBrjgiJYriHRS2JdlH09wVWkGaSZQykijpTLJh__8f3CiksU38sS5tHpCwwtIPVIxbKyg4g",
   "mid": 2819,
@@ -559,21 +573,6 @@
   "title": "Wide Leg Yoga Work Pants for Women \u2013 $16.99 (43% Off w/ Promo Code)",
   "ts": 1797008424.964056
  },
- "794554ee05b0573a": {
-  "buy": "https://www.amazon.com/dp/B0CSPMPGSD?creative=9325&camp=1789&tag=dealnewscom&smid=ATVPDKIKX0DER&th=1&ascsubtag=8i6datahgr4ar5mas5hiPDsYTRyAz0bb",
-  "chat": "1112932715",
-  "mid": 2758,
-  "photo": true,
-  "price": 10.0,
-  "pub": 1796892546,
-  "steal": "50% off",
-  "store": "Amazon",
-  "thread": "https://www.dealnews.com/Lenovo-WL300-5-Button-Bluetooth-Silent-Mouse-for-10-free-shipping-w-Prime/22485473.html?iref=rss",
-  "title": "Lenovo WL300 5-Button Bluetooth Silent Mouse for $10 + free shipping w/ Prime",
-  "ts": 1796893225.6136906,
-  "watch": null,
-  "wish": "mouse"
- },
  "79c3e37eeaa1f158": {
   "buy": "https://fanatics.93n6tx.net/c/10534/612742/9663?URL=https%3A%2F%2Fwww.fanatics.com%2F&subId1=l96db9ylxzxer1by3qo2WCM8dqKxLCQX",
   "codes": [
@@ -977,6 +976,7 @@
   "codes": [
    "J0LHK0UW"
   ],
+  "dead": true,
   "mid": 2876,
   "photo": true,
   "price": 72.0,
