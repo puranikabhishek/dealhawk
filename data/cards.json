@@ -39,6 +39,20 @@
   "title": "Unicorn Princess Castle Magnetic Tiles Set w/ 2 Unicorn Dolls w/ Promo Code $17.49 w/ Prime",
   "ts": 1797181224.4900436
  },
+ "33973237ad272041": {
+  "buy": "https://www.amazon.com/dp/B0DGCPSG72",
+  "codes": [
+   "KIPO2P9Z"
+  ],
+  "mid": 3042,
+  "photo": true,
+  "price": 2.99,
+  "pub": 1797258128,
+  "store": "Amazon",
+  "thread": "https://slickdeals.net/f/20529930-funny-snarky-christmas-card-for-women-men-friend-w-promo-code-2-99-w-prime?utm_source=rss&utm_content=&utm_medium=RSS2",
+  "title": "Funny Snarky Christmas Card for Women Men Friend w/ Promo Code $2.99 w/ Prime",
+  "ts": 1797258622.8409417
+ },
  "36b86ae67d983c11": {
   "buy": "https://slickdeals.net/click?lno=2&trd=fresh%20banana&pv=&au=&u3=MqnVCvC3B9fmabQXi81Y2RKv4aHgkr5t6cu5Eg4J32bLY5dqbBzjR76h1U2z5o3HuKF0D4zV3GQPi26hHbrarKbD87Ch2A",
   "codes": [
@@ -272,19 +286,6 @@
   "watch": null,
   "wish": "headphones"
  },
- "a30b7cf07be5bf70": {
-  "buy": "https://slickdeals.net/click?sdtid=20523024&sdfid=9&sdfib=1&lno=3&trd=Amazon%20com&pv=&au=&u3=MrAiOFPqEmHQdf6d6FpETCUz0_i_waNTks9Qh3dnbP7raW1oeA66k-hHtUssmDaHV_aZz2xBhCBsm9MpHwa5XvE",
-  "mid": 2983,
-  "photo": true,
-  "price": 109.0,
-  "pub": 1797124467,
-  "store": "Amazon.com",
-  "thread": "https://slickdeals.net/f/20523024-109-00-nothing-headphone-a-yellow?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "title": "$109.00: Nothing Headphone (a), Yellow",
-  "ts": 1797129032.3085823,
-  "watch": null,
-  "wish": "headphone"
- },
  "ae339e47cf0fb6f2": {
   "buy": "https://www.amazon.com/dp/B0BTNY72VD",
   "mid": 3039,
@@ -337,21 +338,6 @@
   "ts": 1797172220.0986612,
   "watch": null,
   "wish": "air fryer"
- },
- "c39c518adfa0a9d2": {
-  "buy": "https://slickdeals.net/click?lno=5&trd=https%20www%20walmart%20com%20ip%20Bose%20Q%20&pv=&au=&u3=M2s2bnlQE3IUKJqEHhsE0qi5k2qKz2X0QWo-G_ldG4-2QxgnE_5U4tp_9GXX6Pc818Rc76BN4unkF_sZFKcnQRpwrj9Id6TPjv-cNy57p_n8QJI2oPTkZipR5vIP1RyNao-7j1I08TZnbtR00oXFtIGwhSt7cDRFWGCRXfb2CXg-B7F1E_IFDspL2bI3MId0vLhOvt3FHdO8wSSLIOYvJTedbBx63O1uLG1nbCmJux3mx2-Xi5SsKElbenoLHxkhGwwrv7E_crUOCcAgMPwjUFeAYreymdFPEQBp_Wi_GrsEp7zZWuoIYu7EdjcXwSI9OYQ6XiEdgalMeju0NCUNZJRPGWVZED4_0EaBCDD04qGHeFeRmB_txA",
-  "chat": "1112932715",
-  "mid": 2981,
-  "photo": true,
-  "price": 124.88,
-  "pub": 1797127953,
-  "steal": "under your $150 steal price",
-  "store": "Walmart",
-  "thread": "https://slickdeals.net/f/20523180-bose-quietcomfort-headphones-bluetooth-over-ear-noise-cancelling-headphones-white-smoke?utm_source=rss&utm_content=&utm_medium=RSS2",
-  "title": "Bose QuietComfort Headphones, Bluetooth Over Ear Noise Cancelling Headphones, White Smoke",
-  "ts": 1797129032.3085823,
-  "watch": "Bose QuietComfort headphones",
-  "wish": "noise cancelling"
  },
  "c57a2081bfc8d0a7": {
   "buy": "https://www.amazon.com/dp/B0G3FPLV5B",
@@ -423,5 +409,19 @@
   "thread": "https://slickdeals.net/f/20525223-first-aid-kit-300pcs-essentials-12-49-after-coupon?utm_source=rss&utm_content=&utm_medium=RSS2",
   "title": "First Aid Kit 300PCS Essentials - $12.49 After coupon",
   "ts": 1797177635.439862
+ },
+ "f762687d5a31b1fc": {
+  "buy": "https://slickdeals.net/click?lno=1&trd=Sephora&pv=&au=&u3=MvH1qZUejLfVFXeHjsUbXT_bJYRopQQymE_sGfIFpGUBwOCWIbU8TlIeQZF7XfCYmVOI1m4Y7dWLlN2NriivjBQYbQ",
+  "codes": [
+   "ALLSCENTS"
+  ],
+  "mid": 3043,
+  "photo": true,
+  "price": 9.6,
+  "pub": 1797258619,
+  "store": "Sephora",
+  "thread": "https://slickdeals.net/f/20529981-sephora-extra-20-off-all-scents-vacation-body-mist-9-60-more-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2",
+  "title": "Sephora Extra 20% Off All Scents: Vacation Body Mist $9.60 & More + Free Shipping",
+  "ts": 1797258622.8409417
  }
 }
