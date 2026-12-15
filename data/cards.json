@@ -73,6 +73,7 @@
   "codes": [
    "EXTRA25"
   ],
+  "dead": true,
   "mid": 3102,
   "photo": true,
   "price": null,
@@ -107,20 +108,6 @@
   "ts": 1797274827.9178753,
   "watch": null,
   "wish": "keyboard"
- },
- "1c78c1ac6d4dd328": {
-  "buy": "https://www.amazon.com/dp/B0FH45FDZY",
-  "codes": [
-   "LPP5M7OT"
-  ],
-  "mid": 3009,
-  "photo": true,
-  "price": 17.49,
-  "pub": 1797179826,
-  "store": "Amazon",
-  "thread": "https://slickdeals.net/f/20525535-unicorn-princess-castle-magnetic-tiles-set-w-2-unicorn-dolls-w-promo-code-17-49-w-prime?utm_source=rss&utm_content=&utm_medium=RSS2",
-  "title": "Unicorn Princess Castle Magnetic Tiles Set w/ 2 Unicorn Dolls w/ Promo Code $17.49 w/ Prime",
-  "ts": 1797181224.4900436
  },
  "2040e7afdf5cc103": {
   "buy": "https://www.vantrue.com/products/n5s-vp03-lte?variant=68674711290165",
@@ -273,20 +260,6 @@
   "ts": 1797269424.5329485,
   "watch": null,
   "wish": "keyboard"
- },
- "5650f28954add83a": {
-  "buy": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20525613&tid=20525613&prop=diavail-true%7Cdincp-0%7Cdinpd-7%7Cdipgavail-true&pv=bd3859aaf71611f183d9563b839cc23a&au=8d5e4eebe2bb4453ba7596e82addd847&action_source=Deal+Details+-+Sticky+Bar+CTA",
-  "codes": [
-   "9Y7H0FNP"
-  ],
-  "mid": 3008,
-  "photo": true,
-  "price": 15.99,
-  "pub": 1797180815,
-  "store": "",
-  "thread": "https://slickdeals.net/f/20525613-1000w-portable-handheld-garment-steamer-travel-iron-30s-heat-up-w-promo-code-15-99-w-prime?utm_source=rss&utm_content=&utm_medium=RSS2",
-  "title": "1000W Portable Handheld Garment Steamer & Travel Iron (30s Heat-Up) w/ Promo Code $15.99 w/ Prime",
-  "ts": 1797181224.4900436
  },
  "5919c2acdc54e0e2": {
   "buy": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20526987&tid=20526987&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=cde5d6aef75911f19cbb1a0b3e6a8d7d&au=fde9ca5357314db49df1900daa6bf724&action_source=Deal+Details+-+Sticky+Bar+CTA",
@@ -663,6 +636,7 @@
   "codes": [
    "GREENMONDAY"
   ],
+  "dead": true,
   "mid": 3092,
   "photo": true,
   "price": 13.0,
@@ -789,6 +763,7 @@
   "codes": [
    "EXTRA25"
   ],
+  "dead": true,
   "mid": 3105,
   "photo": true,
   "price": null,
