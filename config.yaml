@@ -56,7 +56,6 @@ feeds:
   - {name: Hip2Save, url: "https://hip2save.com/feed/", max_age_hours: 24}
   # Reddit r/deals removed Nov 2026: Reddit blocks GitHub's servers (403/429), so it always returned 0.
   # Wish-list radar: newest Slickdeals posts for these searches, minutes after they go up (wish-list matches only).
-  - {name: Radar headphones, url: "https://slickdeals.net/newsearch.php?q=noise+cancelling+headphones&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
   - {name: Radar Ring sensors, url: "https://slickdeals.net/newsearch.php?q=ring+contact+sensor&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
   - {name: Radar Echo Show, url: "https://slickdeals.net/newsearch.php?q=echo+show&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
   - {name: Radar patio set, url: "https://slickdeals.net/newsearch.php?q=patio+set&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
@@ -74,6 +73,12 @@ feeds:
   - {name: Radar picture frames, url: "https://slickdeals.net/newsearch.php?q=picture+frames&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
   - {name: Radar puck lights, url: "https://slickdeals.net/newsearch.php?q=puck+lights&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
   - {name: Radar AI note taker, url: "https://slickdeals.net/newsearch.php?q=plaud&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
+  # Home upgrade radar (Dec 2026) — feeds the 🔨 Home Upgrade Ideas section.
+  - {name: Radar smart switch, url: "https://slickdeals.net/newsearch.php?q=smart+switch&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
+  - {name: Radar faucet, url: "https://slickdeals.net/newsearch.php?q=faucet&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
+  - {name: Radar shower head, url: "https://slickdeals.net/newsearch.php?q=shower+head&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
+  - {name: Radar garage shelving, url: "https://slickdeals.net/newsearch.php?q=garage+shelving&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
+  - {name: Radar motion lights, url: "https://slickdeals.net/newsearch.php?q=motion+sensor+light&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
 
 blocked_stores: [aliexpress, temu, shein, wish, dhgate, banggood]
 
@@ -103,9 +108,6 @@ categories:
                ring contact sensor, ring alarm contact sensor, contact sensor, contact sensors,
                door sensor, window sensor, door and window sensor, window and door sensor, door/window sensor,
                echo show, echo show 5, echo show 8, echo show 11, echo show 15, echo show 21,
-               headphones, headphone, over-ear, over ear,
-               noise cancelling, noise canceling, quietcomfort, sony wh-1000xm5, sony wh-1000xm6,
-               beats studio, sennheiser, jabra,
                plaud, notepin, plaud note, ai voice recorder, ai recorder, ai note taker, ai notetaker,
                soundcore work, ticnote,
                air fryer, air fryers, airfryer, air fryer oven, air fry oven, cosori, instant vortex,
@@ -141,6 +143,34 @@ categories:
                cable management, cable organizer, cable raceway, cable tray, cable clips, cable sleeve,
                cord organizer, cord hider, wire organizer,
                bat display, bat wall mount, bat holder, bat rack]
+  home_upgrade:
+    title: Home Upgrade Ideas
+    emoji: "🔨"
+    radar: true
+    min_price: 10
+    min_thumbs: 2
+    keywords: [smart switch, smart switches, smart dimmer, dimmer switch, motion sensor light, motion sensor lights,
+               motion lights, solar path lights, pathway lights, flood light, security light, smart lock,
+               video doorbell, faucet, shower head, showerhead, bidet, garage shelving, garage storage,
+               storage shelves, shelving unit, closet organizer, closet system, pegboard, peel and stick,
+               backsplash, weather stripping, door draft stopper, water leak detector, leak sensor,
+               smart plug, smart garage]
+    # one-line "why bother" shown under a matching deal
+    ideas:
+      'smart (switch|dimmer)|dimmer switch': "Put porch or living room lights on a schedule."
+      'motion|flood light|security light': "Good for the garage, hallway or side yard."
+      'path(way)? lights': "Cheap curb appeal, no wiring."
+      'smart lock': "Keyless entry, and let people in remotely."
+      'doorbell': "See the porch from your phone."
+      'faucet': "A one-afternoon kitchen or bath refresh."
+      'shower ?head': "10-minute swap, no plumber."
+      'bidet': "Easy add-on under the toilet seat."
+      'garage|shelv|pegboard': "Get boxes and tools off the floor."
+      'closet': "Roughly doubles usable closet space."
+      'peel and stick|backsplash': "New kitchen look without tile work."
+      'weather strip|draft': "Seals gaps and trims the energy bill."
+      'leak': "Catches water damage early."
+      'smart (plug|garage)': "Control it from your phone."
   electronics:
     title: Tech & Gadgets
     emoji: "🔌"
@@ -150,7 +180,7 @@ categories:
                camera, gopro, dji, drone, power station, ecoflow, jackery, power bank, keyboard, mouse,
                projector, security camera, video doorbell, doorbell, ring, arlo, eufy, wyze,
                blink, smart lock, ecobee, nest, thermostat, philips hue, smart plug, echo,
-               microphone, webcam, desktop, gaming pc, headset, airtag, tracker, tile,
+               microphone, webcam, desktop, gaming pc, vr headset, airtag, tracker, tile,
                meta quest, vr headset, smart glasses, ray-ban meta, e-reader, kobo, remarkable,
                smart display, echo show, nest hub, dash cam, dashcam,
                label maker, streaming deck, stream deck, gadget, gadgets,
@@ -274,7 +304,8 @@ exclude_keywords: [
   nba 2k, 2k26, 2k27, madden, ea sports fc, audiobook, audiobooks, apple books, kindle books, kindle unlimited,
   flexstyle, multi-styler, hair dryer, hair straightener, curling iron, hair styler, airwrap,
   airpods, airpods pro, airpods max, mattress, mattresses, refrigerator, refrigerators, fridge, fridges,
-  # Over-ear headphones only — no earbuds / open-ear / bone conduction
+  # Dec 2026: got headphones — no headphones or earbuds at all
+  headphones, headphone, over-ear, over ear, wireless headset, gaming headset, quietcomfort, wh-1000xm5, wh-1000xm6,
   earbuds, earbud, buds, in-ear, in ear, open-ear, open ear, bone conduction, clip-on, true wireless, tws,
   openfit, openrun, opendots, openswim, powerbeats, beats fit, beats solo buds, airpods,
   # Nov 2026: no vacuums, heaters or speakers
@@ -329,27 +360,6 @@ watchlist:
     keywords: [echo show 21]
     max_price: 320
     steal: 250
-  # Over-ear ANC headphones (no earbuds). Most specific first — the first match wins.
-  - name: Bose QuietComfort Ultra headphones
-    keywords: [bose, quietcomfort ultra, headphones]
-    max_price: 330
-    steal: 280
-  - name: Bose QuietComfort headphones
-    keywords: [bose, quietcomfort, headphones]
-    max_price: 200
-    steal: 150
-  - name: Sony WH-1000XM6
-    keywords: [sony, xm6]
-    max_price: 380
-    steal: 330
-  - name: Sony WH-1000XM5
-    keywords: [sony, xm5]
-    max_price: 280
-    steal: 230
-  - name: Sennheiser Momentum 4
-    keywords: [sennheiser, momentum 4]
-    max_price: 240
-    steal: 200
   - name: Milwaukee M18 combo kit
     keywords: [milwaukee, m18, kit]
     max_price: 250

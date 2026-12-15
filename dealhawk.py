@@ -1042,14 +1042,15 @@ def deal_line(d, n=None):
     return f"{top}\n{name}\n{tail}"
 
 
-def send_text(text, dry, buttons=None, preview=None, silent=False):
+def send_text(text, dry, buttons=None, preview=None, silent=False, rows=None):
     if dry:
-        log("\n" + html.unescape(re.sub(r"<[^>]+>", "", text)) + (f"\n  [BUY] {buttons[0]['url']}" if buttons else ""))
+        log("\n" + html.unescape(re.sub(r"<[^>]+>", "", text)) + (f"\n  [BUY] {buttons[0]['url']}" if buttons else "")
+            + "".join(f"\n  [{r[0]['text']}] {r[0]['url']}" for r in rows or []))
         return True
     p = {"chat_id": TG_CHAT, "text": text, "parse_mode": "HTML", "disable_notification": silent,
          "link_preview_options": {"url": preview, "prefer_small_media": True} if preview else {"is_disabled": True}}
-    if buttons:
-        p["reply_markup"] = {"inline_keyboard": [buttons]}
+    if buttons or rows:
+        p["reply_markup"] = {"inline_keyboard": rows or [buttons]}
     return tg("sendMessage", **p).ok
 
 
@@ -1327,34 +1328,53 @@ def sweep_cards(cards, cfg, dry, before=None):
     return n
 
 
+def deal_button(d):
+    """The whole deal as one full-width button that opens the store page."""
+    if d["cat"] in ("freebies", "giveaways"):
+        lead = "🎁 FREE"
+    elif not d.get("price"):
+        lead = "🏷️ Sale"
+    else:
+        lead = f"{heat(d.get('pct') or 0)} {usd(d['price'])}"
+    return [{"text": f"{lead} · {short(d['title'], 30)}", "url": d["buy"]}]
+
+
+def deal_note(d, n, cat):
+    """The small print above the buttons: full name, store, savings, and an idea if there is one."""
+    e = html.escape
+    label, _ = store_search(d["title"], d.get("store"))
+    facts = [e(label or d.get("store") or "")]
+    if d.get("pct"):
+        facts.append(f"<b>−{d['pct']}%</b>")
+    if d.get("reg") and d.get("price") and d["reg"] > d["price"]:
+        facts.append(f"<s>{usd(d['reg'])}</s>")
+    facts += [e(f) for f in (d.get("flags") or [])[:1]]
+    if d.get("price") and not d.get("price_ok"):
+        facts.append("price not confirmed")
+    out = f"<b>{n}. {e(short(d['title'], 60))}</b>"
+    if any(facts):
+        out += "\n" + " · ".join(x for x in facts if x)
+    idea = next((tip for rx, tip in (cat.get("ideas") or {}).items() if re.search(rx, d["tl"])), None)
+    return out + (f"\n💡 <i>{e(idea)}</i>" if idea else "")
+
+
 def digest(deals, cfg, dry):
-    """Short and scannable: one header, category sections, ≤ per_cat lines each."""
-    if not deals:
-        return []
+    """One small card per section; every deal is its own big tap button. Only the first one buzzes."""
     per_cat = cfg.get("per_category", 4)
     now = datetime.now(ZoneInfo(cfg.get("timezone", "America/Chicago"))).strftime("%-I:%M %p")
-    sent, blocks = [], []
+    sent, first = [], True
     for cat, c in cfg["categories"].items():
         group = [d for d in deals if d["cat"] == cat][:per_cat]
-        if group:
+        if not group:
+            continue
+        head = f"{c.get('emoji', '')} <b>{html.escape(c.get('title', cat).upper())}</b> · {now}"
+        body = "\n\n".join(deal_note(d, i, c) for i, d in enumerate(group, 1))
+        ok = send_text(f"{head}\n\n{body}\n\n👇 <i>Tap a deal to open the store</i>", dry,
+                       rows=[deal_button(d) for d in group],
+                       silent=cfg.get("digest_silent", False) or not first)
+        if ok:  # a failed card stays unseen and is retried next run
             sent += group
-            body = "\n\n".join(deal_line(d) for d in group)
-            blocks.append(f"━━━━━━━━━━━━━━\n{c.get('emoji', '')} <b>{html.escape(c.get('title', cat).upper())}</b>"
-                          f"  <i>({len(group)})</i>\n━━━━━━━━━━━━━━\n\n{body}")
-    if not sent:
-        return []
-    best = max(sent, key=lambda d: d.get("pct") or 0)
-    top = f"\n🏆 Best: <b>−{best['pct']}%</b> · {html.escape(short(best['title'], 34))}" if best.get("pct") else ""
-    chunks, cur = [], f"🦅 <b>DEALHAWK</b> · {now} · {len(sent)} deal{'' if len(sent) == 1 else 's'}{top}"
-    for b in blocks:
-        if len(cur) + len(b) + 2 > TG_LIMIT:
-            chunks.append(cur)
-            cur = b
-        else:
-            cur += "\n\n" + b
-    chunks.append(cur)
-    for ch in chunks:
-        send_text(ch, dry, silent=cfg.get("digest_silent", False))
+            first = False
     return sent
 
 

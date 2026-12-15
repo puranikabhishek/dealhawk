@@ -3,9 +3,9 @@
 Free deal bot for Telegram. Runs every 30 minutes on GitHub Actions, triggered by a free cron-job.org timer (token expires 2027-11-02). **$0, no AI tokens.**
 
 ## What you get
-- **One short digest per run**: price, % off, product name (tap to buy). Max 4 per section.
+- **Digest**: one card per section, each deal a full-width tap button to the store. Max 4 per section. No headphones or earbuds.
 - **Sections:** 🔥 Ultra Deals (65%+ off, clearance, price mistakes) · 🔌 Electronics · 🧺 Home Appliances ·
-  🎯 Wish List · 🪴 Room Revamp (budget office makeover: frames, LED strips, puck lights, planter, cable tidy; own $8 price floor) · 🖼️ Home & Room Decor · 🌿 Patio · 🛋️ Furniture · 🏷️ Coupons & Promo Codes · 🆓 Freebies · 🎁 Giveaways
+  🎯 Wish List · 🔨 Home Upgrade Ideas · 🪴 Room Revamp (budget office makeover: frames, LED strips, puck lights, planter, cable tidy; own $8 price floor) · 🖼️ Home & Room Decor · 🌿 Patio · 🛋️ Furniture · 🏷️ Coupons & Promo Codes · 🆓 Freebies · 🎁 Giveaways
 - **🚨 Price mistakes** get their own instant message with a Buy button, even overnight (silently). Only ones posted in the last 12h.
 - **🚨 STEALS** — a wish-list/watchlist item at a crazy price (at or under its `steal:` price in the watchlist, or 50%+ off).
   Sent **first** in the run, its own loud card with a big **BUY NOW** button, **pinned** to the top of the chat, rings even in
