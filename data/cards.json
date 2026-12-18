@@ -415,6 +415,20 @@
   "title": "COCOMARTS Jelly Bras No Underwire Full Coverage - $8.99 After coupon",
   "ts": 1797517843.2206147
  },
+ "73a596af3f6ebd58": {
+  "buy": "https://www.amazon.com/dp/B0HHM9993H?tag=toyswalsh-20&psc=1",
+  "codes": [
+   "HNESD296B"
+  ],
+  "mid": 3490,
+  "photo": true,
+  "price": 160.0,
+  "pub": 1797616077,
+  "store": "Amazon",
+  "thread": "https://9to5toys.com/2026/12/18/huanuo-dual-motor-standing-desk/",
+  "title": "Huge 63- by 55-inch dual-motor standing desk drops to $160 (Save $100)",
+  "ts": 1797616832.0379763
+ },
  "75732579956bb3ba": {
   "buy": "https://www.amazon.com/dp/B0FYG73F4D",
   "codes": [
@@ -991,5 +1005,19 @@
   "thread": "https://www.dealnews.com/Woot-Treasure-Hunt-Clearance-Sale-15-off-for-new-customers-free-shipping-w-Prime/22512406.html?iref=rss",
   "title": "Woot Treasure Hunt Clearance Sale: $15 off for new customers + free shipping w/ Prime",
   "ts": 1797517843.2206147
+ },
+ "fd846508553499b2": {
+  "buy": "https://www.amazon.com/dp/B0HJ8SBZJ2?tag=toyswalsh-20&psc=1",
+  "codes": [
+   "W1DEALSD"
+  ],
+  "mid": 3489,
+  "photo": true,
+  "price": 57.0,
+  "pub": 1797616365,
+  "store": "Amazon",
+  "thread": "https://9to5toys.com/2026/12/18/baseus-w1-4k-window-mount-security-camera/",
+  "title": "Stick a 4K camera right to your window with this Baseus model down at $57 (Save 43%)",
+  "ts": 1797616832.0379763
  }
 }
