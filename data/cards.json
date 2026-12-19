@@ -446,6 +446,7 @@
   "codes": [
    "STEPUP"
   ],
+  "dead": true,
   "mid": 3532,
   "photo": true,
   "price": null,
