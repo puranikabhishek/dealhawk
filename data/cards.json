@@ -140,6 +140,7 @@
   "codes": [
    "SECURITY"
   ],
+  "dead": true,
   "mid": 3536,
   "photo": true,
   "price": 65.0,
@@ -176,20 +177,6 @@
   "thread": "https://slickdeals.net/f/20561187-super-mario-rpg-nintendo-switch-physical-36-42-or-26-42-for-select-accts?utm_source=rss&utm_content=ht&utm_medium=RSS2",
   "title": "Super Mario RPG - Nintendo Switch [Physical] $36.42 or $26.42 for select accts",
   "ts": 1797721238.8392704
- },
- "73a596af3f6ebd58": {
-  "buy": "https://www.amazon.com/dp/B0HHM9993H?tag=toyswalsh-20&psc=1",
-  "codes": [
-   "HNESD296B"
-  ],
-  "mid": 3490,
-  "photo": true,
-  "price": 160.0,
-  "pub": 1797616077,
-  "store": "Amazon",
-  "thread": "https://9to5toys.com/2026/12/18/huanuo-dual-motor-standing-desk/",
-  "title": "Huge 63- by 55-inch dual-motor standing desk drops to $160 (Save $100)",
-  "ts": 1797616832.0379763
  },
  "771d7d549c0dabed": {
   "buy": "https://slickdeals.net/click?sdfib=1&lno=28&trd=ORICO%20Direct%20US%20Store%20via%20Amazon&pv=&au=&u3=MhYBwXjS-S5ewUOgT1U7OcmvBmtqbof3EDN0JAXQLP-8SJtE3q9RX8VkP6SzClbnq32k87pZPGrmrJxppwwp4IW9DmwoUtMgN5pKdNssh7kawQ",
@@ -414,25 +401,12 @@
   "title": "Hurricane Glass Candle Holders 10-Pack for $27 + free shipping",
   "ts": 1797694220.7379286
  },
- "fd846508553499b2": {
-  "buy": "https://www.amazon.com/dp/B0HJ8SBZJ2?tag=toyswalsh-20&psc=1",
-  "codes": [
-   "W1DEALSD"
-  ],
-  "mid": 3489,
-  "photo": true,
-  "price": 57.0,
-  "pub": 1797616365,
-  "store": "Amazon",
-  "thread": "https://9to5toys.com/2026/12/18/baseus-w1-4k-window-mount-security-camera/",
-  "title": "Stick a 4K camera right to your window with this Baseus model down at $57 (Save 43%)",
-  "ts": 1797616832.0379763
- },
  "fee86c1a92d96029": {
   "buy": "https://electronics.woot.com/offers/new-ring-floodlight-cam-wired-pro-1st-gen-1-year-warranty-2?cjdata=MXxOfDB8WXww&utm_medium=affiliate&utm_campaign=CJ&cjevent=6d2ff220fbb011f181fb00a60a82b82a&utm_source=dealnews.com&utm_term=6d2ff220fbb011f181fb00a60a82b82a",
   "codes": [
    "SECURITY"
   ],
+  "dead": true,
   "mid": 3541,
   "photo": true,
   "price": 65.0,
