@@ -102,6 +102,7 @@
   "codes": [
    "MA01DC58"
   ],
+  "dead": true,
   "mid": 3876,
   "photo": true,
   "price": 39.99,
@@ -693,6 +694,20 @@
   "thread": "https://www.dealnews.com/Fanatics-NBA-Winter-Clearance-Sale-Up-to-75-off-extra-5-off-shipping-varies/22530263.html?iref=rss",
   "title": "Fanatics NBA Winter Clearance Sale: Up to 75% off + extra 5% off + shipping varies",
   "ts": 1797973228.932546
+ },
+ "f3fc893b51bdfb0d": {
+  "buy": "https://www.ebay.com/itm/117280571663?mkevt=1&toolid=10001&campid=5336250274&siteid=0&mkrid=711-53200-19255-0&mkcid=1&customid=di6dg734939olvliysfaFiddljXm9MT9",
+  "codes": [
+   "VIPDEC2026SAVE8"
+  ],
+  "mid": 3908,
+  "photo": true,
+  "price": 52.0,
+  "pub": 1798057724,
+  "store": "eBay",
+  "thread": "https://www.dealnews.com/products/Work-Pro/Work-Pro-28-Wall-Mounted-Garage-Storage-Cabinet/575708.html?iref=rss-f1682",
+  "title": "WorkPro 28\" Wall-Mounted Garage Storage Cabinet for $52 + free shipping",
+  "ts": 1798065031.4104767
  },
  "f54bddb393921269": {
   "buy": "https://slickdeals.net/click?lno=12&trd=Men%20s&pv=&au=&u3=MtA-lvX6pqqFflzLf8IBxMB4I15g29A1dO4l6H7ZfgVZIHutIfnHfm1QJO6bSrq4sLkC4_JAvMLfSuPAOrl0wHhUStI7Y2oA41Gi_w",
