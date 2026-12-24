@@ -1,4 +1,18 @@
 {
+ "008888469a41a839": {
+  "buy": "https://slickdeals.net/click?sdfib=1&lno=2&trd=b%20Coostar%20Mens%20Slip%20On%20Canvas%20Lo&pv=&au=&u3=MvzM2DeLgccDmXDTqlXiT_MXlmsASqnkYO-Rp-Dk9B8LdoQTOGryjm8FXdJ1HnoyyK5EFg19XmGJ3E_S8f0Qw_A",
+  "codes": [
+   "HBBJKGVO"
+  ],
+  "mid": 3979,
+  "photo": true,
+  "price": 26.0,
+  "pub": 1798142529,
+  "store": "Amazon",
+  "thread": "https://slickdeals.net/f/20579781-men-s-slip-on-canvas-loafers-arch-support-walking-orthopedic-shoes-w-promo-code-25-99-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+  "title": "Coostar Men's Slip On Canvas Loafers (3 colors) $26",
+  "ts": 1798144225.988338
+ },
  "09db888e49872d31": {
   "buy": "https://www.walmart.com/ip/seort/20330714066?clickid=TuI1-TS6gxyZU-90ieRiATtYUkrTX3Skg1jdxU0&irgwc=1&afsrc=1&sourceid=imp_TuI1-TS6gxyZU-90ieRiATtYUkrTX3Skg1jdxU0&veh=aff&wmlspartner=imp_52269&affiliates_ad_id=565706&campaign_id=9383&sharedid=394580205797048320",
   "mid": 3973,
@@ -314,6 +328,19 @@
   "watch": null,
   "wish": "mesh office chair"
  },
+ "881e1c300e25545d": {
+  "buy": "https://www.amazon.com/gp/product/B0GTLYXH77/ref=ox_sc_act_image_1?smid=A3M707W0UJXG29&th=1",
+  "mid": 3981,
+  "photo": true,
+  "price": 26.99,
+  "pub": 1798142100,
+  "store": "Amazon",
+  "thread": "https://www.amazon.com/gp/product/B0GTLYXH77/ref=ox_sc_act_image_1?smid=A3M707W0UJXG29&th=1",
+  "title": "EDJO Wireless Keyboard and Mouse with 2.4 GHz USB-A Receiver $26.99",
+  "ts": 1798144225.988338,
+  "watch": null,
+  "wish": "keyboard and mouse"
+ },
  "8d53812375532b4c": {
   "buy": "https://fanatics.93n6tx.net/c/10534/612742/9663?URL=https%3A%2F%2Fwww.fanatics.com%2F&subId1=fj6dg211f8q14v5lxe9eo0m5UGclXAvx",
   "codes": [
@@ -544,5 +571,18 @@
   "thread": "https://slickdeals.net/f/20577321-kohls-dec-23-40-off-for-everyone?utm_source=rss&utm_content=fp&utm_medium=RSS2",
   "title": "Kohl's Coupon Offer 40% Off (Valid 12/23 Only, Exclusions Apply)",
   "ts": 1798030846.57761
+ },
+ "fedf9c4ffe3595e1": {
+  "buy": "https://www.walmart.com/ip/seort/19492056509?clickid=SQsVleS6ExyZW2QSo2xVURTUUkrTXX0eIT5aUM0&irgwc=1&afsrc=1&sourceid=imp_SQsVleS6ExyZW2QSo2xVURTUUkrTXX0eIT5aUM0&veh=aff&wmlspartner=imp_52269&affiliates_ad_id=565706&campaign_id=9383&sharedid=394587823123169280",
+  "mid": 3980,
+  "photo": true,
+  "price": 50.0,
+  "pub": 1798143503,
+  "store": "Walmart",
+  "thread": "https://www.dealnews.com/Casacomoda-Triple-Wide-5-Tier-Rustic-Industrial-Bookshelf-w-15-Open-Shelves-for-50-free-shipping/22535816.html?iref=rss",
+  "title": "Casacomoda Triple Wide 5-Tier Rustic Industrial Bookshelf w/ 15 Open Shelves for $50 + free shipping",
+  "ts": 1798144225.988338,
+  "watch": null,
+  "wish": "bookshelf"
  }
 }
