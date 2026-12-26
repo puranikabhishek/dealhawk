@@ -45,7 +45,7 @@ Free deal bot for Telegram. Runs every 30 minutes on GitHub Actions, triggered b
 Commands apply on the next run (within 30 min).
 
 ## 💸 Savings steps
-Discounted Uber, DoorDash and Grubhub gift cards as numbered steps. New gift card deals are sent as they appear;
+Discounted gift cards as numbered steps: Uber, DoorDash and Grubhub, plus any other brand at 15%+ off (3 a day max). New gift card deals are sent as they appear;
 the full list repeats weekly. Edit `savings.yaml` to add brands.
 
 ## Sources

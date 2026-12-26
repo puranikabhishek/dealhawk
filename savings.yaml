@@ -1,10 +1,14 @@
 # 💸 Savings steps: discounted gift cards and how to use them.
 # Prices here are the last known ones. A live Costco post refreshes them automatically.
 repeat_days: 7          # resend the full step-by-step list this often (/save sends it now)
-min_discount_pct: 10    # live gift card deals below this are ignored
+min_discount_pct: 10    # your brands below: live gift card deals under this are ignored
+other_min_pct: 15       # any other gift card needs at least this much off
+other_per_day: 3        # most alerts per 24h for other brands
 live_max_age_hours: 48
 
 feeds:   # newest Slickdeals posts for each search
+  - "https://slickdeals.net/newsearch.php?q=gift+card&searcharea=deals&searchin=first&rss=1"
+  - "https://slickdeals.net/newsearch.php?q=egift+card&searcharea=deals&searchin=first&rss=1"
   - "https://slickdeals.net/newsearch.php?q=uber+gift+card&searcharea=deals&searchin=first&rss=1"
   - "https://slickdeals.net/newsearch.php?q=doordash+gift+card&searcharea=deals&searchin=first&rss=1"
   - "https://slickdeals.net/newsearch.php?q=grubhub+gift+card&searcharea=deals&searchin=first&rss=1"
