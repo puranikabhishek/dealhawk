@@ -1,4 +1,19 @@
 {
+ "0967e7cadb967d32": {
+  "buy": "https://www.amazon.com/dp/B0DK2XLYKR?lv=shuf&ascsubtag=eq6dh9sdawpjxvmn12Sfc9XJZPz57Dyd&th=1&tag=dealnewscom&creative=9325&camp=1789&channelId=1&plpRedirect=mhFallback",
+  "chat": "1112932715",
+  "mid": 4106,
+  "photo": true,
+  "price": 75.0,
+  "pub": 1798296826,
+  "steal": "under your $180 steal price",
+  "store": "Amazon",
+  "thread": "https://www.dealnews.com/Amazon-Premium-Adjustable-Stand-for-Echo-Show-15-for-75-free-shipping/22540042.html?iref=rss-c142",
+  "title": "Amazon Premium Adjustable Stand for Echo Show 15 for $75 + free shipping",
+  "ts": 1798299044.6513216,
+  "watch": "Echo Show 15",
+  "wish": "echo show 15"
+ },
  "0e09bc18a6810a13": {
   "buy": "https://www.amazon.com/dp/B0HMHH1NVS?lv=shuf&m=A3KAUDWZHYCYVZ&qid=1798185090&creative=9325&camp=1789&marketplaceID=ATVPDKIKX0DER&ascsubtag=7s6dgwe0hfa27x5q2eyhWzxUoBd59Ntw&nsdOptOutParam=true&s=merchant-items&th=1&dib_tag=se&tag=dealnewscom&dib=eyJ2IjoiMSJ9.vDzWRQ2bQJN433yU7F84YQ.uN74pPuKRoV0HD3IsYwRmSmRiQtwat8a2YhS4A9eY70&sr=1-1&channelId=1&ref_=sr_1_1&plpRedirect=mhFallback",
   "codes": [
@@ -280,6 +295,7 @@
  },
  "f7e1db187c75436d": {
   "buy": "https://slickdeals.net/click?lno=31&trd=https%20www%20costco%20com%20p%20400036%2027&pv=&au=&u3=M-CTMBPKjPrylLpmanPRCSgpUSRya4hluC3jKCvZ-BGy5oaKsZfXQQg0eIrmn0Ovkyc7AvS5-J2F-M5Mx4PqaohgH7zIhqF1mbdM8Ksrp_Zm7jQ7RmJqfgynBkiP2PVwtUn74BED9hWa9tRb13AWNv-Q3dYvu2jBuOGxMGBgPp6RFltYAWWJPyQDsvFsAXFsm7Qw-0y3x70fvcyd",
+  "dead": true,
   "mid": 4073,
   "photo": true,
   "price": 99.99,
