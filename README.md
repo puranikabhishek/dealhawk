@@ -40,8 +40,13 @@ Free deal bot for Telegram. Runs every 30 minutes on GitHub Actions, triggered b
 | `/unwatch dyson` | Stop watching |
 | `/off tools` · `/on clothing` | Toggle a category |
 | `/list` | Show everything |
+| `/save` | Gift card savings, step by step, with links |
 
 Commands apply on the next run (within 30 min).
+
+## 💸 Savings steps
+Discounted Uber, DoorDash and Grubhub gift cards as numbered steps. New gift card deals are sent as they appear;
+the full list repeats weekly. Edit `savings.yaml` to add brands.
 
 ## Sources
 Slickdeals Frontpage, Popular, Freebies and Sweepstakes; DealNews main, Staff Picks, Electronics, Home & Garden; r/freebies. Edit `feeds` in `config.yaml` to change.

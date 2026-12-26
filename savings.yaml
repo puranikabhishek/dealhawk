@@ -1,0 +1,47 @@
+# 💸 Savings steps: discounted gift cards and how to use them.
+# Prices here are the last known ones. A live Costco post refreshes them automatically.
+repeat_days: 7          # resend the full step-by-step list this often (/save sends it now)
+min_discount_pct: 10    # live gift card deals below this are ignored
+live_max_age_hours: 48
+
+feeds:   # newest Slickdeals posts for each search
+  - "https://slickdeals.net/newsearch.php?q=uber+gift+card&searcharea=deals&searchin=first&rss=1"
+  - "https://slickdeals.net/newsearch.php?q=doordash+gift+card&searcharea=deals&searchin=first&rss=1"
+  - "https://slickdeals.net/newsearch.php?q=grubhub+gift+card&searcharea=deals&searchin=first&rss=1"
+
+brands:
+  uber:
+    name: Uber / Uber Eats
+    match: '\buber\b'
+    pay: 79.99
+    value: 100
+    checked: 2026-12-04
+    steps:
+      - ["Buy two $50 eGift cards at Costco (members)", "https://www.costco.com/p/-/4000282374"]
+      - ["Wait for the codes by email, then in the app: Account → Wallet → Add Funds → Gift card", "https://www.uber.com/us/en/gift-cards/info/"]
+      - ["Order or ride. Check that Uber Cash is the payment picked", "https://www.ubereats.com"]
+  doordash:
+    name: DoorDash
+    match: '\bdoor ?dash\b'
+    pay: 79.99
+    value: 100
+    checked: 2026-10-25
+    steps:
+      - ["Buy two $50 eGift cards at Costco (members)", "https://www.costco.com/p/-/4000279552"]
+      - ["Redeem the code from your email: Account → Gift Card → Redeem (not the promo box)", "https://help.doordash.com/consumers/s/article/doordash-gift-cards"]
+      - ["Order. The balance applies to your next order", "https://www.doordash.com"]
+  grubhub:
+    name: Grubhub
+    match: '\bgrub ?hub\b'
+    pay: 79.99
+    value: 100
+    checked: 2026-11-15
+    steps:
+      - ["Buy two $50 eGift cards at Costco (members)", "https://www.costco.com/p/-/4201058282"]
+      - ["Add the codes from your email to your Grubhub account", "https://www.grubhub.com/giftcards"]
+      - ["Order as usual", "https://www.grubhub.com"]
+
+extras:
+  - "Uber One: link your Costco number in Uber Eats for 50% off the first year of the annual plan, then pay with the gift card."
+  - "Some users say promos dry up after loading gift cards. Load only what you'll use."
+  - "Costco limit: 2 packs per brand every 14 days."

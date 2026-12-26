@@ -35,6 +35,8 @@ import feedparser
 import requests
 import yaml
 
+import savings
+
 ROOT = Path(__file__).parent
 DATA = ROOT / "data"
 SEEN_FILE, PRICES_FILE, SETTINGS_FILE = DATA / "seen.json", DATA / "prices.json", DATA / "settings.json"
@@ -230,6 +232,7 @@ HELP = """🦅 <b>DealHawk commands</b>
 /off tools — turn a category off
 /on clothing — turn one on
 /list — see everything
+/save — gift card savings, step by step
 <i>Commands apply on the next run (within 30 min).</i>"""
 
 
@@ -264,6 +267,9 @@ def command(text, cfg, st):
     cmd = cmd.lower().split("@")[0]
     if cmd in ("/start", "/help"):
         return HELP
+    if cmd == "/save":
+        st["save_now"] = True
+        return "💸 Savings steps coming up."
     if cmd == "/add" and arg:
         st.setdefault("custom", [])
         st["custom"] += [w for w in words(arg) if w not in st["custom"]]
@@ -1407,6 +1413,11 @@ def run(args):
             st["welcomed_v4"] = True
         handle_commands(cfg, st)
     cfg = apply_settings(cfg, st)
+    if not args.feed and not args.radar and (not quiet or st.get("save_now")):
+        try:
+            savings.run(sys.modules[__name__], ROOT, DATA, args.dry_run, force=st.pop("save_now", False))
+        except Exception as ex:  # savings must never stop the deal hunt
+            log(f"  ! savings failed: {ex!r}")
     now, seen, prices = time.time(), load_seen(), load_json(PRICES_FILE, {})
     cards = load_json(CARDS_FILE, {})
     wl = cfg.get("wishlist_alerts") or {}
