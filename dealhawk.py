@@ -521,7 +521,8 @@ def passes(d, cfg, relaxed=False):
     if c.get("prize_patterns") is not None:
         if not prize_ok(d, cfg, c):
             return False, "boring prize"
-    elif hit := next((x for x in cfg.get("exclude_keywords", []) if has(x, block_text(d["tl"]))), None):
+    elif hit := next((x for x in cfg.get("exclude_keywords", [])
+                      if x not in c.get("allow", []) and has(x, block_text(d["tl"]))), None):
         return False, f"blocked '{hit}'"
     if hit := next((s for s in cfg.get("blocked_stores", []) if has(s, d["text"])), None):
         return False, f"store '{hit}'"
@@ -689,7 +690,9 @@ def unwrap(u):
 
 def is_store(u):
     h = host(u)
-    return u.startswith("http") and "." in h and not NOT_STORE.search(h) and not HOPS.search(h) \
+    # Google's own plan/store pages are real buy pages (Gemini / Google AI Pro), unlike the rest of google.com
+    blocked = NOT_STORE.search(h) and h not in ("one.google.com", "store.google.com")
+    return u.startswith("http") and "." in h and not blocked and not HOPS.search(h) \
         and len(urlparse(u).path.strip("/")) > 1 \
         and not re.search(r"\.(?:js|css|png|jpe?g|gif|webp|svg|ico|json|xml)(?:\?|$)", urlparse(u).path, re.I)
 

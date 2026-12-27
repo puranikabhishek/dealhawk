@@ -59,7 +59,6 @@ feeds:
   - {name: Radar Ring sensors, url: "https://slickdeals.net/newsearch.php?q=ring+contact+sensor&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
   - {name: Radar Echo Show, url: "https://slickdeals.net/newsearch.php?q=echo+show&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
   - {name: Radar patio set, url: "https://slickdeals.net/newsearch.php?q=patio+set&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
-  - {name: Radar air fryer, url: "https://slickdeals.net/newsearch.php?q=air+fryer&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
   - {name: Radar bookcase, url: "https://slickdeals.net/newsearch.php?q=bookcase&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
   - {name: Radar office chair, url: "https://slickdeals.net/newsearch.php?q=ergonomic+chair&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
   - {name: Radar file cabinet, url: "https://slickdeals.net/newsearch.php?q=file+cabinet&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
@@ -79,6 +78,13 @@ feeds:
   - {name: Radar shower head, url: "https://slickdeals.net/newsearch.php?q=shower+head&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
   - {name: Radar garage shelving, url: "https://slickdeals.net/newsearch.php?q=garage+shelving&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
   - {name: Radar motion lights, url: "https://slickdeals.net/newsearch.php?q=motion+sensor+light&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
+  # AI software deals radar (Dec 2026) — feeds the 🤖 AI Software Deals section.
+  - {name: Radar ChatGPT, url: "https://slickdeals.net/newsearch.php?q=chatgpt&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 48}
+  - {name: Radar Gemini, url: "https://slickdeals.net/newsearch.php?q=gemini+pro&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 48}
+  - {name: Radar Perplexity, url: "https://slickdeals.net/newsearch.php?q=perplexity&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 48}
+  - {name: Radar Copilot, url: "https://slickdeals.net/newsearch.php?q=copilot+pro&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 48}
+  - {name: Radar AI lifetime, url: "https://slickdeals.net/newsearch.php?q=ai+lifetime&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 48}
+  - {name: Radar AI subscription, url: "https://slickdeals.net/newsearch.php?q=ai+subscription&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 48}
 
 blocked_stores: [aliexpress, temu, shein, wish, dhgate, banggood]
 
@@ -110,7 +116,6 @@ categories:
                echo show, echo show 5, echo show 8, echo show 11, echo show 15, echo show 21,
                plaud, notepin, plaud note, ai voice recorder, ai recorder, ai note taker, ai notetaker,
                soundcore work, ticnote,
-               air fryer, air fryers, airfryer, air fryer oven, air fry oven, cosori, instant vortex,
                bookcase, bookcases, bookshelf, bookshelves, book shelf, ladder shelf, etagere,
                ergonomic chair, ergonomic office chair, office chair, mesh office chair, desk chair,
                herman miller, steelcase, sihoo, hbada, branch ergonomic, secretlab, haworth,
@@ -125,6 +130,15 @@ categories:
                nest hub, nest hub max, google home display, google home view, google smart display,
                smart thermostat, nest thermostat, nest learning thermostat, ecobee, ecobee3, thermostat,
                honeywell t9, honeywell t6, sensi thermostat, amazon smart thermostat]
+  ai_software:
+    title: AI Software Deals
+    emoji: "🤖"
+    radar: true                  # the AI radar feeds above fill this section
+    relaxed: true                # lifetime deals are often cheap with few votes — don't filter on price/votes
+    # plans and subscriptions are the whole point here, so these blocked words are allowed in this section
+    allow: [subscription, membership]
+    # needs BOTH an AI product name and a deal signal (price, % off, free, lifetime…), and no gadget words
+    patterns: ['^(?!.*\b(?:glasses|watch|earbuds?|speakers?|laptops?|ring|recorder|note ?taker|robot|camera|phones?|tv|monitor|keyboard|mouse|projector|translator|tablet|display|doorbell|toothbrush)\b)(?=.*(?:\$\s?\d|\d+\s?% off|\bfree\b|\bdeals?\b|\boff\b|\blifetime\b|\bdiscount|\bpromo|\bcoupon|\bcredits\b|half[- ]price))(?=.*\b(?:chatgpt|openai|claude|anthropic|gemini (?:pro|advanced|ultra)|google ai (?:pro|ultra|plus)|perplexity|(?:microsoft|github) copilot|copilot pro|grok|midjourney|elevenlabs|cursor pro|notion ai|grammarly|quillbot|synthesia|descript|canva pro|adobe firefly|suno|otter\.ai|1min\.ai|ai[- ](?:tools?|apps?|software|assistant|writer|writing|image generator|video generator|chatbot|models?|subscription|platform|suite|agent))\b)']
   room_revamp:
     title: Office Makeover Picks
     emoji: "🪴"
@@ -189,9 +203,9 @@ categories:
     title: Kitchen & Home Appliances
     emoji: "🧺"
     keywords: [freezer, dishwasher, microwave, gas range,
-               electric range, wall oven, air purifier, dehumidifier, humidifier,
+               electric range, wall oven, dehumidifier, humidifier,
                air conditioner, window ac, tower fan, dyson,
-               carpet cleaner, water filter, ice maker, air fryer, instant pot,
+               carpet cleaner, water filter, ice maker, instant pot,
                pressure cooker, ninja, kitchenaid, stand mixer,
                breville, toaster oven, food processor, rice cooker, sous vide]
   decor:
@@ -308,6 +322,8 @@ exclude_keywords: [
   headphones, headphone, over-ear, over ear, wireless headset, gaming headset, quietcomfort, wh-1000xm5, wh-1000xm6,
   earbuds, earbud, buds, in-ear, in ear, open-ear, open ear, bone conduction, clip-on, true wireless, tws,
   openfit, openrun, opendots, openswim, powerbeats, beats fit, beats solo buds, airpods,
+  # Dec 2026: no air fryers or air purifiers
+  air fryer, air fryers, airfryer, airfryers, air fry, air purifier, air purifiers,
   # Nov 2026: no vacuums, heaters or speakers
   vacuum, vacuums, vac, robot vacuum, robovac, roomba, roborock, deebot, ecovacs, narwal, shop vac, shop-vac,
   heater, heaters, space heater, space heaters, patio heater, water heater, water heaters, hot+cool,
