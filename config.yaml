@@ -136,7 +136,7 @@ categories:
     radar: true                  # the AI radar feeds above fill this section
     relaxed: true                # lifetime deals are often cheap with few votes — don't filter on price/votes
     # plans and subscriptions are the whole point here, so these blocked words are allowed in this section
-    allow: [subscription, membership]
+    allow: [subscription, membership, gift card]
     # needs BOTH an AI product name and a deal signal (price, % off, free, lifetime…), and no gadget words
     patterns: ['^(?!.*\b(?:glasses|watch|earbuds?|speakers?|laptops?|ring|recorder|note ?taker|robot|camera|phones?|tv|monitor|keyboard|mouse|projector|translator|tablet|display|doorbell|toothbrush)\b)(?=.*(?:\$\s?\d|\d+\s?% off|\bfree\b|\bdeals?\b|\boff\b|\blifetime\b|\bdiscount|\bpromo|\bcoupon|\bcredits\b|half[- ]price))(?=.*\b(?:chatgpt|openai|claude|anthropic|gemini (?:pro|advanced|ultra)|google ai (?:pro|ultra|plus)|perplexity|(?:microsoft|github) copilot|copilot pro|grok|midjourney|elevenlabs|cursor pro|notion ai|grammarly|quillbot|synthesia|descript|canva pro|adobe firefly|suno|otter\.ai|1min\.ai|ai[- ](?:tools?|apps?|software|assistant|writer|writing|image generator|video generator|chatbot|models?|subscription|platform|suite|agent))\b)']
   room_revamp:
