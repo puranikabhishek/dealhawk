@@ -6,6 +6,8 @@ from datetime import date, datetime
 
 import yaml
 
+import stack
+
 MONEY = r"\$\s?(\d{1,4}(?:\.\d{2})?)"
 
 
@@ -61,7 +63,7 @@ def brand_of(cfg, title):
     return next((k for k, b in cfg["brands"].items() if re.search(b["match"], title, re.I)), None)
 
 
-def run(dh, root, data, dry, force=False):
+def run(dh, root, data, dry, force=False, cashback=0.0):
     """dh = the dealhawk module (feeds, store-link finder, Telegram)."""
     cfg = yaml.safe_load((root / "savings.yaml").read_text())
     path = data / "savings.json"
@@ -98,9 +100,13 @@ def run(dh, root, data, dry, force=False):
                 continue
             seen[d["id"]] = now
             if not key:
+                # remember store gift cards so matching store deals can show the stacked price
+                brand = re.sub(r"\s*(?:e-?)?gift ?cards?.*$", "", name, flags=re.I).strip().lower()
+                state.setdefault("store_rates", {})[brand] = {"pay": pay, "value": value, "link": link, "ts": now}
                 other.append(now)
             elif "costco." in link or store.lower() == "costco":
                 prices[key] = {"pay": pay, "value": value, "checked": date.today().isoformat()}
+    stack.run(dh, cfg, state, cashback, dry)
     due = now - state.get("playbook_ts", 0) >= cfg.get("repeat_days", 7) * 86400
     if (due or force) and dh.send_text(playbook(cfg, state), dry):
         state["playbook_ts"] = now

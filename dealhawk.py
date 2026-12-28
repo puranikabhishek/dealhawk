@@ -35,11 +35,14 @@ import feedparser
 import requests
 import yaml
 
+import feedback
 import savings
+import stack
 
 ROOT = Path(__file__).parent
 DATA = ROOT / "data"
 SEEN_FILE, PRICES_FILE, SETTINGS_FILE = DATA / "seen.json", DATA / "prices.json", DATA / "settings.json"
+FB_FILE = DATA / "feedback.json"  # your 🔥/👌/👎 taps
 CARDS_FILE = DATA / "cards.json"  # wish-list cards we sent, so we can mark them EXPIRED later
 
 DAY = 86400
@@ -233,6 +236,8 @@ HELP = """🦅 <b>DealHawk commands</b>
 /on clothing — turn one on
 /list — see everything
 /save — gift card savings, step by step
+/cashback 5 — your card's cashback %, used in stack math
+/taste — what your 🔥/👎 taps taught me
 <i>Commands apply on the next run (within 30 min).</i>"""
 
 
@@ -270,6 +275,11 @@ def command(text, cfg, st):
     if cmd == "/save":
         st["save_now"] = True
         return "💸 Savings steps coming up."
+    if cmd == "/cashback":
+        if not re.fullmatch(r"\d{1,2}(\.\d)?%?", arg.strip()) or float(arg.strip().rstrip("%")) > 15:
+            return "Format: /cashback 5 (0 to 15)"
+        st["cashback"] = float(arg.strip().rstrip("%"))
+        return f"💳 Stack math now includes {st['cashback']:g}% cashback."
     if cmd == "/add" and arg:
         st.setdefault("custom", [])
         st["custom"] += [w for w in words(arg) if w not in st["custom"]]
@@ -313,10 +323,10 @@ def command(text, cfg, st):
     return "Didn't get that. /help"
 
 
-def handle_commands(cfg, st):
+def handle_commands(cfg, st, fb):
     if not TG_TOKEN:
         return
-    payload = {"timeout": 0, "allowed_updates": ["message"]}
+    payload = {"timeout": 0, "allowed_updates": ["message", "callback_query"]}
     if st.get("tg_offset"):
         payload["offset"] = st["tg_offset"] + 1
     try:
@@ -325,14 +335,38 @@ def handle_commands(cfg, st):
         return
     for u in updates:
         st["tg_offset"] = u["update_id"]
+        if q := u.get("callback_query"):
+            handle_tap(q, fb)
+            continue
         m = u.get("message") or {}
         if str(m.get("chat", {}).get("id")) != str(TG_CHAT) or not m.get("text", "").startswith("/"):
             continue  # only you can control the bot
-        reply = command(m["text"], cfg, st)
+        word = m["text"].split()[0].lower().split("@")[0]
+        if word == "/taste":
+            reply = feedback.summary(fb)
+        elif word == "/reset_taste":
+            fb.pop("w", None)
+            reply = "Taste reset."
+        else:
+            reply = command(m["text"], cfg, st)
         log(f"  cmd {m['text'][:40]!r} -> {reply[:60]!r}")
         tg("sendMessage", chat_id=TG_CHAT, text=reply, parse_mode="HTML")
     if updates:  # confirm so Telegram drops them
         tg("getUpdates", offset=st["tg_offset"] + 1, timeout=0)
+
+
+def handle_tap(q, fb):
+    """A 🔥/👌/👎 button: record the vote and tick the button."""
+    m, data = q.get("message") or {}, q.get("data", "")
+    if str(q.get("from", {}).get("id")) != str(TG_CHAT) and str(m.get("chat", {}).get("id")) != str(TG_CHAT):
+        return  # only you can vote
+    if not data.startswith("fb:") or not feedback.rate(fb, data):
+        return
+    # Telegram only allows a pop-up reply for a short while, so the ✓ is what confirms the vote
+    tg("answerCallbackQuery", callback_query_id=q["id"], text="Noted")
+    if m.get("reply_markup"):
+        tg("editMessageReplyMarkup", chat_id=m["chat"]["id"], message_id=m["message_id"],
+           reply_markup=feedback.ticked(m["reply_markup"], data))
 
 
 # ───────────────────────── feeds ─────────────────────────
@@ -1144,8 +1178,9 @@ CODE_HOWTO = [
 def code_lines(d):
     """The code, big and copyable, plus what the cart will show and where to paste it."""
     codes = d.get("codes") or []
+    stacked = [d["stack"]] if d.get("stack") else []
     if not codes:
-        return []
+        return stacked
     e = html.escape
     label, _ = store_search(d["title"], d.get("store"))
     out = ["🔑 <b>Code:</b>  " + "  /  ".join(f"<code>{e(c)}</code>" for c in codes[:2]) + "   <i>(tap to copy)</i>"]
@@ -1153,7 +1188,7 @@ def code_lines(d):
         out.append(f"🧾 Cart shows {usd(d['store_price'])} → <b>{usd(d['price'])}</b> after the code")
     how = next((h for k, h in CODE_HOWTO if k in (label or d.get("store") or "").lower()), "Paste it in the promo/coupon box at checkout")
     out.append(f"👉 {e(label or d.get('store') or 'Store')}: {e(how)}")
-    return out
+    return out + stacked
 
 
 def copy_button(d):
@@ -1243,6 +1278,8 @@ def fetch_image(d):
 def send_card(d, cfg, dry, silent=False, parts=None, chat=None):
     """Wish-list deal = its own photo card with Buy button. Returns {'mid', 'photo', 'chat'} or None."""
     cap, markup = parts or card_parts(d, cfg)
+    if "_fb" in cfg and d.get("id"):
+        markup = {"inline_keyboard": markup["inline_keyboard"] + [feedback.row(cfg["_fb"], d, TYPES)]}
     chat = chat or TG_CHAT
     if dry:
         log("\n┌─ CARD " + "─" * 40 + "\n" + html.unescape(re.sub(r"<[^>]+>", "", cap)) + "\n" +
@@ -1364,6 +1401,7 @@ def deal_note(d, n, cat):
     if any(facts):
         out += "\n" + " · ".join(x for x in facts if x)
     idea = next((tip for rx, tip in (cat.get("ideas") or {}).items() if re.search(rx, d["tl"])), None)
+    out += f"\n{d['stack']}" if d.get("stack") else ""
     return out + (f"\n💡 <i>{e(idea)}</i>" if idea else "")
 
 
@@ -1379,7 +1417,8 @@ def digest(deals, cfg, dry):
         head = f"{c.get('emoji', '')} <b>{html.escape(c.get('title', cat).upper())}</b> · {now}"
         body = "\n\n".join(deal_note(d, i, c) for i, d in enumerate(group, 1))
         ok = send_text(f"{head}\n\n{body}\n\n👇 <i>Tap a deal to open the store</i>", dry,
-                       rows=[deal_button(d) for d in group],
+                       rows=[r for i, d in enumerate(group, 1) for r in
+                             [deal_button(d)] + ([feedback.row(cfg["_fb"], d, TYPES, f"{i} ")] if "_fb" in cfg else [])],
                        silent=cfg.get("digest_silent", False) or not first)
         if ok:  # a failed card stays unseen and is retried next run
             sent += group
@@ -1405,6 +1444,7 @@ def load_seen():
 def run(args):
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text())
     st = load_json(SETTINGS_FILE, {})
+    fb = load_json(FB_FILE, {})
     quiet = in_quiet_hours(cfg) and not args.dry_run
     steal_loud = (cfg.get("steal_alerts") or {}).get("ignore_quiet_hours", True)
     if quiet:
@@ -1414,11 +1454,13 @@ def run(args):
             send_text("🦅 <b>DealHawk v4</b>: shorter digest · 🔥 Ultra deals · 🆓 Freebies · 🎁 Giveaways · "
                       "🏷️ Coupons · 🖼️ Home decor. Send /list to see categories.", False)
             st["welcomed_v4"] = True
-        handle_commands(cfg, st)
+        handle_commands(cfg, st, fb)
     cfg = apply_settings(cfg, st)
+    cfg["_fb"] = fb
     if not args.feed and not args.radar and (not quiet or st.get("save_now")):
         try:
-            savings.run(sys.modules[__name__], ROOT, DATA, args.dry_run, force=st.pop("save_now", False))
+            savings.run(sys.modules[__name__], ROOT, DATA, args.dry_run, force=st.pop("save_now", False),
+                        cashback=st.get("cashback", 0.0))
         except Exception as ex:  # savings must never stop the deal hunt
             log(f"  ! savings failed: {ex!r}")
     now, seen, prices = time.time(), load_seen(), load_json(PRICES_FILE, {})
@@ -1474,8 +1516,12 @@ def run(args):
                     log(f"  skip: {d['title'][:70]} — {k}")
     log(f"Skipped: {dict(sorted(skips.items(), key=lambda x: -x[1]))}")
 
+    store_rates = load_json(DATA / "savings.json", {}).get("store_rates", {})
+    cands = [d for d in cands if not feedback.hidden(fb, d, TYPES)]
+    for d in cands:
+        d["stack"] = stack.store_line(d, store_rates)
     cands.sort(key=lambda d: (not d.get("steal"), not cfg["categories"].get(d["cat"], {}).get("instant"), not d.get("watch"),
-                              not d.get("wish"), -(d["pct"] or 0), -(d["thumbs"] or 0)))
+                              not d.get("wish"), -feedback.score(fb, d, TYPES), -(d["pct"] or 0), -(d["thumbs"] or 0)))
     cands = cands[: cap * 3]
     if args.feed:
         results = [("in_stock", "offline")] * len(cands)
@@ -1567,7 +1613,7 @@ def run(args):
         keep.remove(d)
         cards[d["id"]] = {"mid": res["mid"], "photo": res["photo"], "ts": now, "pub": d.get("pub"),
                           **{k: d.get(k) for k in ("title", "buy", "thread", "store", "price", "watch", "wish")}}
-    keep.sort(key=lambda d: (d["status"] not in ("in_stock", "live"), -(d["pct"] or 0), -(d["thumbs"] or 0)))
+    keep.sort(key=lambda d: (d["status"] not in ("in_stock", "live"), -feedback.score(fb, d, TYPES), -(d["pct"] or 0), -(d["thumbs"] or 0)))
     sent = [] if args.radar else digest(keep, cfg, args.dry_run)
     for d in sent:  # deals that didn't fit stay eligible for the next run
         seen[d["id"]] = now + SENT_TTL
@@ -1579,6 +1625,8 @@ def run(args):
         save_json(PRICES_FILE, prices)
         save_json(SETTINGS_FILE, st)
         save_json(CARDS_FILE, cards)
+        feedback.prune(fb)
+        save_json(FB_FILE, fb)
 
 
 def demo(src):

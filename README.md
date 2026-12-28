@@ -41,12 +41,23 @@ Free deal bot for Telegram. Runs every 30 minutes on GitHub Actions, triggered b
 | `/off tools` · `/on clothing` | Toggle a category |
 | `/list` | Show everything |
 | `/save` | Gift card savings, step by step, with links |
+| `/cashback 5` | Your card's cashback %, used in stack math |
+| `/taste` · `/reset_taste` | See or clear what your ratings taught it |
 
 Commands apply on the next run (within 30 min).
 
 ## 💸 Savings steps
 Discounted gift cards as numbered steps: Uber, DoorDash and Grubhub, plus any other brand at 15%+ off (3 a day max). New gift card deals are sent as they appear;
 the full list repeats weekly. Edit `savings.yaml` to add brands.
+
+## 🧱 Stacking
+A fresh Uber / DoorDash / Grubhub promo is combined with the discounted gift card (and your `/cashback`) into one
+message showing what you really pay. Store deals show a stacked price when a gift card for that store is on sale.
+Promos that exist only inside your app can't be seen.
+
+## 🔥 👌 👎 Ratings
+Tap under any deal. Liked kinds of product move up; two 👎 on the same kind hide it (watchlist and steals still come through).
+The ✓ appears on the next run (within 30 min).
 
 ## Sources
 Slickdeals Frontpage, Popular, Freebies and Sweepstakes; DealNews main, Staff Picks, Electronics, Home & Garden; r/freebies. Edit `feeds` in `config.yaml` to change.
