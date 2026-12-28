@@ -1088,7 +1088,7 @@ def deal_line(d, n=None):
 def send_text(text, dry, buttons=None, preview=None, silent=False, rows=None):
     if dry:
         log("\n" + html.unescape(re.sub(r"<[^>]+>", "", text)) + (f"\n  [BUY] {buttons[0]['url']}" if buttons else "")
-            + "".join(f"\n  [{r[0]['text']}] {r[0]['url']}" for r in rows or []))
+            + "".join("\n  " + " ".join(f"[{b['text']}] {b.get('url', '')}".strip() for b in r) for r in rows or []))
         return True
     p = {"chat_id": TG_CHAT, "text": text, "parse_mode": "HTML", "disable_notification": silent,
          "link_preview_options": {"url": preview, "prefer_small_media": True} if preview else {"is_disabled": True}}
