@@ -3,6 +3,9 @@
 #  /help  /add  /block  /watch  /on  /off  /list   (applies next run)
 # ─────────────────────────────────────────────────────────────
 
+layout: new                    # new = compact cards, topics, roundups · classic = the old way (/layout in Telegram)
+roundup_hours: [8, 18]         # Central time
+roundup_max: 10
 timezone: America/Chicago
 quiet_hours: [23, 7]           # no pings 11pm–7am
 max_deals_per_run: 20          # total per digest

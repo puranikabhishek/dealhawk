@@ -96,7 +96,7 @@ def run(dh, root, data, dry, force=False, cashback=0.0):
                    f'1. <a href="{e(link, quote=True)}">Buy at {e(store)}</a>\n'
                    f"2. {redeem}\n"
                    "3. Order and pay with the balance")
-            if not dh.send_text(msg, dry):
+            if not dh.send_text(msg, dry, topic="stacks", silent=True):
                 continue
             seen[d["id"]] = now
             if not key:
@@ -108,7 +108,7 @@ def run(dh, root, data, dry, force=False, cashback=0.0):
                 prices[key] = {"pay": pay, "value": value, "checked": date.today().isoformat()}
     stack.run(dh, cfg, state, cashback, dry)
     due = now - state.get("playbook_ts", 0) >= cfg.get("repeat_days", 7) * 86400
-    if (due or force) and dh.send_text(playbook(cfg, state), dry):
+    if (due or force) and dh.send_text(playbook(cfg, state), dry, topic="stacks", silent=True):
         state["playbook_ts"] = now
     state["other"] = other
     state["seen"] = {k: v for k, v in seen.items() if now - v < 30 * 86400}

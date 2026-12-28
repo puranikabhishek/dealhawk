@@ -40,6 +40,8 @@ Free deal bot for Telegram. Runs every 30 minutes on GitHub Actions, triggered b
 | `/unwatch dyson` | Stop watching |
 | `/off tools` · `/on clothing` | Toggle a category |
 | `/list` | Show everything |
+| `/setup` | Sent in your group: creates the Steals / Stacks / Wish List / Everything Else topics |
+| `/layout classic` · `/layout new` | Old or new look |
 | `/save` | Gift card savings, step by step, with links |
 | `/cashback 5` | Your card's cashback %, used in stack math |
 | `/taste` · `/reset_taste` | See or clear what your ratings taught it |
@@ -49,6 +51,10 @@ Commands apply on the next run (within 30 min).
 ## 💸 Savings steps
 Discounted gift cards as numbered steps: Uber, DoorDash and Grubhub, plus any other brand at 15%+ off (3 a day max). New gift card deals are sent as they appear;
 the full list repeats weekly. Edit `savings.yaml` to add brands.
+
+## 📐 New layout
+Compact cards, instant pings only for steals, price mistakes and stacks, everything else in an 8 AM and 6 PM roundup.
+`/layout classic` puts the old way back.
 
 ## 🧱 Stacking
 A fresh Uber / DoorDash / Grubhub promo is combined with the discounted gift card (and your `/cashback`) into one

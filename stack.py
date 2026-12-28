@@ -101,7 +101,7 @@ def run(dh, cfg, state, cashback, dry):
             src, _ = dh.source_check(d["thread"])
             if src == "dead":
                 continue
-            if dh.send_text(message(cfg["brands"][key], offer, d, known[key], cashback, d["thread"]), dry):
+            if dh.send_text(message(cfg["brands"][key], offer, d, known[key], cashback, d["thread"]), dry, topic="stacks"):
                 seen[d["id"]] = now
                 sent += 1
     state["stacked"] = {k: v for k, v in seen.items() if now - v < 30 * 86400}

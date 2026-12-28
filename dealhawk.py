@@ -36,6 +36,7 @@ import requests
 import yaml
 
 import feedback
+import layout
 import savings
 import stack
 
@@ -43,6 +44,7 @@ ROOT = Path(__file__).parent
 DATA = ROOT / "data"
 SEEN_FILE, PRICES_FILE, SETTINGS_FILE = DATA / "seen.json", DATA / "prices.json", DATA / "settings.json"
 FB_FILE = DATA / "feedback.json"  # your 🔥/👌/👎 taps
+QUEUE_FILE = DATA / "queue.json"  # deals held for the next roundup
 CARDS_FILE = DATA / "cards.json"  # wish-list cards we sent, so we can mark them EXPIRED later
 
 DAY = 86400
@@ -237,6 +239,8 @@ HELP = """🦅 <b>DealHawk commands</b>
 /list — see everything
 /save — gift card savings, step by step
 /cashback 5 — your card's cashback %, used in stack math
+/setup — (in your group) split deals into topics
+/layout classic | new — old or new look
 /taste — what your 🔥/👎 taps taught me
 <i>Commands apply on the next run (within 30 min).</i>"""
 
@@ -275,6 +279,11 @@ def command(text, cfg, st):
     if cmd == "/save":
         st["save_now"] = True
         return "💸 Savings steps coming up."
+    if cmd == "/layout":
+        if arg.strip().lower() not in ("classic", "new"):
+            return "Format: /layout classic or /layout new"
+        st["layout"] = arg.strip().lower()
+        return f"📐 Layout: {st['layout']}."
     if cmd == "/cashback":
         if not re.fullmatch(r"\d{1,2}(\.\d)?%?", arg.strip()) or float(arg.strip().rstrip("%")) > 15:
             return "Format: /cashback 5 (0 to 15)"
@@ -339,10 +348,14 @@ def handle_commands(cfg, st, fb):
             handle_tap(q, fb)
             continue
         m = u.get("message") or {}
-        if str(m.get("chat", {}).get("id")) != str(TG_CHAT) or not m.get("text", "").startswith("/"):
+        chat_id = m.get("chat", {}).get("id")
+        mine = str(chat_id) == str(TG_CHAT) or str(m.get("from", {}).get("id")) == str(TG_CHAT)
+        if not mine or not m.get("text", "").startswith("/"):
             continue  # only you can control the bot
         word = m["text"].split()[0].lower().split("@")[0]
-        if word == "/taste":
+        if word == "/setup":
+            reply = layout.setup(tg, m, st)
+        elif word == "/taste":
             reply = feedback.summary(fb)
         elif word == "/reset_taste":
             fb.pop("w", None)
@@ -350,7 +363,8 @@ def handle_commands(cfg, st, fb):
         else:
             reply = command(m["text"], cfg, st)
         log(f"  cmd {m['text'][:40]!r} -> {reply[:60]!r}")
-        tg("sendMessage", chat_id=TG_CHAT, text=reply, parse_mode="HTML")
+        thread = {"message_thread_id": m["message_thread_id"]} if m.get("is_topic_message") else {}
+        tg("sendMessage", chat_id=chat_id, text=reply, parse_mode="HTML", **thread)
     if updates:  # confirm so Telegram drops them
         tg("getUpdates", offset=st["tg_offset"] + 1, timeout=0)
 
@@ -1042,7 +1056,14 @@ def history_note(d, prices):
 def tg(method, **payload):
     if not TG_TOKEN:
         sys.exit("TELEGRAM_BOT_TOKEN not set")
+    if payload.get("message_thread_id") is None:
+        payload.pop("message_thread_id", None)
     r = HTTP.post(f"https://api.telegram.org/bot{TG_TOKEN}/{method}", json=payload, timeout=20)
+    if not r.ok and method == "sendMessage" and payload.get("message_thread_id"):
+        log(f"  ! topic send failed ({r.status_code}), using the private chat")
+        payload.pop("message_thread_id")
+        payload["chat_id"] = TG_CHAT
+        r = HTTP.post(f"https://api.telegram.org/bot{TG_TOKEN}/{method}", json=payload, timeout=20)
     if not r.ok:
         log(f"  ! telegram {r.status_code}: {r.text[:200]}")
     return r
@@ -1085,12 +1106,13 @@ def deal_line(d, n=None):
     return f"{top}\n{name}\n{tail}"
 
 
-def send_text(text, dry, buttons=None, preview=None, silent=False, rows=None):
+def send_text(text, dry, buttons=None, preview=None, silent=False, rows=None, topic="other"):
     if dry:
         log("\n" + html.unescape(re.sub(r"<[^>]+>", "", text)) + (f"\n  [BUY] {buttons[0]['url']}" if buttons else "")
             + "".join("\n  " + " ".join(f"[{b['text']}] {b.get('url', '')}".strip() for b in r) for r in rows or []))
         return True
-    p = {"chat_id": TG_CHAT, "text": text, "parse_mode": "HTML", "disable_notification": silent,
+    chat, thread = layout.dest(topic, TG_CHAT)
+    p = {"chat_id": chat, "message_thread_id": thread, "text": text, "parse_mode": "HTML", "disable_notification": silent,
          "link_preview_options": {"url": preview, "prefer_small_media": True} if preview else {"is_disabled": True}}
     if buttons or rows:
         p["reply_markup"] = {"inline_keyboard": rows or [buttons]}
@@ -1123,7 +1145,7 @@ def instant_alert(d, cfg, dry, silent=False):
     if d["thread"].startswith("http") and d["thread"] != d["buy"]:
         btn.append({"text": "💬 Proof", "url": d["thread"]})
     rows = [btn] + ([copy_button(d)] if copy_button(d) else [])
-    return send_card(d, cfg, dry, silent=silent, parts=(cap, {"inline_keyboard": rows}))
+    return send_card(d, cfg, dry, silent=silent, parts=(cap, {"inline_keyboard": rows}), topic="steals")
 
 
 STORE_SEARCH = [
@@ -1215,8 +1237,30 @@ def code_parts(d, cfg):
     return tidy(lines), {"inline_keyboard": [r for r in rows if r]}
 
 
+def compact_parts(d, cfg):
+    """Price first, three short lines."""
+    e = html.escape
+    label, _ = store_search(d["title"], d.get("store"))
+    if d.get("price"):
+        top = f"<b>{'' if d.get('price_ok') else '≈'}{usd(d['price'])}</b>"
+        if d.get("reg") and d["reg"] > d["price"]:
+            top += f"  <s>{usd(d['reg'])}</s>"
+        if d.get("pct"):
+            top += f" · {d['pct']}% off"
+    else:
+        top = "<b>FREE</b>" if d.get("cat") in ("freebies", "giveaways") else "<b>Store sale</b>"
+    proof = "✅ in stock" if d.get("status") == "in_stock" else "" if d.get("status") == "live" else "⚠️ check stock"
+    meta = " · ".join(x for x in [e(label or d.get("store") or ""), ago(d.get("age_h")), proof] if x)
+    notes = e(" · ".join(dict.fromkeys(d.get("flags") or [])))
+    lines = [top, e(short(d["title"], 60)), meta, f"<i>{notes}</i>" if notes else "", *code_lines(d)]
+    rows = [[{"text": "🛒 Buy", "url": d["buy"]}]] + ([copy_button(d)] if copy_button(d) else [])
+    return "\n".join(x for x in lines if x), {"inline_keyboard": rows}
+
+
 def card_parts(d, cfg, expired=None):
     """Caption + buttons for a wish-list card. `expired` = hours the deal lasted, once it's dead."""
+    if expired is None and layout.new():
+        return compact_parts(d, cfg)
     e = html.escape
     label, search = store_search(d["title"], d.get("store"))
     tag = e(d["watch"]) if d.get("watch") else e(d.get("wish") or "")
@@ -1275,12 +1319,18 @@ def fetch_image(d):
     return None
 
 
-def send_card(d, cfg, dry, silent=False, parts=None, chat=None):
+def send_card(d, cfg, dry, silent=False, parts=None, chat=None, topic=None):
     """Wish-list deal = its own photo card with Buy button. Returns {'mid', 'photo', 'chat'} or None."""
     cap, markup = parts or card_parts(d, cfg)
     if "_fb" in cfg and d.get("id"):
-        markup = {"inline_keyboard": markup["inline_keyboard"] + [feedback.row(cfg["_fb"], d, TYPES)]}
-    chat = chat or TG_CHAT
+        kb, votes = markup["inline_keyboard"], feedback.row(cfg["_fb"], d, TYPES)
+        if layout.new() and kb and len(kb[0]) == 1 and kb[0][0].get("text") == "🛒 Buy":
+            votes = [{**b, "text": b["text"].split()[0]} for b in votes]   # [Buy] [🔥] [👌] [👎]
+            markup = {"inline_keyboard": [kb[0] + votes] + kb[1:]}
+        else:
+            markup = {"inline_keyboard": kb + [votes]}
+    topic = topic or ("wish" if d.get("watch") or d.get("wish") else "other")
+    chat, thread = layout.dest(topic, chat or TG_CHAT)
     if dry:
         log("\n┌─ CARD " + "─" * 40 + "\n" + html.unescape(re.sub(r"<[^>]+>", "", cap)) + "\n" +
             "\n".join("  ".join(f"[{b['text']}]" for b in row) for row in markup["inline_keyboard"]) +
@@ -1289,7 +1339,7 @@ def send_card(d, cfg, dry, silent=False, parts=None, chat=None):
     try:
         if img := fetch_image(d):
             r = HTTP.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendPhoto", timeout=30,
-                          data={"chat_id": chat, "caption": cap, "parse_mode": "HTML",
+                          data={"chat_id": chat, **({"message_thread_id": thread} if thread else {}), "caption": cap, "parse_mode": "HTML",
                                 "reply_markup": json.dumps(markup), "disable_notification": "true" if silent else "false"},
                           files={"photo": ("deal.jpg", img)})
             if r.ok:
@@ -1297,13 +1347,17 @@ def send_card(d, cfg, dry, silent=False, parts=None, chat=None):
             log(f"  ! sendPhoto {r.status_code}: {r.text[:160]} — falling back to text")
     except Exception as ex:
         log(f"  ! photo card failed ({ex.__class__.__name__}) — falling back to text")
-    r = tg("sendMessage", chat_id=chat, text=cap, parse_mode="HTML", reply_markup=markup, disable_notification=silent,
+    r = tg("sendMessage", chat_id=chat, message_thread_id=thread, text=cap, parse_mode="HTML", reply_markup=markup,
+           disable_notification=silent,
            link_preview_options={"url": d.get("image") or d["buy"], "prefer_large_media": True, "show_above_text": True})
     if not r.ok:  # last resort: plain text, no preview
-        r = tg("sendMessage", chat_id=chat, text=cap, parse_mode="HTML", reply_markup=markup,
-               link_preview_options={"is_disabled": True})
+        r = tg("sendMessage", chat_id=chat, message_thread_id=thread, text=cap, parse_mode="HTML", reply_markup=markup,
+               link_preview_options={"is_disabled": True}, disable_notification=silent)
     try:
-        return {"mid": r.json()["result"]["message_id"], "photo": False, "chat": chat} if r.ok else None
+        if not r.ok:
+            return None
+        res = r.json()["result"]
+        return {"mid": res["message_id"], "photo": False, "chat": res.get("chat", {}).get("id", chat)}
     except Exception:
         return None
 
@@ -1333,7 +1387,7 @@ def steal_parts(d, cfg):
 
 def send_steal(d, cfg, dry, silent=False):
     sc = cfg.get("steal_alerts") or {}
-    res = send_card(d, cfg, dry, silent=silent, parts=steal_parts(d, cfg), chat=STEAL_CHAT)
+    res = send_card(d, cfg, dry, silent=silent, parts=steal_parts(d, cfg), chat=STEAL_CHAT, topic="steals")
     if res and not dry and sc.get("pin", True):
         tg("pinChatMessage", chat_id=res["chat"], message_id=res["mid"], disable_notification=silent)
     return res
@@ -1426,6 +1480,34 @@ def digest(deals, cfg, dry):
     return sent
 
 
+def roundup(held, cfg, fb, cards, dry):
+    """Morning / evening: one buzz, then up to 10 quiet cards, best first."""
+    if not dry and held:  # prices and stock move while a deal waits, so check again
+        with ThreadPoolExecutor(8) as ex:
+            checks = list(ex.map(resolve_and_verify, held))
+        for d, (status, _) in zip(held, checks):
+            d["status"] = status
+        held = [d for d in held if d["status"] not in ("oos", "dead", "nolink", "nocode", "pricegone")]
+    held = [d for d in held if not feedback.hidden(fb, d, TYPES)]
+    held.sort(key=lambda d: (not (d.get("watch") or d.get("wish")), -feedback.score(fb, d, TYPES), -(d.get("pct") or 0)))
+    held = held[: cfg.get("roundup_max", 10)]
+    if not held:
+        return 0
+    send_text(f"🗞 <b>Deal roundup</b> · {len(held)} picks", dry)
+    n = 0
+    for d in held:
+        res = send_card(d, cfg, dry, silent=True)
+        if not res:
+            continue
+        n += 1
+        cards[d["id"]] = {"mid": res["mid"], "photo": res["photo"], "chat": res["chat"], "ts": time.time(),
+                          **{k: d.get(k) for k in ("pub", "title", "buy", "thread", "store", "price", "watch", "wish")}}
+        if not dry:
+            time.sleep(1)  # stay under Telegram's rate limit
+    log(f"  🗞 roundup: {n} cards")
+    return n
+
+
 # ───────────────────────── main ─────────────────────────
 def in_quiet_hours(cfg):
     a, b = cfg.get("quiet_hours", [23, 7])
@@ -1457,6 +1539,7 @@ def run(args):
         handle_commands(cfg, st, fb)
     cfg = apply_settings(cfg, st)
     cfg["_fb"] = fb
+    layout.use(cfg, st)
     if not args.feed and not args.radar and (not quiet or st.get("save_now")):
         try:
             savings.run(sys.modules[__name__], ROOT, DATA, args.dry_run, force=st.pop("save_now", False),
@@ -1580,6 +1663,20 @@ def run(args):
         instant_alert(d, cfg, args.dry_run, silent=quiet)
         seen[d["id"]] = now + SENT_TTL
     keep = [d for d in keep if d not in instant]
+    # 📐 New look: everything that isn't urgent waits for the morning / evening roundup.
+    queue = load_json(QUEUE_FILE, [])
+    if layout.new() and not args.feed and not args.radar:
+        for d in keep:
+            seen[d["id"]] = now + SENT_TTL
+        layout.hold(queue, keep)
+        keep = []
+        slot = None if quiet else layout.due(cfg, st)
+        if slot:
+            roundup(layout.fresh(queue), cfg, fb, cards, args.dry_run)
+            st["last_roundup"], queue = slot, []
+    elif not layout.new() and queue:  # switched back: don't lose what was held
+        keep += layout.fresh(queue)
+        queue = []
     # 🎟️ Deals that need a promo code: their own card with the code, never buried in the digest.
     code_deals = [d for d in keep if d.get("codes") and not d.get("watch") and not d.get("wish")]
     n_codes = 0
@@ -1625,6 +1722,7 @@ def run(args):
         save_json(PRICES_FILE, prices)
         save_json(SETTINGS_FILE, st)
         save_json(CARDS_FILE, cards)
+        save_json(QUEUE_FILE, queue)
         feedback.prune(fb)
         save_json(FB_FILE, fb)
 
