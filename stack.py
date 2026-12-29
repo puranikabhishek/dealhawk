@@ -85,25 +85,38 @@ def run(dh, cfg, state, cashback, dry):
     known = rates(cfg, state)
     seen = state.setdefault("stacked", {})
     now, sent = time.time(), 0
+    why = {}
+
+    def skip(reason, title=""):
+        why[reason] = why.get(reason, 0) + 1
+        if reason in ("no readable offer", "too old", "expired"):
+            dh.log(f"    stack skip ({reason}): {title[:80]}")
     for url in cfg.get("promo_feeds", []):
-        for entry in dh.fetch_feed(url):
+        entries = dh.fetch_feed(url)
+        dh.log(f"  stack feed: {len(entries)} posts · {url.split('q=')[-1].split('&')[0]}")
+        for entry in entries:
             if sent >= cfg.get("stacks_per_run", 2):
                 break
             d = dh.to_deal(entry, "stack")
             key = next((k for k in known if re.search(cfg["brands"][k]["match"], d["title"], re.I)), None)
             if not key or d["id"] in seen or re.search(r"gift ?card", d["title"], re.I):
+                skip("not an Uber/DoorDash/Grubhub promo")
                 continue
             if d["age_h"] is None or d["age_h"] > cfg.get("live_max_age_hours", 48):
+                skip("too old", d["title"])
                 continue
             offer = parse_offer(d["title"]) or parse_offer(d["plain"])
             if not offer:
+                skip("no readable offer", d["title"])
                 continue
             src, _ = dh.source_check(d["thread"])
             if src == "dead":
+                skip("expired", d["title"])
                 continue
             if dh.send_text(message(cfg["brands"][key], offer, d, known[key], cashback, d["thread"]), dry, topic="stacks"):
                 seen[d["id"]] = now
                 sent += 1
+    dh.log(f"  stack: {sent} sent, known gift cards {sorted(known)}, skipped {why}")
     state["stacked"] = {k: v for k, v in seen.items() if now - v < 30 * 86400}
     return sent
 
