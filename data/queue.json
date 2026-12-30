@@ -69,5 +69,41 @@
   "tl": "last days to save! bogo free remento hardcover books (give the gift of memories)",
   "watch": null,
   "wish": null
+ },
+ {
+  "age_h": 0.2642692479160097,
+  "buy": "https://www.amazon.com/gp/product/B0HP1NTNH7/ref=ox_sc_act_image_2?smid=A386IWWEIFJKVT&th=1",
+  "cat": "electronics",
+  "codes": [],
+  "feed_max_age": 24,
+  "flags": [],
+  "forced": null,
+  "hist": "",
+  "hrefs": [
+   "https://www.amazon.com/gp/product/B0HP1NTNH7/ref=ox_sc_act_image_2?smid=A386IWWEIFJKVT&th=1"
+  ],
+  "id": "0c8521ed631faed7",
+  "image": "https://www.techbargains.com/imagery/deals/267828.1798641508.fit_lim.size_125x125.png",
+  "pct": null,
+  "plain": " Acemagic K1 AMD Ryzen 7 7730U Mini Desktop (16GB RAM, 512GB SSD) $417.99 ",
+  "price": 417.99,
+  "price_ok": false,
+  "pub": 1798641900,
+  "queued": 1798642900.345879,
+  "reg": null,
+  "source": "TechBargains",
+  "stack": "",
+  "status": "unknown",
+  "steal": null,
+  "store": "Amazon",
+  "tags": "computers",
+  "text": "acemagic k1 amd ryzen 7 7730u mini desktop (16gb ram, 512gb ssd) $417.99  acemagic k1 amd ryzen 7 7730u mini desktop (16gb ram, 512gb ssd) $417.99 ",
+  "thread": "https://www.amazon.com/gp/product/B0HP1NTNH7/ref=ox_sc_act_image_2?smid=A386IWWEIFJKVT&th=1",
+  "thumbs": null,
+  "title": "Acemagic K1 AMD Ryzen 7 7730U Mini Desktop (16GB RAM, 512GB SSD) $417.99",
+  "title_price": 417.99,
+  "tl": "acemagic k1 amd ryzen 7 7730u mini desktop (16gb ram, 512gb ssd) $417.99",
+  "watch": null,
+  "wish": null
  }
 ]
