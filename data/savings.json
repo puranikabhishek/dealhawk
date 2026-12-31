@@ -1,11 +1,16 @@
 {
- "other": [],
+ "other": [
+  1798747229.291816,
+  1798747229.291816
+ ],
  "playbook_ts": 1798255822.2018905,
  "prices": {},
  "seen": {
   "0fa8f52510c4edb1": 1798387230.247741,
   "557a6fba2887923f": 1798257629.2187371,
   "622f1f04ef5eebd2": 1798408826.5014634,
+  "bd7c877ea59f8915": 1798747229.291816,
+  "c7b9e32728666d81": 1798747229.291816,
   "d4ca75979799beb2": 1798401631.826224,
   "dfda7ff53c5db6c3": 1798635630.4793768,
   "e69bfede69a3a2e6": 1798290025.5507176
@@ -17,6 +22,12 @@
    "pay": 85.0,
    "ts": 1798635630.4793768,
    "value": 100.0
+  },
+  "verizon dollars 2 for 1": {
+   "link": "https://slickdeals.net/click?sdtid=20613261&sdfid=9&lno=2&trd=https%20www%20verizon%20com%20support%20v%20&pv=&au=&u3=MrNUySV9IV6gz0uE-uRo0dQFwPLTm8PPA5FpM4tUSZDlWC00kRH0922V2uJ5gfrpmi5wIh00yY2TmLG6dysBzb7xOWCrMScJl5ONijOe8p-ORA",
+   "pay": 12.5,
+   "ts": 1798747229.291816,
+   "value": 25.0
   }
  }
 }
