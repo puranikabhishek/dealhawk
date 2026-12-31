@@ -1,4 +1,18 @@
 {
+ "046563ab61792ab1": {
+  "buy": "https://www.target.com/c/harry-potter/-/N-4sl4y",
+  "chat": "1112932715",
+  "mid": 4343,
+  "photo": true,
+  "price": null,
+  "pub": 1798672971,
+  "store": "Target",
+  "thread": "https://slickdeals.net/f/20609871-target-harry-potter-bedding-70-off-clearance-ymmv?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+  "title": "Target: Harry Potter bedding 70% off clearance YMMV",
+  "ts": 1798725686.5552473,
+  "watch": null,
+  "wish": null
+ },
  "27173659689d0ac4": {
   "buy": "https://www.urbanoutfitters.com/shop/vans-half-cab-decon-sneakers?color=015",
   "chat": "1112932715",
@@ -12,6 +26,34 @@
   "ts": 1798675285.645738,
   "watch": null,
   "wish": null
+ },
+ "2882c8a6028c16a5": {
+  "buy": "https://www.fanatics.com/collectibles-and-memorabilia-authentic-memorabilia/d-20008815+c-97772376+z-983-2833558357?sortOption=TopSellers&pageSize=72&filters=%7B%22os%22%3A%5B%221%22%5D%7D&irclickid=zII3VQ0gGxyeWmt2yXV44VSEUkrTZC08wXgIVs0&irgwc=1&afsrc=1&_s=afl_impact&utm_source=Impact&utm_medium=affiliates&SSAID=10534",
+  "chat": "1112932715",
+  "mid": 4344,
+  "photo": true,
+  "price": 450.0,
+  "pub": 1798713887,
+  "store": "Fanatics",
+  "thread": "https://www.dealnews.com/Fanatics-Limited-Time-Collectible-Deals-Up-to-70-off-free-shipping-w-49/22553612.html?iref=rss",
+  "title": "Fanatics Limited-Time Collectible Deals: Up to 70% off + free shipping w/ $49",
+  "ts": 1798725688.9639094,
+  "watch": null,
+  "wish": null
+ },
+ "289ea90efb5eac9c": {
+  "buy": "https://slickdeals.net/click?lno=9&trd=Corsair%20Direct&pv=&au=&u3=Mjs6e8jk7IkClQD4gwa_ksXJ-E8SzALTPe6jwMcW3srbWxBF4sFvxFepTkzS0MopNMczpPUvTmKI61lUdw8wi-BU",
+  "chat": "1112932715",
+  "mid": 4338,
+  "photo": true,
+  "price": 43.8,
+  "pub": 1798714735,
+  "store": "Corsair Direct",
+  "thread": "https://slickdeals.net/f/20611092-drop-cstm80-tkl-wired-mechanical-gaming-keyboard-w-rgb-backlighting-prism-43-79?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+  "title": "Drop CSTM80 TKL Wired Mechanical Gaming Keyboard w/ RGB Backlighting (Prism) $43.80 + Free S&H",
+  "ts": 1798725678.1720247,
+  "watch": null,
+  "wish": "keyboard"
  },
  "2dac7b72b95c3e81": {
   "buy": "https://slickdeals.net/click?sdtid=20608422&sdfid=9&lno=3&trd=b%20Best%20Buy%20b&pv=&au=&u3=M8CJ9-bWM72ZywLw5EJKWJUkDo1JP4df6T6zcUHvOpnqaNjqB2Nlf8kHwGlwAqtNnb9LxXSLQ9cuCVMxOPKuPdtXED3aYparPGKh7YLGPHZYv9hBxBdOMXcU2R05WxgcT4xvOqrol9irG5Cw1AhJYevGfaVrEkHiOi_fLcKxEVhH0EALDavEBNkRoIQ",
@@ -69,6 +111,34 @@
   "watch": null,
   "wish": "logitech g502"
  },
+ "57d2219e6244da84": {
+  "buy": "https://slickdeals.net/click?sdfib=1&lno=42&trd=Corsair%20Sabre%20v3%20PRO%20PureVector%20&pv=&au=&u3=Mv_-JEMIj_HONb2L3fYj2ba38sd9NJr5ksFvNIsCKcLaHJTQF1ZuF225vNtE29ASoOEQ5FprBrsCcqVMQa3DQp8",
+  "chat": "1112932715",
+  "mid": 4337,
+  "photo": true,
+  "price": 149.99,
+  "pub": 1798673294,
+  "store": "",
+  "thread": "https://slickdeals.net/f/20609889-corsair-sabre-v3-pro-purevector-ergo-wireless-ultralight-fps-gaming-mouse-149-99?utm_source=rss&utm_content=&utm_medium=RSS2",
+  "title": "Corsair Sabre v3 PRO PureVector Ergo Wireless Ultralight FPS Gaming Mouse $149.99",
+  "ts": 1798725676.4484699,
+  "watch": null,
+  "wish": "gaming mouse"
+ },
+ "581f49a1598f3271": {
+  "buy": "https://sport.woot.com/plus/solo-stoves-3?cjdata=MXxOfDB8WXww&utm_medium=affiliate&utm_campaign=CJ&cjevent=3b8cc2cc051a11f2803801910a82b82c&utm_source=dealnews.com&utm_term=3b8cc2cc051a11f2803801910a82b82c",
+  "chat": "1112932715",
+  "mid": 4346,
+  "photo": true,
+  "price": null,
+  "pub": 1798717528,
+  "store": "Woot! An Amazon Company",
+  "thread": "https://www.dealnews.com/Solo-Stove-Fire-Pit-Deals-at-Woot-Up-to-37-off-free-shipping-w-Prime/22553666.html?iref=rss",
+  "title": "Solo Stove Fire Pit Deals at Woot: Up to 37% off + free shipping w/ Prime",
+  "ts": 1798725692.842813,
+  "watch": null,
+  "wish": null
+ },
  "58a058d13bebef93": {
   "buy": "https://slickdeals.net/click?lno=38&trd=https%20www%20macys%20com%20shop%20produc%20&pv=&au=&u3=MkGHZgV7e5KxfkaFNfMYsk9RaF0YkSV3HIWCGYGBopo9kdUvKZQtVwEWDoI3Shji976Tcce9gMGcUVIpslplufR2F0UwkrbbhHXdJ5yzGrcoXE04wf9Wnzla6FvJbaNEE2PrtbRSaRPAOoUDqrUogLpOJfBI",
   "chat": "1112932715",
@@ -96,6 +166,34 @@
   "ts": 1798639301.7878428,
   "watch": null,
   "wish": "ergonomic office chair"
+ },
+ "5e7e26bab11086bd": {
+  "buy": "https://slickdeals.net/click?lno=6&trd=https%20www%20costco%20com%20p%20ecobee%2040&pv=&au=&u3=M-JJYMLFU-3SZE6X5DB0clCNp6tq8Ggb6f0Gnny9NjE9XKWZAQyRvc3IQDPas4pZilNIUCcjnLr97t0nZY38hTMn3anhY3m2Kmg_8_U1Tx1u90tyUMPj16gJ_1YQktRAQv2-3yxjVFR8elMV-4N6VM86ZrC6_ZByL-4t",
+  "chat": "1112932715",
+  "mid": 4339,
+  "photo": true,
+  "price": 199.99,
+  "pub": 1798717109,
+  "store": "Costco",
+  "thread": "https://slickdeals.net/f/20611500-ecobee-smart-thermostat-premium-bundle-with-2-smartsensors-black-199-99-free-shipping-costco-com?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+  "title": "ecobee Smart Thermostat Premium Bundle with 2 SmartSensors - Black $199.99 free shipping Costco.com",
+  "ts": 1798725679.7748103,
+  "watch": null,
+  "wish": "smart thermostat"
+ },
+ "6fb04cc584c7d064": {
+  "buy": "https://www.bathandbodyworks.com/g/all-sale",
+  "chat": "1112932715",
+  "mid": 4342,
+  "photo": true,
+  "price": null,
+  "pub": 1798682616,
+  "store": "Bath & Body Works",
+  "thread": "https://www.dealnews.com/Bath-Body-Works-Semi-Annual-Sale-Up-to-75-off-free-shipping-w-50/22551847.html?iref=rss-c196",
+  "title": "Bath & Body Works Semi-Annual Sale: Up to 75% off + free shipping w/ $50",
+  "ts": 1798725684.5208373,
+  "watch": null,
+  "wish": null
  },
  "70f9ac060629df39": {
   "buy": "https://slickdeals.net/click?sdfib=1&lno=35&trd=Various%20Retailers&pv=&au=&u3=Mglyf_B4XBWRS8O05S23MxdmOEq-7ftLQRKUfkWjfIXDlbYzVPrxtqkvXNFKZlbJToRX4NtlchNdr8zN0g8BiwmpDfi0-85cldm9BlK89aUF-NN8-SVPXgR_eIVnBFgh-REhgw8tCrkDNl7wRJcK-Mpf-qLl3FvOLLObHTFByVU2nc6i2EUxO58",
@@ -151,6 +249,20 @@
   "thread": "https://hip2save.com/deals/wayfair-clearance/",
   "title": "Up to 80% Off Wayfair End of Year Clearance Sale + Free Shipping | See Our Top Picks!",
   "ts": 1798675288.5495312,
+  "watch": null,
+  "wish": null
+ },
+ "91a52024477b298e": {
+  "buy": "https://slickdeals.net/click?lno=17&trd=https%20www%20brooksbroth%20wbr%20ers%20co&pv=&au=&u3=M-ddimIwh5AAE43tqVgk9_PEkoGiM8z4sAp8wVMK9TC-5LWl6ombtqzbHv7GGpbZMT7iBQ_pqnxLzLEFL5sMlWTiJvsN-lskQhsdgIKX4MY35PzMaLt3g7dGGzTKqXIvUwXHUBUYhml6MHQxCsH_baCPmXx3pY6qSvX7tZ1fSKsrRiARCmnmW_lIpXp8GlVHgXnRjeDg57ZRA0lDxqeQXaiRVbGozVGK53Vrtlv-BnbZxRCO-pDrkS23pw5pJOgEpAq6jWJkeqItgVQlVIAvCw",
+  "chat": "1112932715",
+  "mid": 4345,
+  "photo": true,
+  "price": null,
+  "pub": 1798679178,
+  "store": "",
+  "thread": "https://slickdeals.net/f/20610129-brooks-brothers-semi-annual-sale-40-off-sitewide-extra-10-entire-purchase?utm_source=rss&utm_content=&utm_medium=RSS2",
+  "title": "Brooks Brothers Semi Annual Sale 40% Off Sitewide + Extra 10% Entire Purchase",
+  "ts": 1798725690.9309201,
   "watch": null,
   "wish": null
  },
@@ -252,6 +364,20 @@
   "watch": null,
   "wish": null
  },
+ "e0848e25316e33e4": {
+  "buy": "https://www.bathandbodyworks.com/g/all-sale",
+  "chat": "1112932715",
+  "mid": 4341,
+  "photo": true,
+  "price": null,
+  "pub": 1798682616,
+  "store": "Bath & Body Works",
+  "thread": "https://www.dealnews.com/Bath-Body-Works-Semi-Annual-Sale-Up-to-75-off-free-shipping-w-50/22551847.html?iref=rss",
+  "title": "Bath & Body Works Semi-Annual Sale: Up to 75% off + free shipping w/ $50",
+  "ts": 1798725683.2225864,
+  "watch": null,
+  "wish": null
+ },
  "e1be8f3fe505fba8": {
   "buy": "https://www.levi.com/redirect/rakuten.html?ranMID=53220&ranEAID=x9A7w7fjzpE&ranSiteID=x9A7w7fjzpE-T8MtE8ahHJtTdzRC_.yDJw&url=https%3A%2F%2Fwww.levi.com%2FUS%2Fen_US%2Fsale%2Fmens-sale%2Fc%2Flevi_clothing_men_sale_us?utm_source=affiliate%26Division%3DEC%26Country%3DUS%26Language%3DEN%26camp%3Drak%26Targeting=10%26Time%3D2026-12-30T19%3A01%3A17Z%26ranMID%3D53220%26ranEAID%3Dx9A7w7fjzpE%26ranSiteID%3Dx9A7w7fjzpE-T8MtE8ahHJtTdzRC_.yDJw",
   "chat": "1112932715",
@@ -291,6 +417,20 @@
   "thread": "https://slickdeals.net/f/20606073-red-light-wand-handheld-red-light-device-for-body-and-face-w-promo-code-35-99-w-prime?utm_source=rss&utm_content=&utm_medium=RSS2",
   "title": "Red Light Wand, Handheld Red Light Device for Body and Face w/ Promo Code $35.99 w/ Prime",
   "ts": 1798639322.6540065,
+  "watch": null,
+  "wish": null
+ },
+ "fb7d6c1c3b579403": {
+  "buy": "https://oldnavy.gap.com/browse/todays-deals/for-fam-1?cid=3033077&mlink=GBON-Promo-Unilateral-1226_Upto75OffExtra15Off-Family&clickid=zayS850j2xyeW2QSo2xVURTUUkrTKT35wRJ-wg0&ap=6&siteID=onafcid821954&tid=onaff552179&irgwc=1&afsrc=1",
+  "chat": "1112932715",
+  "mid": 4340,
+  "photo": true,
+  "price": 80.0,
+  "pub": 1798684008,
+  "store": "Old Navy",
+  "thread": "https://www.dealnews.com/Old-Navy-Clearance-Sale-for-Up-to-75-off-extra-15-off-80-free-shipping-w-50/22551851.html?iref=rss",
+  "title": "Old Navy Clearance Sale for Up to 75% off + extra 15% off $80+ + free shipping w/ $50",
+  "ts": 1798725681.5956461,
   "watch": null,
   "wish": null
  }
