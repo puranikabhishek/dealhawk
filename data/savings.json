@@ -1,4 +1,34 @@
 {
+ "card_rates": {
+  "doordash": {
+   "id": "ddfa77af80d74d40",
+   "link": "https://slickdeals.net/click?sdtid=20607012&sdfid=9&lno=17&trd=http%20www%20dollargener%20wbr%20al%20com&pv=&au=&u3=MhDEe35KqOEbTd4BafyhPTBkrmbodtoJmym7Mn92fRyhBHWLke5nQMUF4SbT91mFmGFyoC0Clbjk",
+   "pay": 90.0,
+   "thread": "https://slickdeals.net/f/20607012-dollar-general-1-3-1-9-10-off-gift-cards-for-gamestop-xbox-nintendo-roblox-doordash-uber-eats?utm_source=rss&utm_content=def&utm_medium=RSS2",
+   "ts": 1798616744.6920488,
+   "value": 100.0
+  },
+  "hotels.com": {
+   "id": "7bad583bd694a1e0",
+   "link": "https://slickdeals.net/click?sdtid=20608323&sdfid=9&lno=12&trd=Hotels%20com&pv=&au=&u3=MtyyIa5gMFUAI-g0WsHbrXXBbmP3CvNPUy4JzH8NeZQqRd93l171SKGlW4rRwpm7lJc",
+   "pay": 460.0,
+   "thread": "https://slickdeals.net/f/20608323-500-hotels-com-e-gift-card-for-460-with-promo-code-until-sold-out?utm_source=rss&utm_content=def&utm_medium=RSS2",
+   "ts": 1798646411.6924405,
+   "value": 500.0
+  },
+  "uber": {
+   "id": "ddfa77af80d74d40",
+   "link": "https://slickdeals.net/click?sdtid=20607012&sdfid=9&lno=17&trd=http%20www%20dollargener%20wbr%20al%20com&pv=&au=&u3=MhDEe35KqOEbTd4BafyhPTBkrmbodtoJmym7Mn92fRyhBHWLke5nQMUF4SbT91mFmGFyoC0Clbjk",
+   "pay": 90.0,
+   "thread": "https://slickdeals.net/f/20607012-dollar-general-1-3-1-9-10-off-gift-cards-for-gamestop-xbox-nintendo-roblox-doordash-uber-eats?utm_source=rss&utm_content=def&utm_medium=RSS2",
+   "ts": 1798616744.6920488,
+   "value": 100.0
+  }
+ },
+ "dead_rates": {
+  "2fa49a0da5706eab": 1798864220.1592188,
+  "dfda7ff53c5db6c3": 1798864220.1592188
+ },
  "other": [],
  "playbook_ts": 1798860625.406511,
  "prices": {
@@ -25,33 +55,19 @@
    "ok": false,
    "src": "Costco",
    "status": "out",
-   "ts": 1798862443.0395436,
-   "was": null
+   "ts": 1798864220.1592188,
+   "was": "out"
   },
   "grubhub": {
    "status": "unsure",
-   "was": null
+   "was": "unsure"
   },
   "uber": {
    "ok": false,
    "src": "Costco",
    "status": "out",
-   "ts": 1798862443.0395436,
-   "was": null
-  }
- },
- "store_rates": {
-  "chipotle": {
-   "link": "https://slickdeals.net/click?sdtid=20606793&sdfpid=1395204&sdfid=9&lno=2&trd=Best%20Buy&pv=&au=&u3=MjRWGGc-_zYdZDl8F4wx_H_2W6SC9N__ShnRWEzo1wi-4nK9qwHoYKcd6ybFDHK1nFpGS4xa5yC7Vm759LpXGxwdQ6DYUU7C8b4dH0JUk-YQsjlmJoiqus5tSIhldFB1c4Zk0Y8kfO3On27HFrLDRMvB",
-   "pay": 85.0,
-   "ts": 1798635630.4793768,
-   "value": 100.0
-  },
-  "verizon dollars 2 for 1": {
-   "link": "https://slickdeals.net/click?sdtid=20613261&sdfid=9&lno=2&trd=https%20www%20verizon%20com%20support%20v%20&pv=&au=&u3=MrNUySV9IV6gz0uE-uRo0dQFwPLTm8PPA5FpM4tUSZDlWC00kRH0922V2uJ5gfrpmi5wIh00yY2TmLG6dysBzb7xOWCrMScJl5ONijOe8p-ORA",
-   "pay": 12.5,
-   "ts": 1798747229.291816,
-   "value": 25.0
+   "ts": 1798864220.1592188,
+   "was": "out"
   }
  }
 }
