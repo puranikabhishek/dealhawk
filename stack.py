@@ -44,7 +44,7 @@ def rates(cfg, state):
     out = {}
     for k, r in (state.get("card_rates") or {}).items():  # any store's card, from fresh deal posts
         b = cfg.get("brands", {}).get(k, {})
-        out[k] = (r["pay"], r["value"], str(date.fromtimestamp(r["ts"])), r["link"], b.get("name", k.title()))
+        out[k] = (r["pay"], r["value"], str(date.fromtimestamp(r["ts"])), r["link"], b.get("name", k.title()), with_code(r))
     for key, b in cfg.get("brands", {}).items():
         if state.get("stock", {}).get(key, {}).get("status", "ok") != "ok":
             continue  # no point stacking on a card you can't buy
@@ -54,7 +54,7 @@ def rates(cfg, state):
             pay, value, checked = live["pay"], live["value"], live["checked"]
         if (date.today() - date.fromisoformat(checked)).days <= 45:
             if key not in out or pay / value <= out[key][0] / out[key][1]:
-                out[key] = (pay, value, checked, b["steps"][0][1], b["name"])
+                out[key] = (pay, value, checked, b["steps"][0][1], b["name"], "")
     return out
 
 
@@ -64,12 +64,12 @@ ORDER_WIDE = re.compile(r"\$\s?\d+(?:\.\d{2})?\s?\+|or more|\borders?\b|\bpurcha
 def message(offer, d, rate, cashback, link):
     e = html.escape
     order, saved = best_order(offer)
-    pay, value, checked, card_link, name = rate
+    pay, value, checked, card_link, name, card_code = rate
     real, total = cost(order, saved, pay, value, cashback)
     code = (d.get("codes") or [None])[0]
     promo = f"${offer[1]:,.0f} off ${offer[2]:,.0f}+" if offer[0] == "flat" else \
         f"{offer[1]:.0f}% off" + (f" (max ${offer[3]:,.0f})" if offer[3] else "")
-    steps = [f'<a href="{e(card_link, quote=True)}">Gift card: ${value:,.0f} for ${pay:,.2f}</a> and load it',
+    steps = [f'<a href="{e(card_link, quote=True)}">Gift card: ${value:,.0f} for ${pay:,.2f}</a>{card_code}, then load it',
              f"Enter code <code>{e(code)}</code>" if code else
              f'<a href="{e(link, quote=True)}">Claim the promo</a>',
              "Order and pay with the gift card balance"]
@@ -154,6 +154,10 @@ NAMES = {"clip": "coupon", "ss": "Subscribe & Save", "rebate": "rebate", "bogo":
          "code": "promo code", "bank": "card offer", "card": "gift card"}
 
 
+def with_code(r):
+    return f" with code <code>{html.escape(r['code'])}</code>" if r.get("code") else ""
+
+
 def find_stores(text, stores):
     return [k for k, rx in (stores or {}).items() if re.search(rx, text, re.I)]
 
@@ -194,7 +198,7 @@ def layers(d, stores=None, card_rates=None):
     if card and not out and d.get("price"):  # a card offer needs that card at checkout, so it can't mix with a gift card
         k, r = card
         out.append(("card", f'<a href="{html.escape(r["link"], quote=True)}">Buy a {html.escape(k.title())} gift card</a>: '
-                            f"${r['value']:,.0f} for ${r['pay']:,.2f}"))
+                            f"${r['value']:,.0f} for ${r['pay']:,.2f}{with_code(r)}"))
     out += [(k, step) for k, rx, step in LAYERS if rx.search(text)]
     if d.get("codes"):
         out.append(("code", f"Enter code <code>{html.escape(d['codes'][0])}</code> at checkout"))
