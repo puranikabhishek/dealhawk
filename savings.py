@@ -2,7 +2,6 @@
 import html
 import re
 import time
-from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime
 from zoneinfo import ZoneInfo
 
@@ -36,6 +35,56 @@ def gift_price(title, text=""):
     if pay is None or not 0.5 * value <= pay < value:
         return None
     return pay, value
+
+
+def card_offer(title, text=""):
+    """Like gift_price, but also reads '15% off Home Depot gift cards'. Bonus-card promos are left out."""
+    if re.search(r"bonus|promo(?:tional)? (?:card|credit)", title, re.I):
+        return None
+    if got := gift_price(title, text):
+        return got
+    m = re.search(r"(?<!up to )\b(\d{1,2})\s?% off\b", title, re.I)
+    if m and re.search(r"gift ?card", title, re.I) and 5 <= int(m.group(1)) <= 40 and not re.search(r"\$", title):
+        return 100.0 - int(m.group(1)), 100.0
+    return None
+
+
+def card_brands(title, stores):
+    """Whose gift card is it? 'Best Buy: $100 Chipotle Gift Card $85' is Chipotle, not Best Buy."""
+    m = re.search(r"e?-?gift ?cards?", title, re.I)
+    if not m:
+        return []
+    before = re.split(r":|\bhas\b", title[:m.start()])[-1]
+    after = re.split(r"\b(?:at|from|via)\b", title[m.end():])[0]
+    return stack.find_stores(before, stores) or stack.find_stores(after, stores)
+
+
+def update_card_rates(dh, cfg, state, posts, now):
+    """state['card_rates']: the best live gift card discount per store, re-checked every run."""
+    stores = {**{k: b["match"] for k, b in cfg["brands"].items()}, **(cfg.get("stores") or {})}
+    keep = cfg.get("rate_max_age_days", 5) * 86400
+    pool = {(k, r["id"]): r for k, r in state.get("card_rates", {}).items()}
+    for d in posts:
+        got = card_offer(d["title"], d["plain"])
+        if not got or d["age_h"] is None or "expired" in d["tl"] or pct(*got) < cfg.get("rate_min_pct", 5):
+            continue
+        for k in card_brands(d["title"], stores):
+            pool.setdefault((k, d["id"]), {"id": d["id"], "pay": got[0], "value": got[1], "thread": d["thread"],
+                                          "ts": now - d["age_h"] * 3600, "d": d})
+    out, dead, checks = {}, state.setdefault("dead_rates", {}), 0
+    for (k, rid), r in sorted(pool.items(), key=lambda x: x[1]["pay"] / x[1]["value"]):
+        if k in out or now - r["ts"] > keep or now - dead.get(rid, 0) < 43200 or checks >= 25:
+            continue
+        checks += 1
+        src, page = dh.source_check(r["thread"])
+        link = r.get("link") or (dh.find_store_link(r["d"], page) if src != "dead" else None)
+        if src == "dead" or not link or dh.check_store(link)[0] in ("oos", "dead"):
+            dead[rid] = now
+            continue
+        out[k] = {x: r[x] for x in ("id", "pay", "value", "thread", "ts")} | {"link": link}
+    state["card_rates"] = out
+    state["dead_rates"] = {i: t for i, t in dead.items() if now - t < 86400}
+    dh.log(f"  gift card discounts live: { {k: f'{pct(r['pay'], r['value'])}%' for k, r in out.items()} }")
 
 
 def pct(pay, value):
@@ -92,8 +141,10 @@ def update_stock(dh, cfg, state, now, tz):
         dh.log(f"  stock blog: {'read' if body else 'no answer'}, {found}")
         for key, (ok, ts) in found.items():
             note(key, ok, ts, "Doctor of Credit")
-    with ThreadPoolExecutor(4) as ex:
-        results = list(ex.map(lambda b: dh.check_store(b["steps"][0][1]), brands.values()))
+    results = []
+    for i, b in enumerate(brands.values()):  # one at a time: Costco turns away quick-fire requests
+        time.sleep(4 if i else 0)
+        results.append(dh.check_store(b["steps"][0][1]))
     for key, (status, why) in zip(brands, results):
         dh.log(f"  stock {key}: {why}")
         if status in ("in_stock", "oos", "dead"):
@@ -128,12 +179,17 @@ def playbook(cfg, state, tz):
     """Full steps only for cards you can buy now; the rest get one line each."""
     by = {st: [k for k in cfg["brands"] if state["stock"][k]["status"] == st] for st in ("ok", "out", "unsure")}
     parts = ["💸 <b>SAVE ON DELIVERY</b>"] + [card(k, cfg["brands"][k], state, tz) for k in by["ok"]]
-    rest = [f"❌ {html.escape(cfg['brands'][k]['name'])}: sold out at Costco" for k in by["out"]]
+
+    def other(k):  # sold out at Costco, but on sale somewhere else?
+        r = state.get("card_rates", {}).get(k)
+        return (f'\n      👉 <a href="{html.escape(r["link"], quote=True)}">Get ${r["value"]:,.0f} for ${r["pay"]:,.2f} here instead</a>'
+                if r and "costco." not in r["link"] else "")
+    rest = [f"❌ {html.escape(cfg['brands'][k]['name'])}: sold out at Costco{other(k)}" for k in by["out"]]
     for k in by["unsure"]:
         b = cfg["brands"][k]
         seen = date.fromisoformat(price_of(k, b, state)[2])
         rest.append(f'⚠️ <a href="{html.escape(b["steps"][0][1], quote=True)}">{html.escape(b["name"])}</a>: '
-                    f"can't confirm stock, last seen {seen:%b %-d}")
+                    f"can't confirm stock, last seen {seen:%b %-d}{other(k)}")
     if rest:
         parts.append("\n".join(["<b>Not buyable right now</b>" if not by["unsure"] else "<b>Skip for now</b>", *rest,
                                 "<i>I'll ping you when they're back.</i>"]))
@@ -156,9 +212,11 @@ def run(dh, root, data, dry, force=False, cashback=0.0):
     tz = ZoneInfo((yaml.safe_load((root / "config.yaml").read_text()) or {}).get("timezone", "America/Chicago"))
     alerted = set()
     other = [t for t in state.get("other", []) if now - t < 86400]
+    posts = [dh.to_deal(x, "savings") for u in cfg.get("rate_feeds", []) for x in dh.fetch_feed(u)]
     for url in cfg.get("feeds", []):
         for entry in dh.fetch_feed(url):
             d = dh.to_deal(entry, "savings")
+            posts.append(d)
             key, found = brand_of(cfg, d["title"]), gift_price(d["title"], d["plain"])
             if not found or d["id"] in seen:
                 continue
@@ -191,12 +249,11 @@ def run(dh, root, data, dry, force=False, cashback=0.0):
             seen[d["id"]] = now
             alerted.add(key)
             if not key:
-                # remember store gift cards so matching store deals can show the stacked price
-                brand = re.sub(r"\s*(?:e-?)?gift ?cards?.*$", "", name, flags=re.I).strip().lower()
-                state.setdefault("store_rates", {})[brand] = {"pay": pay, "value": value, "link": link, "ts": now}
                 other.append(now)
             elif "costco." in link or store.lower() == "costco":
                 prices[key] = {"pay": pay, "value": value, "checked": date.today().isoformat(), "ts": now - d["age_h"] * 3600}
+    state.pop("store_rates", None)
+    update_card_rates(dh, cfg, state, posts, now)
     stock = update_stock(dh, cfg, state, now, tz)
     buyable = [k for k in cfg["brands"] if stock[k]["status"] == "ok"]
     stack.run(dh, cfg, state, cashback, dry)

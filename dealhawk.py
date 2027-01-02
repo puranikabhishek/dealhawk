@@ -200,7 +200,7 @@ def product_name(t, n=48):
     s = re.sub(r"\s+(?:at|on|from)\s+(?:[A-Z][\w&'.]*\.com|amazon|walmart|target|best buy|home depot|costco|woot|lowe's)\b.*$", "", s, flags=re.I)
     s = re.sub(r"\b\d[\d,]*\s?(?:pa|db|mah)\b|\b20\d\d\s+new\b", " ", s, flags=re.I)  # spec noise
     s = re.sub(r"\((?!\w{1,3}\))[^)]*\)|\[[^\]]*\]", " ", s)   # drop (White) (4 Colors), keep model tags like (3a)
-    s = re.sub(r"\s+(?:w/|with)\s.*$|\s*[,;|].*$|\s+-\s+(?=[A-Z][a-z]+(?:/[A-Z][a-z]+)?\s*$).*$", "", s, flags=re.I)  # extras, trailing "- Black"
+    s = re.sub(r"\s+(?:w/|with)\s.*$|\s*(?:,(?!\d)|[;|]).*$|\s+-\s+(?=[A-Z][a-z]+(?:/[A-Z][a-z]+)?\s*$).*$", "", s, flags=re.I)  # extras, trailing "- Black"
     s = re.sub(r"^([A-Z][\w&.']+)\s+-\s+", r"\1 ", s)                       # "Shokz - OpenRun" → "Shokz OpenRun"
     s = re.sub(r"\b\d[\d,]*\s?(?:pa|db|mah)\b|\b20\d\d\s+new\b", " ", s, flags=re.I)  # spec noise
     s = re.sub(r"\s{2,}", " ", s).strip(" -–:+*")
@@ -698,7 +698,7 @@ NOT_STORE = re.compile(r"(?:^|\.)(?:slickdeals\.net|sdimg\.com|dealnews\.com|dln
                        r"tiktok\.com|youtube\.com|youtu\.be|linkedin\.com|google\.com|gstatic\.com|googleapis\.com|"
                        r"wp\.com|wordpress\.com|gravatar\.com|amazon-adsystem\.com|doubleclick\.net|ltk\.com|attn\.tv|"
                        r"bigcrunch\.com|pub\.network|btloader\.com|cloudfront\.net|cloudflare\.com|jsdelivr\.net|"
-                       r"apple\.com/app|podcasts\.apple\.com|t\.co|bsky\.app|threads\.net|slickdealscdn\.com|"
+                       r"doctorofcredit\.com|apple\.com/app|podcasts\.apple\.com|t\.co|bsky\.app|threads\.net|slickdealscdn\.com|"
                        r"confiant-integrations\.net|googletagmanager\.com|googlesyndication\.com|criteo\.com|"
                        r"taboola\.com|outbrain\.com|myklpages\.com|klaviyo\.com|mailchi\.mp|list-manage\.com|adnxs\.com|rubiconproject\.com|pubmatic\.com|amazonaws\.com)$"
                        r"|^(?:cdn|static|assets?|img|images|media|ads?|analytics|tags?|pixel|beacon)\d*\.")
@@ -1599,10 +1599,12 @@ def run(args):
                     log(f"  skip: {d['title'][:70]} — {k}")
     log(f"Skipped: {dict(sorted(skips.items(), key=lambda x: -x[1]))}")
 
-    store_rates = load_json(DATA / "savings.json", {}).get("store_rates", {})
+    card_rates = load_json(DATA / "savings.json", {}).get("card_rates", {})
+    stores = yaml.safe_load((ROOT / "savings.yaml").read_text()).get("stores", {})
     cands = [d for d in cands if not feedback.hidden(fb, d, TYPES)]
     for d in cands:
-        d["stack"] = stack.store_line(d, store_rates)
+        d["stack"] = stack.store_line(d, card_rates, stores)
+    cands = [d for d in cands if d["cat"] != "stacks" or len(stack.layers(d, stores, card_rates)) >= 2]
     cands.sort(key=lambda d: (not d.get("steal"), not cfg["categories"].get(d["cat"], {}).get("instant"), not d.get("watch"),
                               not d.get("wish"), -feedback.score(fb, d, TYPES), -(d["pct"] or 0), -(d["thumbs"] or 0)))
     cands = cands[: cap * 3]
@@ -1657,6 +1659,33 @@ def run(args):
             sweep_cards(cards, cfg, args.dry_run, before=now)
         except Exception as ex:  # never let housekeeping stop the hunt
             log(f"  ! card sweep failed: {ex!r}")
+
+    # 🧱 Stacks: two or more savings on one deal, at any store. Own card, a few a day.
+    if not quiet and not args.radar:
+        recent = [t for t in st.get("stack_sent", []) if now - t < DAY]
+        for d in [d for d in keep if not cfg["categories"].get(d["cat"], {}).get("instant")]:
+            full = stack.enrich(d)
+            found = stack.layers(full, stores, card_rates)
+            if len(recent) >= cfg.get("stacks_per_day", 5) or not stack.worth_it(full, found):
+                continue
+            proof = {"in_stock": "✅ in stock", "live": "✅ deal still active"}.get(d["status"], "⚠️ check stock")
+            label, _ = store_search(d["title"], d.get("store"))
+            try:
+                res = send_card(d, cfg, args.dry_run, topic="stacks",
+                                parts=stack.product_parts({**full, "store": label or d.get("store")}, found, short(d["title"], 70),
+                                                          stores, card_rates, st.get("cashback", 0.0), proof))
+            except Exception as ex:
+                log(f"  ! stack card failed: {ex!r}")
+                res = None
+            if not res:
+                continue
+            log(f"  🧱 STACK sent ({' + '.join(k for k, _ in found)}): {d['title'][:60]}")
+            recent.append(now)
+            seen[d["id"]] = now + SENT_TTL
+            keep.remove(d)
+            cards[d["id"]] = {"mid": res["mid"], "photo": res["photo"], "chat": res["chat"], "ts": now, "pub": d.get("pub"),
+                              **{k: d.get(k) for k in ("title", "buy", "thread", "store", "price", "watch", "wish")}}
+        st["stack_sent"] = recent
 
     instant = [d for d in keep if cfg["categories"].get(d["cat"], {}).get("instant")]
     for d in instant:

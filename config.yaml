@@ -6,6 +6,7 @@
 layout: new                    # new = compact cards, topics, roundups · classic = the old way (/layout in Telegram)
 roundup_hours: [8, 18]         # Central time
 roundup_max: 10
+stacks_per_day: 5              # 🧱 cards for deals where two or more savings combine
 timezone: America/Chicago
 quiet_hours: [23, 7]           # no pings 11pm–7am
 max_deals_per_run: 20          # total per digest
@@ -58,6 +59,11 @@ feeds:
   - {name: 9to5Toys Home, url: "https://9to5toys.com/guides/home-goods/feed/", max_age_hours: 24}
   - {name: Hip2Save, url: "https://hip2save.com/feed/", max_age_hours: 24}
   # Reddit r/deals removed Nov 2026: Reddit blocks GitHub's servers (403/429), so it always returned 0.
+  # Stack hunting (Jan 2027): posts that combine savings. Only kept when two or more really stack.
+  - {name: Stacks with, url: "https://slickdeals.net/newsearch.php?q=stacks&searcharea=deals&searchin=first&sort=newest&rss=1", category: stacks, max_age_hours: 48}
+  - {name: Chase Offers, url: "https://slickdeals.net/newsearch.php?q=chase+offer&searcharea=deals&searchin=first&sort=newest&rss=1", category: stacks, max_age_hours: 48}
+  - {name: Amex Offers, url: "https://slickdeals.net/newsearch.php?q=amex+offer&searcharea=deals&searchin=first&sort=newest&rss=1", category: stacks, max_age_hours: 48}
+  - {name: Coupon plus code, url: "https://slickdeals.net/newsearch.php?q=coupon+code+stack&searcharea=deals&searchin=first&sort=newest&rss=1", category: stacks, max_age_hours: 48}
   # Wish-list radar: newest Slickdeals posts for these searches, minutes after they go up (wish-list matches only).
   - {name: Radar Ring sensors, url: "https://slickdeals.net/newsearch.php?q=ring+contact+sensor&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
   - {name: Radar Echo Show, url: "https://slickdeals.net/newsearch.php?q=echo+show&searcharea=deals&searchin=first&rss=1", wish_only: true, max_age_hours: 24}
@@ -243,6 +249,13 @@ categories:
     patterns: ['\bsitewide\b', '\bstorewide\b', 'promo code', 'coupon code', '\bcoupons?\b',
                'off (?:your|orders?|purchases?)\b', '\$\d+ off \$\d+', 'extra \d+% off', '\bbogo\b',
                '\brebate\b', 'friends (?:&|and) family']
+  stacks:
+    title: Stacked Savings
+    emoji: "🧱"
+    relaxed: true
+    feed_only: true              # filled by the stack feeds above; deals with fewer than 2 savings are dropped
+    allow: [credit card, membership, subscription]
+    keywords: []
   freebies:
     title: Free Stuff
     emoji: "🆓"

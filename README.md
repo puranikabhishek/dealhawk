@@ -59,9 +59,12 @@ Compact cards, instant pings only for steals, price mistakes and stacks, everyth
 `/layout classic` puts the old way back.
 
 ## 🧱 Stacking
-A fresh Uber / DoorDash / Grubhub promo is combined with the discounted gift card (and your `/cashback`) into one
-message showing what you really pay. Store deals show a stacked price when a gift card for that store is on sale.
-Promos that exist only inside your app can't be seen.
+Any store, any mix: sale + promo code + clip coupon + Subscribe & Save + rebate + Chase/Amex offer + discounted gift card
+(+ your `/cashback`). Two or more on one deal = its own 🧱 card with a receipt and steps, up to 5 a day (`stacks_per_day`).
+Gift card discounts for 31 stores (`stores:` in `savings.yaml`) are re-checked every run and paired with sales and coupons there.
+A Chase/Amex offer is never mixed with a gift card, since you have to pay with that card.
+Cashback sites (Rakuten etc.) are left out: they often void when you pay by gift card or use an outside code.
+Promos that exist only inside your own apps can't be seen.
 
 ## 🔥 👌 👎 Ratings
 Tap under any deal. Liked kinds of product move up; two 👎 on the same kind hide it (watchlist and steals still come through).

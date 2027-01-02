@@ -15,6 +15,46 @@ feeds:   # newest Slickdeals posts for each search
   - "https://slickdeals.net/newsearch.php?q=doordash+gift+card&searcharea=deals&searchin=first&rss=1"
   - "https://slickdeals.net/newsearch.php?q=grubhub+gift+card&searcharea=deals&searchin=first&rss=1"
 
+
+# Gift card discounts at these stores are remembered and stacked on top of sales and coupons there.
+rate_feeds:                # read for discounts only, never alerted on their own
+  - "https://www.doctorofcredit.com/feed/"
+rate_min_pct: 5            # a card needs at least this much off to be worth stacking
+rate_max_age_days: 5
+extra_store_searches: 5    # coupon searches per run for stores with a discounted card
+stores:                    # name: how it's written in deal posts
+  home depot: '\bhome ?depot\b'
+  lowe's: "\\blowe'?s\\b"
+  best buy: '\bbest ?buy\b'
+  target: '\btarget\b'
+  walmart: '\bwalmart\b'
+  amazon: '\bamazon\b'
+  wayfair: '\bwayfair\b'
+  ikea: '\bikea\b'
+  macy's: "\\bmacy'?s\\b"
+  kohl's: "\\bkohl'?s\\b"
+  staples: '\bstaples\b'
+  office depot: '\boffice ?(?:depot|max)\b'
+  ace hardware: '\bace hardware\b'
+  dell: '\bdell\b'
+  ebay: '\bebay\b'
+  newegg: '\bnewegg\b'
+  instacart: '\binstacart\b'
+  lyft: '\blyft\b'
+  airbnb: '\bairbnb\b'
+  delta: '\bdelta air'
+  southwest: '\bsouthwest\b'
+  hotels.com: '\bhotels\.com\b'
+  chipotle: '\bchipotle\b'
+  starbucks: '\bstarbucks\b'
+  domino's: "\\bdomino'?s\\b"
+  panera: '\bpanera\b'
+  panda express: '\bpanda express\b'
+  chili's: "\\bchili'?s\\b"
+  olive garden: '\bolive garden\b|\bdarden\b'
+  regal: '\bregal\b'
+  amc: '\bamc\b'
+
 stacks_per_run: 2       # promo + gift card combos per run
 promo_feeds:            # fresh promo posts to stack on top of the gift cards
   - "https://slickdeals.net/newsearch.php?q=uber+eats+promo&searcharea=deals&searchin=first&sort=newest&rss=1"
