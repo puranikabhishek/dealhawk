@@ -20,6 +20,26 @@
   "e69bfede69a3a2e6": 1798290025.5507176
  },
  "stacked": {},
+ "stock": {
+  "doordash": {
+   "ok": false,
+   "src": "Costco",
+   "status": "out",
+   "ts": 1798862443.0395436,
+   "was": null
+  },
+  "grubhub": {
+   "status": "unsure",
+   "was": null
+  },
+  "uber": {
+   "ok": false,
+   "src": "Costco",
+   "status": "out",
+   "ts": 1798862443.0395436,
+   "was": null
+  }
+ },
  "store_rates": {
   "chipotle": {
    "link": "https://slickdeals.net/click?sdtid=20606793&sdfpid=1395204&sdfid=9&lno=2&trd=Best%20Buy&pv=&au=&u3=MjRWGGc-_zYdZDl8F4wx_H_2W6SC9N__ShnRWEzo1wi-4nK9qwHoYKcd6ybFDHK1nFpGS4xa5yC7Vm759LpXGxwdQ6DYUU7C8b4dH0JUk-YQsjlmJoiqus5tSIhldFB1c4Zk0Y8kfO3On27HFrLDRMvB",
