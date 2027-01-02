@@ -39,9 +39,11 @@ def cost(order, saved, pay, value, cashback=0.0):
 
 
 def rates(cfg, state):
-    """Gift card prices we know: {brand: (pay, value, checked)}. Old ones are left out."""
+    """Gift card prices we know: {brand: (pay, value, checked)}. Old and sold-out ones are left out."""
     out = {}
     for key, b in cfg.get("brands", {}).items():
+        if state.get("stock", {}).get(key, {}).get("status", "ok") != "ok":
+            continue  # no point stacking on a card you can't buy
         pay, value, checked = b["pay"], b["value"], str(b["checked"])
         live = state.get("prices", {}).get(key)
         if live and live["checked"] > checked:

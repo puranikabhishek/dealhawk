@@ -51,6 +51,8 @@ Commands apply on the next run (within 30 min).
 ## 💸 Savings steps
 Discounted gift cards as numbered steps: Uber, DoorDash and Grubhub, plus any other brand at 15%+ off (3 a day max). New gift card deals are sent as they appear;
 the full list repeats weekly. Edit `savings.yaml` to add brands.
+**Stock check:** every run looks at Costco's page first, then Doctor of Credit updates and fresh Slickdeals posts. Only cards
+with an in-stock sign from the last 2 days get full steps; sold-out or unconfirmed ones get one line, and you get a 🔔 when they return.
 
 ## 📐 New layout
 Compact cards, instant pings only for steals, price mistakes and stacks, everything else in an 8 AM and 6 PM roundup.

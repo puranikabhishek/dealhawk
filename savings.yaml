@@ -5,6 +5,8 @@ min_discount_pct: 10    # your brands below: live gift card deals under this are
 other_min_pct: 15       # any other gift card needs at least this much off
 other_per_day: 3        # most alerts per 24h for other brands
 live_max_age_hours: 48
+# Stock is checked on Costco's own page every run. If Costco won't answer, this page's dated updates are used.
+stock_page: "https://www.doctorofcredit.com/costco-com-is-carrying-uber-doordash-egiftcards-again-with-20-discount/"
 
 feeds:   # newest Slickdeals posts for each search
   - "https://slickdeals.net/newsearch.php?q=gift+card&searcharea=deals&searchin=first&rss=1"
